@@ -21,11 +21,19 @@
     "confidence": "confident",
     "owner": "Amazon"
    },
+   "Anthropic Abernathy": {
+    "confidence": "confident",
+    "owner": "AI XPV Platform"
+   },
    "Anthropic Barber Lake": {
     "confidence": "confident",
     "owner": "Cipher Mining"
    },
    "Anthropic Lake Mariner": {
+    "confidence": "confident",
+    "owner": "AI XPV Platform"
+   },
+   "Anthropic River Bend": {
     "confidence": "confident",
     "owner": "AI XPV Platform"
    },
@@ -289,6 +297,10 @@
     "confidence": "confident",
     "owner": "Nebius"
    },
+   "Mistral Bruy\u00e8res-le-Ch\u00e2tel": {
+    "confidence": "likely",
+    "owner": "Mistral AI"
+   },
    "Nebius Mantsala": {
     "confidence": "confident",
     "owner": "Nebius"
@@ -544,6 +556,26 @@
     "site": "Amazon Ridgeland"
    },
    {
+    "date": "2025-12-01",
+    "h100e": 0.0,
+    "site": "Anthropic Abernathy"
+   },
+   {
+    "date": "2026-03-01",
+    "h100e": 0.0,
+    "site": "Anthropic Abernathy"
+   },
+   {
+    "date": "2026-05-13",
+    "h100e": 0.0,
+    "site": "Anthropic Abernathy"
+   },
+   {
+    "date": "2026-12-31",
+    "h100e": 234461.84941889843,
+    "site": "Anthropic Abernathy"
+   },
+   {
     "date": "2025-09-18",
     "h100e": 0.0,
     "site": "Anthropic Barber Lake"
@@ -597,6 +629,31 @@
     "date": "2027-03-31",
     "h100e": 527084.3860535624,
     "site": "Anthropic Lake Mariner"
+   },
+   {
+    "date": "2025-09-01",
+    "h100e": 0.0,
+    "site": "Anthropic River Bend"
+   },
+   {
+    "date": "2026-04-01",
+    "h100e": 0.0,
+    "site": "Anthropic River Bend"
+   },
+   {
+    "date": "2026-10-09",
+    "h100e": 0.0,
+    "site": "Anthropic River Bend"
+   },
+   {
+    "date": "2027-09-30",
+    "h100e": 85396.6649823143,
+    "site": "Anthropic River Bend"
+   },
+   {
+    "date": "2027-12-31",
+    "h100e": 341586.6599292572,
+    "site": "Anthropic River Bend"
    },
    {
     "date": "2024-02-09",
@@ -799,8 +856,33 @@
     "site": "Colossus 2"
    },
    {
-    "date": "2027-02-25",
-    "h100e": 1824153.6129358262,
+    "date": "2026-08-20",
+    "h100e": 1111672.5618999496,
+    "site": "Colossus 2"
+   },
+   {
+    "date": "2026-09-16",
+    "h100e": 1323900.960080849,
+    "site": "Colossus 2"
+   },
+   {
+    "date": "2026-10-06",
+    "h100e": 1323900.960080849,
+    "site": "Colossus 2"
+   },
+   {
+    "date": "2026-10-28",
+    "h100e": 1475492.6730672056,
+    "site": "Colossus 2"
+   },
+   {
+    "date": "2027-02-05",
+    "h100e": 1798888.3274381,
+    "site": "Colossus 2"
+   },
+   {
+    "date": "2027-03-05",
+    "h100e": 2122283.9818089944,
     "site": "Colossus 2"
    },
    {
@@ -2079,13 +2161,18 @@
     "site": "Meta Hyperion"
    },
    {
-    "date": "2026-12-01",
+    "date": "2026-09-19",
     "h100e": 0.0,
     "site": "Meta Hyperion"
    },
    {
-    "date": "2028-01-01",
-    "h100e": 4142944.4163719052,
+    "date": "2028-12-31",
+    "h100e": 2835795.8564931783,
+    "site": "Meta Hyperion"
+   },
+   {
+    "date": "2029-12-31",
+    "h100e": 5239919.151086408,
     "site": "Meta Hyperion"
    },
    {
@@ -2542,6 +2629,21 @@
     "date": "2026-07-12",
     "h100e": 56846.89236988378,
     "site": "Microsoft-Nebius New Jersey"
+   },
+   {
+    "date": "2023-04-05",
+    "h100e": 0.0,
+    "site": "Mistral Bruy\u00e8res-le-Ch\u00e2tel"
+   },
+   {
+    "date": "2026-06-30",
+    "h100e": 34866.09398686205,
+    "site": "Mistral Bruy\u00e8res-le-Ch\u00e2tel"
+   },
+   {
+    "date": "2026-07-04",
+    "h100e": 34866.09398686205,
+    "site": "Mistral Bruy\u00e8res-le-Ch\u00e2tel"
    },
    {
     "date": "2024-10-08",
@@ -3255,5 +3357,5 @@
    }
   ]
  },
- "fetched_at": "2026-11-22T07:02:50.335594+00:00"
+ "fetched_at": "2026-11-29T07:39:55.611957+00:00"
 }
