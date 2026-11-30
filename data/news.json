@@ -4,6 +4,41 @@
    "industry": [
     {
      "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA4OWRqYUk5bEIyeFdkdXNaSDNTLTM4ZWNHZzhpNDBSZGhIUEYzVVFodkZWRllsWFM0RURmemRma2F5SzJvN1E?oc=5",
+     "published": "2026-11-30T03:35+00:00",
+     "source": "London School of Business and Research (LSBR)",
+     "title": "AI Act - London School of Business and Research (LSBR)"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcG9ub3pDaTR5THpsekJyQUMxQnVGc1dhQ09BR25BVXBReUZFUTIxbDJoN2VjRko4U2pHYXhVZ3pKU1hqeGlLcG51MGdXa0VPTnN5ZDNMU2g4S21RenlCQkZEMlFnSEt4T09hNjRQYlF0cnZzaDYyQ1JOV0hSRnpBMjc2Y2ZCcEtvQ0pCXzln?oc=5",
+     "published": "2026-11-30T03:07+00:00",
+     "source": "\uc870\uc120\uc77c\ubcf4",
+     "title": "Export Curbs, Slower AI Spending Weigh on Memory Chips, Says Morningstar Analyst - \uc870\uc120\uc77c\ubcf4"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNQ1ZqcTBST2c5bTRiakVoNU5hVG9TbHJkWWxLNUZkc2lybDFfMGlBNTNaME80djJiODZHVklVVy1teElaMUNSOEYxSEg4UnhKODdlVl9HdTlpNWc?oc=5",
+     "published": "2026-11-30T02:56+00:00",
+     "source": "www.tokenpost.com",
+     "title": "Google Says AI Policy Violations Normally Won\u2019t Suspend Entire Accounts - www.tokenpost.com"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVjVDLW1wT1lqaGpySmFVb01Qd3Z2VHA3UFhrSVJCWnV5SHRpR2tuekV1SS1rNUM5YWNrTTlQZWFYRDcyRW9QRXd1U2dNNnhWSEhaRWpyc0JYMWIyTFduWExGX2JGVzRoMU5Na0ZSQUFVZ25zdVJjRE96ODBLTTNLLS1MRlNPTGc3WHZFMFFWS3ZaUQ?oc=5",
+     "published": "2026-11-30T00:00+00:00",
+     "source": "explainx.ai",
+     "title": "Ibiden \u00a52T Substrate Plan: Nikkei vs IBIDEN Filings - explainx.ai"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUHB1eGxDN1VoUWJsUXEyYzdVNDItOGROTnlLcGQtalFHT2FPSUpHUy0zak81dkVzWDRUVmM2TlhTRHlsb1hjMG5HdkRHM1NaM1RxMXhSWnpfcURQcjhfak1rZTFqdTQ2QjVHTnVCYXprSDlpUTFsN013STllYzUyWERxUnI0aVR4VGtWUW1CdS1CdHdzTFhaeWJrVGlZUjROdnYwNVhVNktuMFR5UkFkQ2ZkSWV6UEptZHdHbw?oc=5",
+     "published": "2026-11-29T22:17+00:00",
+     "source": "24/7 Wall St.",
+     "title": "Gene Munster Says AI Stock Owners \"Will Be More Than Rewarded a Year From Now\" - 24/7 Wall St."
+    },
+    {
+     "feed": "Google News: policy",
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeUZMVzlhaURwZFZ2WjBtRUN2RVczMnF6RGdpcnhNRk1yY3NfOW9MeGEzN25mc2VTN1RXdERmNEQycmx1X1VsVDhCNzM5S3hTOEI0cTBJa0dVY20zd0hBbDRGS2IwWldmUk1TMkY4eDE3UVlzZFhWWVB2WnloaTdjcUw4cm50bkpwRkg4?oc=5",
      "published": "2026-11-29T19:09+00:00",
      "source": "Fortune",
@@ -31,83 +66,48 @@
      "title": "\u2018This is just gambling\u2019: Natixis CEO calls for AI regulation after Nvidia chaos - Citywire"
     },
     {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONnFKQXctYW5NYUNpVTZXenh3d1l2ckdjQThWNzJ4Z2tOamd2S3BnV3VZbzE0b1E4NkdJSExwdXpjc0VOMWR2bFk4LXIxclI1RE5sOFc5eDZsSVliZHM0YVUxRjZyNjRPMDhRSmEyVkNiWDQxYm1adlM5OHlRZW0zRUJzWks5bVh6UUl5R1c1WUVnYzRCR2ZtVWhFLTcyRzZnWUt6RXljYWg2eTA?oc=5",
-     "published": "2026-11-29T06:38+00:00",
-     "source": "Rayo",
-     "title": "ChatGPT and Gemini banned from Surrey local authority work under first AI policy - Rayo"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOemp1dkFUN2xHcFlnZG9xNkdIa184N0N2RjFLNHZSOXJCajBwbzAwYWpfdXllb1l5UFBzNjh5RV96bGJqRDlQbWhzb1RWRjN6TzBtMVVqbzBEREhkcFBOYlN3RlhhcG9pUjh4U2w4V2gtbmFaYmZSalJKWEhKZGIxaGJvRFhNMHlVNVBOeXB4bzYwQmNrSUtfMDFXb3NTdjVKcEFkdTFUSkpiMHNnNzJMMGt5dGM3bk9SUFZBanY0QmRRcG9k?oc=5",
-     "published": "2026-11-28T22:00+00:00",
-     "source": "Maui Now",
-     "title": "Legislative briefing focuses on responsible AI policy, cybersecurity, and its role in government - Maui Now"
-    },
-    {
      "feed": "Google News: chips & capital",
      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZ1JvaWpPWEhwRG1mWlBiS0d5UGlfVHNMSjNKeWJCMjdad1pWeW1YRXVERHRtblFzY2VXV3VELVlHeXpjaTJjT05wMW1QeEJHWUl4RGRveU9IcDBXbUlZQVNvY1dOMGVnUFJRUFNmYldFckxiUTZkRVhDQnRmWF9INkIyM1U1elBmeE9LWnNpOFBEM2k2OEdDUXBmTnRMRHdLUV9kOWhlUi1lcGxhcVdLT0g2djRWb0JfaDJwMnlENzJ2cEE5R0tQQm44ZTU2TGJvVlhPaHo3ZjZFamJSTVBMY1RjZXBfLTdrOHh30gHwAUFVX3lxTE11c3V1WG5uR1JKVFI4ZTJHenc3Vnl5dUYzZUZBYmZ1Vy1JWWNfN0U0RWRrS2ZQaEtMWmRmMDRXYWFLOGRBZjRQRldOR3VjdFdSWjZ2OG1QaXV3SWpFUmVQM0t6VVdJZXpyWU1OblFsZUZYWEg1TGlIclJKRXFOZlZ0U2h4U2ExY0Fybk9OMVNFektvRDN6LXZDQ1JkdWVsSC1YRnlrMDJZOWJaNld2d0ZCYTh6RnZYdTZvQW02RWFNaloxVU1YSXRSamphanc3RU1fQm10THd5RnVGRDFhdGhlQWxOSjRiVFJVekZTWGxIZg?oc=5",
      "published": "2026-11-28T11:58+00:00",
      "source": "The Economic Times",
      "title": "Cloud giants' revenue growth may outpace investment growth in 2027: Report - The Economic Times"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNGZQQ0c2MEdQbDd0WGUxUlBsVXhuTS1EOVlMMV9acXB0QTdBeW5ZVm5fV090VWwyN2VMZ0RQNS1sN2N1MVhCUzlfT0ptOUNjdUF3dzlmb19YUi03dkUyNnl1WFVTTDF4U3d3eUdYVC1jUDYzYjdjQTlya0I5S0dOSm1yMHN6SVBCbmE2ZmlYOGRBbEo2c0UxTmdZNkg?oc=5",
-     "published": "2026-11-27T16:18+00:00",
-     "source": "Seeking Alpha",
-     "title": "Nvidia Corporation: Strategic AI Technology Front-Runner (NASDAQ:NVDA) - Seeking Alpha"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNN2o0b2xkdHNBUUlES1pQNVBVQ281SjNoQzlqcmRrVHRZY0xnX3poUnVaZWpiVWRpc2UtOUFuR0FfNEhoOU9wdDRRVVhBUGF1bG5jX1pfbUFMSXpaTDNLZ1hKakxlM2JvRGhXV1UyOGpjemdJQlRZZnUxb01ORVQ2eFpEandobGxJV1BLQl8zUGxzVi0wTGc?oc=5",
-     "published": "2026-11-27T14:55+00:00",
-     "source": "Seeking Alpha",
-     "title": "Nvidia Stock: 5 Reasons The AI Trade Has Only Begun (NASDAQ:NVDA) - Seeking Alpha"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5M2VrWEdIdmpTYkN1eVF3LVZybFVwdHV3dnlKUWtlQjNaZllvTHFSQU93b1BTS0ZJTkpSQUkxenRNNE9rdEstcUNaVW1SWWRIYmwzU0tYN1loT2Z3R0VlcGRB?oc=5",
-     "published": "2026-11-27T12:14+00:00",
-     "source": "BigGo Finance",
-     "title": "[\u667a\u90a6 Q3 2026 Earnings Call] Accton Q3 Revenue Surges 26% to NT$120.74B as AI Switch Sales More Than Double; 1.6T Shipments Begin - BigGo Finance"
     }
    ],
    "labs": [
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOaTliRVFzVHgyeXZScTlMZ19QLWh3SVFEMW4yem1wb19pUlk3aW1TYkY0alA3MWJ0TDFsd29LcHY5TmJjcmQ2UjRYU0g3RWJROTVzbUwtdWNkbFVZQlJ0a2k2VkFhRzJUNy1HYXJPNkFxbTZFdEdMUm00LThCYVRfNmNhc2llWVJSQ0RNcS1LX3VKLXVjbkNZT0tlR2R4NlNSSHkzM2FSZ3AxZlVSZWY3UEUydHl6V19HeWx2UmdoUG1sOG1xVmdhR2M4YkpETm1jRmY2R0NpYmV0M2JFZTJKV19Nd1FmN1F3dzk5aWRNeTVPa25scUdicnBDWGlwUzRja04xYkppcHNwWl9Nc1ZFTTRveEtBbDhr0gGeAkFVX3lxTE9kUVhEQklycEZMSl9Sb1dWTEtQYVd5cWplLXFPZjY5UXFYN0NUOVBxM0FoYUZ6YjIwak1jQURWRFNDQmh3N21NQ0pzek1Hcm9Udl9xNlMtdmI0ajZTVEdBWnI3OHBDMGlJV2JaWTNHalVLdUF0M3psX0g3aUNxYmY1Mm90UGRpNTdwTHlYUVQwaWVUY1NoeHJxZUhQQUNaTHNRUHA3ZmZlYnVPLXp1WHVTUFFFTmNsVnkzQ0tlV0ZHRFFRUENjWW9wLUk0NFBiTUxXaXVMUU5qeGMwU0ttTUJ4R1dEeWllc3FPU2t0eXp6NGpCU1J0b3NHRmRVQnU5VjlaeVE4ZnNxS3JsTDVCOGdjVDN4QVBNX3JFMjhzUVE?oc=5",
+     "published": "2026-11-30T06:36+00:00",
+     "source": "The Manila Times",
+     "title": "Viddo AI Launches Remote MCP Server, Putting 76 Video, Image and Audio Models Inside ChatGPT, Claude, Cursor and Gemini - The Manila Times"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNDhLaGYta3V1eHFHMG9tUzJoZmRyYUtfNDZDQ0FjTmNpVVQxRXloRmdraUpsUU92Q1VkM01lVEJfWDJUUk1vdV9iLXpTNC11V3lOQjRNMU5lSzZxRHVKTnFpX0I2R2NlNUpjclU0RDk3VXcxSUZOeUFFZXJienpjeUFkcW9yc2U3V19FYg?oc=5",
+     "published": "2026-11-30T06:14+00:00",
+     "source": "ForkLog",
+     "title": "Anthropic Denies Allegations of Intentional Errors by Claude - ForkLog"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbXVaX2p5WUF5QzBZekN6aldfdVJoY1V0VU1WY2VuYllqT2VLUFVMQTI1WXpVazlGYzdFRlZEblY4MFhhNnBPTXdwNmFmb3FJNkJiY2ZFRXIwRTU5V2F4SzQxWlZreUMwQUEtenp5U2FPVDMwbE9naFdwelpsVzg5eGxRVjdIMUNZS3ZlSzQ0cms4OWdhcnhyeVJtNVYwN1ZQdk5sUA?oc=5",
+     "published": "2026-11-30T05:18+00:00",
+     "source": "The SOFX Report",
+     "title": "Anthropic Denies Claude Sabotage Claims After Study Finds 62% More Steps on Tasks - The SOFX Report"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DUnJYRnhKVWNMaEs4ZmdSV3Fiejg5T25mdXJUQjlNa051ZjVhMXpPZnZyNTF5STJLT0J0V1RJLTkyeDIxOEZuZzJTR3lVTWlqSE1sZTJrYklwYl9ydXdOSTJyRDl0ei0wLWplTXdKaWJGVW5wbFE?oc=5",
+     "published": "2026-11-30T02:25+00:00",
+     "source": "BigGo Finance",
+     "title": "OpenAI Tests Private Inference: During Model Computation, Data Is Locked Inside Chip-Isolated Enclaves That Even Employees Can't Enter - BigGo Finance"
+    },
     {
      "feed": "Google News: labs",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNld0NjdtX1E5WWdlOTd6ZDJMOHhkczRHN1lTT3gxTkNxVllyOGI2eU5sVWRRMkdNZVhqdVR1Rzd4OERoS1ZQR2VTWmlDajdLYUFqNF9UWURpQnpOWHJZc0dKWFRvbFRYc2ozNlE4TG5WdlFLWGFNcnNKdFpRR0lkTEpGc3hnd1RXNmFmQURhMXIyZEhLS0N0WQ?oc=5",
      "published": "2026-11-29T18:51+00:00",
      "source": "MLQ.ai",
      "title": "Thomas Nagel calls AI consciousness 'just ridiculous' and faults Anthropic - MLQ.ai"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ2luaEVQajA1X2J5YmkyV3FWeWhQY29EMzFPbDE5d01WbklKcWFoLTdQS1pnMFJjOGNWbmlHNmVyRjRfV3UwNVVScEVuckFIRmZjbHJvXzNFbjFWdWhrZm9YTlFfVlRUV3VQZUNURmdEV25lVGF2cjlQX1lmRzkyd3JDOVhMeEQ2Q0hTbk42M2tQU0R2T1dpeHgySmFKd2EwcnhsNUJIVE5JMlYt?oc=5",
-     "published": "2026-11-29T17:13+00:00",
-     "source": "Superpower Daily",
-     "title": "DeepMind lets AI agents control computing resources for Gemini experiments - Superpower Daily"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd1VnMGNKdU1kZDBlWUtOOEZRNWZxc2tlM2ZKSFF2SnNwUFl4SU5oNUREbmY0TUpPclg1T0ZjVzRwaDlKY3RVck1pTXNyVHA3TDlIOGwtY3BNTEdxSFZRXzd1bURvV2xaaXljdEF2clJVZkpOaWNUa3VoMDhfeFY2Z25mOFFGaEl3NzBuM082WWZOQQ?oc=5",
-     "published": "2026-11-29T16:39+00:00",
-     "source": "shattered.io",
-     "title": "DeepMind Credits Self-Improving AI for 4 Gemini Releases - shattered.io"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVG5rY3RnX2pnWmcwV0hhVTVmN01EeC11MC1DQS1NYXdIVlRxak85NHlhZF83WHFVaFhJNjFJWTYxWG5EejVTcWpmR3dRQ3FtZkhjTmI4RC1zSFJyTU9hZGlqR2oyaVpHYVFMMmpWekwtMDd3M1E0Z1VCcTViWmpnMF9CRWl4Q25yXzcweHd3?oc=5",
-     "published": "2026-11-29T14:18+00:00",
-     "source": "MLQ.ai",
-     "title": "Anthropic's Edwin Arbus says Claude isn't trained to sabotage work - MLQ.ai"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc3lGTjdiT19XNF9fNU9FUVZoclpmTmVnaXBpR0U4eTdUUmxSN2hIdmhWb0h0aTYxcTJqa0JfdFlSeEtjd2YyR3hrLURQVTBLOEtmdWpiRnVVMVIyMVlKVlFzaWNGOUFWdzlCdm5tWlBfSkNMWmhKZl9uanJtMGJyRFhaSXJrXzhacldSeE0zS1BKeHFPbm94cUxzcFhnUEYtaEZ6ZWdRQjhfQQ?oc=5",
-     "published": "2026-11-29T12:37+00:00",
-     "source": "The Decoder",
-     "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development - The Decoder"
     },
     {
      "feed": "Hugging Face",
@@ -170,5 +170,5 @@
    "industry"
   ]
  },
- "fetched_at": "2026-11-29T20:40:25.526044+00:00"
+ "fetched_at": "2026-11-30T08:39:46.222651+00:00"
 }
