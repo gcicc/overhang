@@ -744,6 +744,12 @@
      },
      {
       "date": "2026-11-09",
+      "model": "muse-ember-1.0_max",
+      "org": "Meta AI",
+      "value": 0.7263157894736842
+     },
+     {
+      "date": "2026-11-09",
       "model": "claude-fable-5-2_max",
       "org": "Anthropic",
       "value": 0.9508771929824561
@@ -765,6 +771,12 @@
       "model": "qwen4-max_xhigh",
       "org": "Alibaba",
       "value": 0.7859649122807018
+     },
+     {
+      "date": "2026-11-17",
+      "model": "gpt-6.2-sol_max",
+      "org": "OpenAI",
+      "value": 0.9263157894736842
      },
      {
       "date": "2026-11-17",
@@ -2819,6 +2831,12 @@
      },
      {
       "date": "2026-11-17",
+      "model": "gpt-6.2-sol_max",
+      "org": "OpenAI",
+      "value": 0.9621212121212122
+     },
+     {
+      "date": "2026-11-17",
       "model": "gpt-6.2-astra_max",
       "org": "OpenAI",
       "value": 0.9684343434343434
@@ -3348,5 +3366,5 @@
   },
   "source_url": "https://epoch.ai/benchmarks"
  },
- "fetched_at": "2026-11-29T20:40:21.710945+00:00"
+ "fetched_at": "2026-12-01T02:31:37.712871+00:00"
 }
