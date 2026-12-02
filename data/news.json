@@ -3,111 +3,146 @@
   "columns": {
    "industry": [
     {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWC1RN3h3WmRybVF5NXNmbFpnUFM0MzJQbWNVeHdXUnVtWF9ZcEYyMHJpQjhXemc5Nk14cGNrdmdwcTJSZ0lIbUlHdHZXMDVadnhVcXRSTndKU3pKdGpsRlNqRldsd2M4SFVDeG8ybVJXQTRJakJkVjg4Tjk0QXJGd1JJY042V1Y4ZTE4R1NGRlJkVS1hXzUyRUhGOFVkdw?oc=5",
-     "published": "2026-12-01T01:14+00:00",
-     "source": "Startup Fortune",
-     "title": "Moody's sees the $1 trillion AI buildout pushing more risk onto lenders - Startup Fortune"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPX1dwdDRtU2w0Q2dSWW1ESHk4dFhKMThjOS1nc2dQSFpnbm1NUl9UOWMzVjFBZndoQU8ydUczYUdDRG1VdWRHaWpLb2RZMUEwcHRET0ZjNEk0NUFuRnJBci1KZGJ5Y1hmb181bXA5U213QkFQWjRXNnFIR2cyU2kxanFxTkZhWXlBQ3FYTEw0RGxvYVQ1aktNVVdhdXR3amxMX3g1S25HRDVFVXJRa2RLdGlGSk9yczNFT01YTklSdFhtb1RLcUhGeXJOdDdBdG40cGFDOFktTWZfbjRnM3pDQ2NFVW13dWVoY1lrazVZazBkTGxYRVpSYjBFY280aVJ4cEJPTTZB?oc=5",
-     "published": "2026-12-01T00:18+00:00",
-     "source": "Stocktwits",
-     "title": "SKHY Stock Slips Premarket After Korean Memory Giant Reveals $38B Expansion Plan Amid AI Hyperscaler Capex Frenzy - Stocktwits"
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WZHZnTFFCb1NTRTZfVlNDbFFseVNEZEQ2OEszOHo1OTVuVVp0SzUwbU4zWXNuZG1pOWZaUW11d3A0VkxWdzZYV0MxUHo4Q25zaWVSWFRZU0Y5aWxYQk4yNFNvNzZaR2VVUzB3?oc=5",
+     "published": "2026-12-02T02:53+00:00",
+     "source": "SuaraGarut.ID",
+     "title": "Anthropic CEO Proposes Five Principles for AI Regulation - SuaraGarut.ID"
     },
     {
      "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOVZ1bU9VZzQ1NDJhLVV2RDRyWXFMekpPaGlCV3VUMk00RmNIek1mQy1JX1hzMDltdi1vWktNZTdFSEJkMHpuM1ZmUG84WWxJUnF5VlgzVmMzZ05BQk5iYW5mUzl4Z241cEZGWUU4MUk3b2JtTDh1QzFrVjJlaHc3YlloNk52VnhfVmY4?oc=5",
-     "published": "2026-11-30T23:55+00:00",
-     "source": "Wisevoter",
-     "title": "EU Ban on AI Nudes and CSAM Takes Effect - Wisevoter"
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbGp0QWQwOXFxblZISlBQVWwyTGRsQm95RXVCLXlGR2VfMFdVQU1Cc3RqNWU5MDNqeDZ6Z0pnVXlPQVh0UWNoRzNOSE9aY243UXEybGhhR2o5dWQ3dWYtT0tuemJmMWtucTZVMUpESXNpcjdvMFBQNWZrU1JjMDJobVA4N3ZkUlVjOHFMYUhB?oc=5",
+     "published": "2026-12-02T00:23+00:00",
+     "source": "CASRAI",
+     "title": "UNICEF Chief Urges AI Regulation for Child Safety - CASRAI"
     },
     {
      "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaUxnZmVtOWRhSVZXVnBkRDBJQmJrVDRlSnZadmhldXZDXzc3RzJmQTA1VVAwU2ZEX1hWRjJxcEs1d2NfM1JUaXVHTVpoUGJkd1ZLQXBWeC1VV1NYLThNQk5GT0VFMDl3VUM2am5PaFhtU3RRNjBvNTR3TjBtaEVja1Z1WWxkZTBKclY1aWJuS3ZBUEk?oc=5",
-     "published": "2026-11-30T22:39+00:00",
-     "source": "WVPE",
-     "title": "Critchlow adopts AI policy for mayoral campaign - WVPE"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaUZPNGpVeWJpTmdya2N3MTExUEhtRFE3MGFsN0dRNXpFYVg4Sm9hUk5XZ2RQRmd6LUpHY1dKMENZdTZTaTBldUxBQ1gxajdPMUZsVkd4dVBtM2NaZUxrcjZTVUdDWTF6NzRUV1R2VjYxcERKaXpWTWN0S1I2WE16NDZjTGx2ZkRzMkt6RW5vZw?oc=5",
-     "published": "2026-11-30T22:27+00:00",
-     "source": "explainx.ai",
-     "title": "SageMaker FLOPs Meter: EU AI Act Fine-Tune Tracking - explainx.ai"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd3pfdndHQmhleUVYVW1EZXdEZXFGQkUwODk3TmJsalNGYkx0X0E1LUNmVjhoanRkZjlxbUpRclNvTWphYkZ6T2tISXlnbEU5ZU1sWEd3QUd5RVBEb3ZiTnJuSFpVaExPN18xcTdqTXNfaXQ3Zkx5LXh4TlplZUNuUVJTN19PWHJsZUJmVzgxdlIwZS05aDdGQ21ZS01UbUNoU0htR2xyS2pwdnR4WmY0aTY5LVpwZw?oc=5",
-     "published": "2026-11-30T21:28+00:00",
-     "source": "SiliconANGLE",
-     "title": "Dario Amodei outlines AI policy suggestions, Anthropic\u2019s internal safety efforts - SiliconANGLE"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WUW42Q3pQYUZwMjR4M19vbmxIMG0zYnNKeFFCN1NtQTA1cUxNdFNLX1htVGpRRW54bmFzTVYzZ2FmT3JObUNtbzltV1JuLUwxTnRZSndQY2szVzUxNjZiUUppUlJMdUUxUzN3MzN0SXlTTkZIamZDLTRFRnJWUQ?oc=5",
-     "published": "2026-11-30T21:25+00:00",
-     "source": "Crypto Briefing",
-     "title": "Anthropic pushes for AI regulation, and Cleo Capital\u2019s Sarah Kunst calls it lobbying - Crypto Briefing"
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQWh2c090Yy1xanczaEdBMm44TXBhbERRLUJ6VWxpNmNDbVdVbHNfTUF0WGhhbjBTUHBtVlZESld5V1E1UkNObXFnRnJ3UlZaemYzYW5YWkJ6YWUwd2JLdjRPR0FNZC1zYVFaT2RCRnItMC12RTVDV19UbHFGZnQwUXM0dmo3WldZQWtpRmg0ZHZzN1RpcmJ5ZEpVMXNPYXB4OUVaYUtQSWhDaFFUMXZLZQ?oc=5",
+     "published": "2026-12-02T00:00+00:00",
+     "source": "Bloomberg.com",
+     "title": "Watch What's Next for AI Regulation After Jensen Huang Hearing - Bloomberg.com"
     },
     {
      "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqZzBnOTA1WmJoRzZXWU0tdWIxQTZqeEZBZjlVOWlFUnBMaUVURVZtcmVlc09rTktNLUFuQzl5OE1NTlVMVW8tbS1objBtSUJHZ01nbEY4TllGX3Ewb2RJ?oc=5",
-     "published": "2026-11-30T17:32+00:00",
-     "source": "BigGo Finance",
-     "title": "Google Lost $500B in a Day. Why I Wouldn\u2019t Sell.\uff5cThe Prof G Pod - BigGo Finance"
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNUtKdFJyOTlyeDM0VDNLajBxZWFOZzFZdkVhbFBndkd6czI5VjhJeno4eko0VldPSmtBSmRKNllvTFlXMlhyOExzRDFsaDVXRGdMaUR3azRMVlFJbHZnSVpDYjktTjlqUE1PUDhsal9nZWRHVHh0dllINFh0TEUxVEtpSTk5RjlmVjFkR0REcHJpUG5RRWZiTHBpc3JZV1daQnB6YXdGTjFOOHQ4a2Nj0gGvAUFVX3lxTFA1S0p0UnI5OXJ4MzRUM0tqMHFlYU5nMVl2RWFsUGd2R3pzMjlWOEl6ejh6SjRWV09Ka0FKZEo2WW9MWVcyWHI4THNEMWxoNVdEZ0xpRHdrNExWUUlsdmdJWkNiOS1OOWpQTU9QOGxqX2dlZEdUeHR2WUg0WHRMRTFUS2lJOTlGOWZWMWRHRERwcmlQblFFZmJMcGlzcllXV1pCcHphd0ZOMU44dDhrY2M?oc=5",
+     "published": "2026-12-01T23:44+00:00",
+     "source": "TechPowerUp",
+     "title": "Giga Computing Unveils New NVIDIA Vera RTX PRO Server at NVIDIA GTC D.C. - TechPowerUp"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORks4TmZtSnRBeTBnT3prSUJibVA0R2lvQi1BVWJtVmFKelM1eWczVFYxX1RiamNhY3VESGxkNG1Id1ktU2pyZTN4S3dFYnBKcllVNlRZcE1YbmstOWpfelpLN3VNTDFKVTdtTlp0bThXWWhiYUFCcERkM3NnVkx0M0wtaVA0SFdHR3Z0ZWpZakpnQ1VqU2pHdW5tOG5rYW5JUGQwR0FQUjhYWGt6Z3ZxSDU5NA?oc=5",
+     "published": "2026-12-01T23:15+00:00",
+     "source": "Thomson Reuters",
+     "title": "What the EU AI Act\u2019s Article 50 means for professional work - Thomson Reuters"
     },
     {
      "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSjF1blVZTTBKRGZqVlc3dG80d3hzaU14LTdnbEFzMUlLVTdhcWZqU1F0VUhPcm43UDJ2bDB6QUotRlY5TVgzdDM4MG5LTms0TjY4SGltZzBHcW1nSWNOLTFJTWpvV0thdjYtSlA3NlhwcU1ZWms4emd3aGdUbHBGV0ZxN1F4SjFVZUc5Y3JVaEZTQQ?oc=5",
-     "published": "2026-11-30T17:20+00:00",
-     "source": "Seeking Alpha",
-     "title": "Nvidia: The Central Bank Of AI In The Crosshairs (NASDAQ:NVDA) - Seeking Alpha"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOenZoNy1ZbzluZlJvYi1DQVdhcEpRbEVGejljRk1YODFlUEd1NkxYLVpBVFRDd3FYUmJkUWFZalBMY2xyMHQ5Ni1JM2ZyS2xJOGllMXlwVEgzNy1TaTZ6MzRtVjBXZ3hZVGpwOTN3RkdubE9tNmV2RDdMM2tlNkxocXRyVFBIRlJGSllZ?oc=5",
-     "published": "2026-11-30T17:15+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaEpPZzJXdWZGekJuTVJaclVjbm9oaUJZZ1U2aVJzenZyVU4yM081TzdQZUoxTXhydldqV0l4ZzItZzBCR3lkZm1hcFEtTFo1bmVvbnphdnAybUpKTDFRYlpuZUpNNjNjb0UzaUUwMmJtTjQ4X1lpeGotbzZtdjRkYzNvZGluN2ZSWWU4dXBySnZ0Umt2d0FDY0JKdUZLVjdZdXE4VHdDSWIwNmF5ZnFVUnV6YUZtXzA1dmxLMzVTTlYteTZQalhpZUdiN1BCX2prVTQ3SEthZW05RUpSajBYOFMyUQ?oc=5",
+     "published": "2026-12-01T22:46+00:00",
      "source": "TradingKey",
-     "title": "Arista Networks Inc Stock (ANET) Moved Up by 5.34% on Nov 30: A Full Analysis - TradingKey"
+     "title": "AI Debt Risks Mount: Why Borrowing by Meta, Alphabet, Microsoft and Oracle Worries Investors - TradingKey"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMmo1S2tzT1ltcm53TWg1NTViVUJ6VGdmY2pNZW1tTTBPZlQ0cktKVDJlREl4bEQyT01mMURZbEZNR0Nra0F5dDJ6RXRZTDUtOFlYdThmOUQtNTJxQ2NoNGxJVWdjVHNHT1Rld094WGl2NTY4Zlh4VDV2LVFmM2Q2M0JKT2N6eU1JVzZkajgweWY3bmQxNnJTMTJzMU9EN3Y2ODdIRUhLekd2VDc1RmQ2QkJJWG9jTjRQ?oc=5",
+     "published": "2026-12-01T22:09+00:00",
+     "source": "Digital Journal",
+     "title": "Why every small business needs an AI policy as workplace adoption accelerates - Digital Journal"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOei0xbHp6LTBZcFpYS0JadEtSRmU4SkZIZlVyY1Nzb1hnREdERXBZaEJNdVJQX2dWRHhROXNadGI5UTZzMTlvblBxZHVJUkEwQjVrYTFjRzlaeGFJN2VDMHNjUTJ3ZzZibF91RWtKRThVMElSX3JhQVBiV1VYLXBWNWFnMjZpeDJUMFBzbGhaR0p1TkxPR3FOeWl5Vko4bXVD?oc=5",
+     "published": "2026-12-01T20:35+00:00",
+     "source": "RealMoney Pro",
+     "title": "Key Takeaways After Chip Comments from Nvidia, Amazon and Google - RealMoney Pro"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVXd2c3k2TlVWbm9VaU9ZTmY2Z2pMZGhHME5WNjdfN2hEbkJLaExySUwzblpNM3BKWVlGR1Q1RERKNE9rU19VQWxCTm9kdGtzemEzY0FsQUtOQkN1T3JQUU9yMWN1TWs4R0xaNGw5akFzdUZtZ0trNDJNVHNWVElvQ3k0VEM0SG4xcHAxQWd3SWdIZjZqRVdmWWhnN1g1NHRuZDZCRGZ3cDVHRDdGWGRianBYTkE?oc=5",
+     "published": "2026-12-01T17:44+00:00",
+     "source": "Data Center Dynamics",
+     "title": "Moody\u2019s: $1tn in capex for AI buildout in 2027 amid growing debt concerns - Data Center Dynamics"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOejJJb3A5U0g3SnJVSVM5TUtZTkd0RUZQblV4cXpFR04zUGU1VVdralJ6YXBwaHM5WlB2bndWbDNESmRGRmtEWGNaQUdwZjZuSEY2WFJjLWYwT0xUOEh4bGR4ZlhKbktOdW5zNUdWclJXbHN3YW9zd3lnYXVocF84M01vU09xLXVoRW1vd2ZiWnAtdERkclBOUVVZUlI5dTgtOF9lNWk1bTdTX3pMV21iWFk5Z2RTck9zZ09yTXFUcU91TnlG0gHKAUFVX3lxTFBsWEFfaElURlA4OGFCQ1VTeG91M0U2ZFV6YmY2dDlOb2s0a1Yxa2NJVElYRjRlaEktUVNxb1o5Z2stazNVek1oeVJmcHpETG5SNV8wdnZIbUhBN3ZfaXpjT2h4TWZWM3JPQThmZ3ludVJlTkQtUVR6aERWR0lVT1lDX3VlTU9WUFZBS0cwVUdxSUhEZnZnWjRVWXhLUU83RXBjbEhpUy1VOFhDOHBzQWM5WWtDN1JDQ3B2U0FkeU9DMmZ5S3dOdFVpMHc?oc=5",
+     "published": "2026-12-01T17:12+00:00",
+     "source": "Simply Wall St",
+     "title": "What Does Amazon.com (AMZN) Selling AI Chips And Office Apps Change? - Simply Wall St"
     }
    ],
    "labs": [
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Kd3JVRDBlbjhPWHN2cFA5TWRpcjc5UjV6c292YnMtbGJvNzZfQl9fNkRYM0paWjhsMGhDX0VfWkpWVDVzSE1ucUNBX2pWcHJSUGhqWWF4NHg?oc=5",
-     "published": "2026-12-01T02:12+00:00",
-     "source": "TRT World",
-     "title": "Anthropic sounds alarm as AI cracks encryption, delays next model over safety fear - TRT World"
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRmR6SmRnSXQ4WEloVGozMHNMWEFSX214LXNsSTVwRHJBRkYzS2JvaTYxc0cyNnNRLVNjLXBsUU5NSWc0NVY4YUtkUXFTNzFFc0xaNDhEUUN2T3pxZmx1NUdCVWcyNVdFRld3WFVaaUlVZTJSZzFuOW85eW1HbkJCTExLbkpFVldEb0J6M1dTX2pmeDFRWmtZWk44cC00MUtROHozLTBQQXFud2pyemJvTw?oc=5",
+     "published": "2026-12-01T21:03+00:00",
+     "source": "GeekWire",
+     "title": "Sam Altman makes AWS cameo as Amazon and OpenAI expand cybersecurity partnership - GeekWire"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQREF4YmlONHRwbC1nYW9XM2xPUWYzTG9uanRoRkk4WDJRYUJrajBlWUlhSmZOVk5fUGJtRVRyX1JOWGEzME9ERUgzTUk3MFh5SzFqQUxma1JXUkxJNGdqazNyeHAzWXFSUF9maV84dll3QmFueGlaal8yVGxCaEJFNGdLWmRaSlNYRE43X2ZKc29GWHRmR2RoVW1kYXA?oc=5",
-     "published": "2026-12-01T01:51+00:00",
-     "source": "SFist",
-     "title": "Day Around the Bay: Anthropic Delaying the Training of New Model Out of Safety Concern - SFist"
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUmZ4YlhCN0tMdk1fSkx5NGowNzQxN08ya3JHTFN6ZjZZTnc3NjNYdmg1dFFjbl9UYnFtZU94dFVXRXQtTkFQSTJSLXJyNjZWdUpLUTNWMF9WamgzZjdQY0NuTk5ZQkdxYmpjZmFNRl9ISzdJN1VaQkZsR0FRV2VzbFFXZHlfVGxndHZUSHBFSWdkT3R4N0E?oc=5",
+     "published": "2026-12-01T20:53+00:00",
+     "source": "WORLD News Group",
+     "title": "Anthropic pauses widespread release of new advanced AI models - WORLD News Group"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBkOTc5R1VKd0pRVHBmTGVwanpXUWpyMmhwRFBBOVd2UkFrR2VCUUdvQlRMOG5RSWt3dU9EaFQ1dzJ3SFFBNTVMOUI5Qy1sNEprdUlj?oc=5",
-     "published": "2026-12-01T01:42+00:00",
-     "source": "36Kr",
-     "title": "Breaking News: Anthropic Pauses Next-Generation AI Model Training \u2013 Critical Emergency Postponement Announced - 36Kr"
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMHR6QmozeC04NGt3dWNsb2hVeUdHdUtpckdrQmFlNVJmc21IOU1vR1lLcU5mVmpXOXVHVGZKbS1VYnJERmNUQzg1S3h3R1Q5V1dQN05kNHE4Y044ZHpwWDhaS2NsMkFYS1BZU1RraWtCZGIxSUJJZ0tBamk3ZWZuOThBazRHdll2S2NXbmxXYXBpVDI5VGFrVHc2T0RHVWtFWDlTQw?oc=5",
+     "published": "2026-12-01T20:51+00:00",
+     "source": "Anadolu Ajans\u0131",
+     "title": "OpenAI's GPT-6.2 Astra cracks UK's toughest cyber test in just 5 hours - Anadolu Ajans\u0131"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5Q1FWYmxFSG8zMzloQU16T3BzdjlxemJZQVpjRERDYTRRTm9ZekV3b282aS1aODVCMDdvclNnMGQ5ZHc5OFdpZlR0YlNBbzZaR041ZkY0R3hkb194c3FFclZROUZ5XzY3MUs2LXhuUEowR3JXRHc?oc=5",
-     "published": "2026-12-01T01:35+00:00",
-     "source": "BigGo Finance",
-     "title": "Jefferies Says Google Leads AI Model Race; Gemini 4 Neon Drives Perplexity User Defections, $400 Price Target - BigGo Finance"
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSGs3UWZ0SFFsYUNNaHRXTEd3LXhveG5JblZKcTZ6ZlQ1NmkwZWVtOHlLQVdhWllqbHhtd2JLME9MRXE2Vm9TU3RoQjVwTnZvbENqSGhsak9NY1NEaHlkZmtqNXo2Yms4ckFZZlJNV2FscHhyMHF0cTF3Q2tXR1JmeDZDcG05UDQ?oc=5",
+     "published": "2026-12-01T20:38+00:00",
+     "source": "Yahoo",
+     "title": "Amazon launches new AI model to undercut Anthropic and OpenAI - Yahoo"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcE1tc0JrY3lWVFBMMTROU0hqcE9qTjJ3U0FObjRPRGdKOHJWVHk1OFJvUUJoVHJtNV8zdko0Nk1oZ1RKdGlCSUFtSlZYRFYwTlpTN2RVNzh3OEhBQW1Ha0tyV1F2UWhaRXZiTGNDNk81cFdGYW1OdmRkaG03MlphNQ?oc=5",
-     "published": "2026-12-01T01:29+00:00",
-     "source": "Crypto Briefing",
-     "title": "Google\u2019s Gemini 4 Carbon model claims proof of Hadwiger\u2019s covering conjecture in 3D - Crypto Briefing"
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd04zTzNDYWxiNTQwLUptZGZpMVE0blZrajFmcDl1UXhISlhobW1fQTJyR1RqOUdPTXM5N1ZIcndMb1B0bDAzYTRXRnNaZXJ1Rno3WE4wekFqSVJXZktzNm9mdEpNRzUxeFNJOTdSazZRNlowaTJmVi1pSWdrTkpwcHJiTjZvWHZycFY3czhndlREa3EtNzJSSTNITGpQV2x5?oc=5",
+     "published": "2026-12-01T20:24+00:00",
+     "source": "KKTV",
+     "title": "Anthropic delays next AI model and calls for speed limits - KKTV"
+    },
+    {
+     "feed": "Google DeepMind",
+     "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+     "published": "2026-12-01T17:01+00:00",
+     "source": "Google DeepMind",
+     "title": "CellGemma: Predicting cell responses to help accelerate cancer research"
+    },
+    {
+     "feed": "Google DeepMind",
+     "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+     "published": "2026-12-01T16:58+00:00",
+     "source": "Google DeepMind",
+     "title": "Accurate scientific data curation and citation verification with Google Antigravity"
+    },
+    {
+     "feed": "OpenAI",
+     "link": "https://openai.com/index/openai-aws-reinvent-2026",
+     "published": "2026-12-01T16:30+00:00",
+     "source": "OpenAI",
+     "title": "OpenAI and AWS expand partnership at re:Invent"
+    },
+    {
+     "feed": "Hugging Face",
+     "link": "https://huggingface.co/blog/allenai/dr-tulu2",
+     "published": "2026-12-01T15:56+00:00",
+     "source": "Hugging Face",
+     "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments"
+    },
+    {
+     "feed": "Hugging Face",
+     "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+     "published": "2026-12-01T15:50+00:00",
+     "source": "Hugging Face",
+     "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA"
     },
     {
      "feed": "Hugging Face",
@@ -118,45 +153,10 @@
     },
     {
      "feed": "Hugging Face",
-     "link": "https://huggingface.co/blog/allenai/olmicro",
-     "published": "2026-11-30T16:17+00:00",
-     "source": "Hugging Face",
-     "title": "Introducing Olmicro: Small, efficient hybrid models built in the open"
-    },
-    {
-     "feed": "Hugging Face",
      "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
      "published": "2026-11-30T15:10+00:00",
      "source": "Hugging Face",
      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion"
-    },
-    {
-     "feed": "Hugging Face",
-     "link": "https://huggingface.co/blog/nvidia/autofa",
-     "published": "2026-11-30T13:56+00:00",
-     "source": "Hugging Face",
-     "title": "AutoFA: Towards Targeted AI Improvement"
-    },
-    {
-     "feed": "Hugging Face",
-     "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-     "published": "2026-11-30T11:16+00:00",
-     "source": "Hugging Face",
-     "title": "Edge AI in wonderland"
-    },
-    {
-     "feed": "OpenAI",
-     "link": "https://openai.com/business/customer-stories/netomi-2026",
-     "published": "2026-11-30T08:00+00:00",
-     "source": "OpenAI",
-     "title": "Netomi unlocks the agentic web for the enterprise"
-    },
-    {
-     "feed": "OpenAI",
-     "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-     "published": "2026-11-30T00:00+00:00",
-     "source": "OpenAI",
-     "title": "People must remain in control of the future"
     }
    ]
   },
@@ -170,5 +170,5 @@
    "industry"
   ]
  },
- "fetched_at": "2026-12-01T02:31:43.101208+00:00"
+ "fetched_at": "2026-12-02T02:58:21.762521+00:00"
 }
