@@ -2,7 +2,7 @@
  "data": {
   "series": {
    "ARC-AGI-1": {
-    "generated_at": "2026-11-24T14:51:18.628Z",
+    "generated_at": "2026-12-01T18:47:36.661Z",
     "points": [
      {
       "date": "2023-11-03",
@@ -110,7 +110,7 @@
       "date": "2025-04-05",
       "model": "Llama 4 Maverick",
       "org": "Meta",
-      "value": 0.0438
+      "value": 0.043333333333333335
      },
      {
       "date": "2025-04-05",
@@ -260,13 +260,13 @@
       "date": "2025-05-28",
       "model": "Deepseek R1 (05/28)",
       "org": "DeepSeek",
-      "value": 0.2121
+      "value": 0.21
      },
      {
       "date": "2025-06-10",
       "model": "o3-Pro (Low)",
       "org": "OpenAI",
-      "value": 0.4433
+      "value": 0.4166666666666667
      },
      {
       "date": "2025-06-10",
@@ -290,13 +290,13 @@
       "date": "2025-06-10",
       "model": "Magistral Medium",
       "org": "Mistral",
-      "value": 0.0591
+      "value": 0.055
      },
      {
       "date": "2025-06-10",
       "model": "Magistral Medium (Thinking)",
       "org": "Mistral",
-      "value": 0.0612
+      "value": 0.06
      },
      {
       "date": "2025-06-17",
@@ -1972,7 +1972,7 @@
     "unit": "fraction solved"
    },
    "ARC-AGI-2": {
-    "generated_at": "2026-11-24T14:51:18.628Z",
+    "generated_at": "2026-12-01T18:47:36.661Z",
     "points": [
      {
       "date": "2023-11-03",
@@ -2164,25 +2164,25 @@
       "date": "2025-05-14",
       "model": "Claude Sonnet 4",
       "org": "Anthropic",
-      "value": 0.0127
+      "value": 0.0125
      },
      {
       "date": "2025-05-14",
       "model": "Claude Sonnet 4 (Thinking 1K)",
       "org": "Anthropic",
-      "value": 0.0085
+      "value": 0.008333333333333333
      },
      {
       "date": "2025-05-14",
       "model": "Claude Sonnet 4 (Thinking 8K)",
       "org": "Anthropic",
-      "value": 0.0212
+      "value": 0.020833333333333332
      },
      {
       "date": "2025-05-14",
       "model": "Claude Sonnet 4 (Thinking 16K)",
       "org": "Anthropic",
-      "value": 0.0593
+      "value": 0.058333333333333334
      },
      {
       "date": "2025-05-14",
@@ -2194,7 +2194,7 @@
       "date": "2025-05-14",
       "model": "Claude Opus 4 (Thinking 8K)",
       "org": "Anthropic",
-      "value": 0.0452
+      "value": 0.044444444444444446
      },
      {
       "date": "2025-05-14",
@@ -2206,37 +2206,37 @@
       "date": "2025-05-14",
       "model": "Claude Opus 4",
       "org": "Anthropic",
-      "value": 0.0127
+      "value": 0.0125
      },
      {
       "date": "2025-05-20",
       "model": "Gemini 2.5 Flash (Preview)",
       "org": "Google",
-      "value": 0.0169
+      "value": 0.016666666666666666
      },
      {
       "date": "2025-05-20",
       "model": "Gemini 2.5 Flash (Preview) (Thinking 1K)",
       "org": "Google",
-      "value": 0.0216
+      "value": 0.020833333333333332
      },
      {
       "date": "2025-05-20",
       "model": "Gemini 2.5 Flash (Preview) (Thinking 8K)",
       "org": "Google",
-      "value": 0.0212
+      "value": 0.020833333333333332
      },
      {
       "date": "2025-05-20",
       "model": "Gemini 2.5 Flash (Preview) (Thinking 16K)",
       "org": "Google",
-      "value": 0.0198
+      "value": 0.019444444444444445
      },
      {
       "date": "2025-05-20",
       "model": "Gemini 2.5 Flash (Preview) (Thinking 24K)",
       "org": "Google",
-      "value": 0.0254
+      "value": 0.025
      },
      {
       "date": "2025-05-23",
@@ -2248,7 +2248,7 @@
       "date": "2025-05-28",
       "model": "Deepseek R1 (05/28)",
       "org": "DeepSeek",
-      "value": 0.0112
+      "value": 0.011111111111111112
      },
      {
       "date": "2025-06-10",
@@ -2380,7 +2380,7 @@
       "date": "2025-08-07",
       "model": "GPT-5 Nano (Medium)",
       "org": "OpenAI",
-      "value": 0.0088
+      "value": 0.008333333333333333
      },
      {
       "date": "2025-08-07",
@@ -3010,7 +3010,7 @@
       "date": "2026-07-09",
       "model": "GPT-5.6 Luna (Max)",
       "org": "OpenAI",
-      "value": 0.5954
+      "value": 0.5805555555555556
      },
      {
       "date": "2026-07-15",
@@ -3942,5 +3942,5 @@
   },
   "source_url": "https://arcprize.org/leaderboard"
  },
- "fetched_at": "2026-12-02T02:58:16.590153+00:00"
+ "fetched_at": "2026-12-03T07:45:54.937554+00:00"
 }
