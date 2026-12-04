@@ -4,82 +4,145 @@
    "industry": [
     {
      "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZm1YWm0zNGNjMGI3aWNfY2hYS3BnZUV2Q0lUUGNFS1pFTVg1SDRablRpeU5iNEFjZXRta09uMk03SnoyZnk1X0pwWTBmcE1rRzF3NzZJOV92OS1IREVacnd0eHdnbEc3bmFiYlUxOHlWc2llejZMRm5SNm8tbk1ZQXNOdFVhV0J1dmpRTklsOEE?oc=5",
-     "published": "2026-12-03T07:23+00:00",
-     "source": "Nokiamob",
-     "title": "EU Bans Non-Consensual AI Sexual Deepfakes Under AI Act - Nokiamob"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPZ3ZmeWFoY0NGOTlTTkdUNjdKbDZJNXp5VXBBdDlFRDdTMzZKRjl4Ml9WcW1ERm52WkcwTHZWX1owY0tGWGtyNUNUVkItSFlNVU1oYnl3X21jSW1JcC1Rdms0X0FseS02ajN6bGxEMWlIUWNCRlVsU3BuZG1pU3Uwclp0dVRvUkU2S0VDZVI3ZTZoUUNuWmZuNXVURklyeDY3NEJEMU5uY05ucWFMdnlSTVFWSHpUUUVVZkRoVl9kSVZmWnhOVjhoLTZpQWhBWlk1a3VYcTVzU280UFFma1ExSzhfWDhpWVQ0ZExObDZ3dTZWWWtt0gH6AUFVX3lxTE5HVHk5Q3lET2NhZFJjQzlCSlUxRjBlVl8xT0NCSWsxOVpydTJ1cWhBcDZONXEybmo5aFdpU3VZeDZPemloMDU1WVBSc0M3VVJ2NWFZS185ZkZYZ0huMDJZVTBWbnJaY3ZaWEduWHIxRC1jME5IdnA0S1Fqc0FSdEh6dHNTMGI3QUNxMEJpQ1FPZUNKTzN3Mk9sOEZ3dEt1bGNwNS1LZUJLYzFhMUdyYVAzQnlRNkdrdjBQbS1ZZV85dXJLOV9mc3d0ZXFENncyaVJjb0xqQkJ4RTh1OEcxcW1RUFNGTDE3ZkJMRDdUYzJsRGJJb2p0N2dFd1E?oc=5",
-     "published": "2026-12-03T07:16+00:00",
-     "source": "India Today",
-     "title": "Anthropic says AI regulation needed, frontier model controls must stay with democratic countries - India Today"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aSVdSVS1RWlJUdUw3WWhwaklSODFYVWltNExhSVgxeFhoUkJNbTB6eEVlcFN1ckg0ZFlXbXRQS3NBVHFGZmhlNjRaM0xzUEFBZHpFU0FVTmt4NWZNd3BpblNuZEhfOTcyeGxwbG82ZWtfc2huT0RPV2l2Nmc?oc=5",
-     "published": "2026-12-03T06:35+00:00",
-     "source": "CASRAI",
-     "title": "EU AI Act: what applies from 2 December 2026 - CASRAI"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYWMwVVBIRWZ6NkI4SVRudjRicVNmQkNkZHRkOU8tb3BadjJWWEJtQXR1SnF0MjVueXIwSTRkN1pDVU8xRHRfSmlpVzJNek1fb3hUNk41MDl0dERxWWdZMzZqaWhxZHFlYmg3WlRqdnFrcVFLSGtDWDk1LWVyVmZ0VFhoN1BhMHYwLXJOZTVEY196cVQ2?oc=5",
-     "published": "2026-12-03T05:04+00:00",
-     "source": "healthcare-in-europe.com",
-     "title": "What the AI Act actually adds to clinical AI - healthcare-in-europe.com"
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tX0tCSzV3S1BJR2dKUkJZa1hRUmVSTTJoc01mVk1UZWI5dHBuLU8xZmk5UVVBMkJGMUJOWXZNWUxXZ3NzbEJKaEduNUg2UlR5V2pQQnBkSXRkcGxaazFUUDRKRnpFMTZmWUFHOFktY2t1Q1NkR2p1X0FCN2Qyd2M?oc=5",
+     "published": "2026-12-03T23:22+00:00",
+     "source": "AOL.com",
+     "title": "Debate grows over Florida data centers, AI regulation - AOL.com"
     },
     {
      "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXSFRzdml5NUtad3Q0ZGFITDhxeTlKbzA0VlZnTmM0M0FxYlF6ZUg5U2hVZ1c2U201MkhEaWF0UTZtVU5jR0hyaUx0cGl4Q1pVRWRPcV9HUURxc3VYR2ZiRnpKUXJXYmdMeG9SdEVDZDJMRWtUcEE?oc=5",
-     "published": "2026-12-03T02:07+00:00",
-     "source": "BigGo Finance",
-     "title": "Goldman Sachs: Global AI Investment to Hit $1.8 Trillion Next Year, With Financing Shifting From Equity to Debt - BigGo Finance"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPS1VaOW44M0JnbkJaQ1NkZnByam1FSlhBNVMzVnd0enpwczR0T3lndUMxbWZEeVNxN1R2dmkyUGJWMVcxOUpSV2gtVGdJS3pQS3JFbFEwWWF1NnUzWnBOdWJZcF9aZFM4OXhBRlJtRlhqYjgxTnZpRGtlZlBmLTZjYzA4VS1ic0ExQk1XWV9nR0ZRNW40Q3pBUFg1cnMwZl92aGN4N1A5X0RIQ2lmOUxsSU5yRmFjejljY3QtTEhuWEFnN1hGOE1tblc1clJwYmx0QUE?oc=5",
-     "published": "2026-12-03T01:35+00:00",
-     "source": "KGW",
-     "title": "Oregon Sen. Merkley on AI regulation in the new Congress - KGW"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaEpPZzJXdWZGekJuTVJaclVjbm9oaUJZZ1U2aVJzenZyVU4yM081TzdQZUoxTXhydldqV0l4ZzItZzBCR3lkZm1hcFEtTFo1bmVvbnphdnAybUpKTDFRYlpuZUpNNjNjb0UzaUUwMmJtTjQ4X1lpeGotbzZtdjRkYzNvZGluN2ZSWWU4dXBySnZ0Umt2d0FDY0JKdUZLVjdZdXE4VHdDSWIwNmF5ZnFVUnV6YUZtXzA1dmxLMzVTTlYteTZQalhpZUdiN1BCX2prVTQ3SEthZW05RUpSajBYOFMyUQ?oc=5",
-     "published": "2026-12-03T01:10+00:00",
-     "source": "TradingKey",
-     "title": "AI Debt Risks Mount: Why Borrowing by Meta, Alphabet, Microsoft and Oracle Worries Investors - TradingKey"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVlNqc0dmU0R0TEp3aE1QT214S1VQWjJDYzItaVo5QTFuQnpCUHBOYjhfMlBoeHZyZGFtNE85VjYtVkpOaks1c1Ftd19vLXo2ZHZVLS1FeHlueWsxVi05TFFLQWo0Q0JRQ2Y1bmppSVUwM0xtNmpKZ0p6SnpRZEpCeHJXZDkxZnlwdUktdlZhc3hGeWxwOHozRUMxRlozdlJMSjc0dkUzZVcwRmZ1d1E?oc=5",
-     "published": "2026-12-02T22:29+00:00",
-     "source": "Yahoo Finance",
-     "title": "This Chart Highlights the Biggest Debate About Hyperscalers Right Now - Yahoo Finance"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVU1vTERFTTFucHViT1pTUk1SN1hkY290UEVLQmdZVzNSZTg2RzQ2dUU4cVNtYldmMVNCcHJXRlJheU55M0F4TlBnRFJWTzFnRnVpTEdpVzU0TmVZb2ZFQk8zUWRmS2Z0SlFHeERQd2hGMVB6ZFJBRjVMUzhlT0xvZndlanByU0hYc3NVVnBfS29zalE4cjZJamN3MHNEN2g1RUVuemI3bHo3ai1DZU96RGMzNlotZktkWXF4cTNwRHBfTjRKRW5Z?oc=5",
-     "published": "2026-12-02T19:18+00:00",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSVB1b3dNVWtZZmhSX3JYRGVJd19HTWE2MkhIZFNMRG94dVJWS28zNEEwZ2FNVkw5NW5mRm54VU9pRHo1S2JQd0ZKeEdWRkpjX1d0NlpkWWFMakl3aFE4MENHNUN6bXpCeVZaU196b05NcWVvQ1h2LTJKV01tVDIxZ3VWUThPdEFRYmJNZlJFNEQwc2xnWWk0MFVYd2ctc0Z3UXJQN2xxM0lOOUF0TkhUV2IzLURReWlKZmZsalhTVnNtVXc3?oc=5",
+     "published": "2026-12-03T23:14+00:00",
      "source": "TIKR.com",
-     "title": "Nvidia\u2019s CFO Sees No Sign of an AI Capex Peak. The Buy Side Is Pricing One \u201cProbably in 2027\u201d - TIKR.com"
+     "title": "Marvell\u2019s $80 Billion Target Already \u201cAssumes a Significant Moderation\u201d in Hyperscaler Capex. Time to Buy? - TIKR.com"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOb21Fd3ktb1NtQ2Z5N3FMRkFEZ3ZjcE9QRnREbG5QcUZhalRxTEE3WTJqWDdvY3lEcS10T0s5SlR2TENWZXlPVlViRkRDajlGemhaZU40amFjRTFGZWRnTmZEU0RfanZfLW1rRXNuOHNHdno5blM0Q3U5TEdEd2RkRUwwTlVpZw?oc=5",
+     "published": "2026-12-03T18:42+00:00",
+     "source": "Baltimore Sun",
+     "title": "\u2018Too much at stake\u2019: AI policy vote delayed by Anne Arundel school board - Baltimore Sun"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qWEdzUnc0d284LWpVS0ZZdHlMQTBPbXhzNlNOOFFzbHE0WGMwMTVPUHYwcUlQV3hYb3Rzci1xaFRPcGpYLVZUNzF3SmNlYVh2N2NURWpLNHJhVFN0ZnNEZ3UtTHgycmVXajhXQzBCQmM?oc=5",
+     "published": "2026-12-03T17:18+00:00",
+     "source": "Observer",
+     "title": "Google\u2019s Classroom A.I. Decision Raises a Bigger Question About Who Controls Learning - Observer"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb24yZWVSNFZqVjlaYWFSNmhSb2VXWmlYS205Mmh4YXZ5Y2h5Zlg0SXJMVHFWN2lOcE96YXhVbGVfMmdiR2pLb2tmQmhzbDg0UmFldEFkdHFvTEpFd0lscGJwMTN3cXdrMWRZd19mYlRwMG1LczEweVBfU2YtMFBaT1VkVk1PaVZlMlM5NlZITkdycHVlRDhsSEFHaUxaOHRj?oc=5",
+     "published": "2026-12-03T16:49+00:00",
+     "source": "IAPP",
+     "title": "US House subcommittee weighs AI policy options amid growing cyber incidents - IAPP"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAtaVVma19oQldCQndxSVk0QkN5bURCLWdTT3ZJUElKWHFsakNFQXVDRW14cTdRbjlkWl9tZlVEOC1sZl96SDl3UXUzdnREMDllMzNpR0FJT2w4WHdvOTBCTDJkTXkwX1NuU0RyempoR2NFNlo0OTEtZmpMdw?oc=5",
+     "published": "2026-12-03T15:29+00:00",
+     "source": "Legis1",
+     "title": "House Lawmakers Clash Over AI Regulation Amid Cyberattack Threats - Legis1"
     },
     {
      "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WeE93ZU5UU3JoT2w1Mk14WExDak55SGt6Q254bzdLem0wbXp6UmVEamRDcFNTVHRfV2FxZmhySW9uMWNZYW1PcjN3MEhUMFZQRk5qUkxZQW4tc3N0SmtUTUY0cmk4bzl4LVVDNEFhZw?oc=5",
-     "published": "2026-12-02T18:06+00:00",
-     "source": "Crypto Briefing",
-     "title": "Nvidia\u2019s capital spending nearly triples to $4.4B in Q3 - Crypto Briefing"
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNU5RbUMxbWRQWVA1Q3E0VWY2d3A5U0dRNjJDTm5QWHg0SG5MZjBjSmI2N2xjM3dXLTVJVFdmemFYZWFIbVJJZElSaDhaLXZzcEdoSmk3MU5zOXIwa3dPamNheW9DNXFDVF9IOWZ4QUlOXzhwdUgxemxOcTM1U3FiN1E4LXZ4VG9MSG1nZld5aw?oc=5",
+     "published": "2026-12-03T14:02+00:00",
+     "source": "Seeking Alpha",
+     "title": "Apollo: Peak AI capex growth is already behind us - Seeking Alpha"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ1dDMXBWYXd0TWU5M3NqUVk1ZUR2bHh2bGJVM3hsWldNWUVhdHM4VzdDWkl3NDVIYTI0YjdQZ0xhZ0dkWjVodkdzZWxiTzladGdub2VkNzZhT0FVZnpONUZGbDYzX0w1alN4YkRRYTZrbzNTakZlVl9ZRDloNGM3OUVGQTJNR0NQU3Z3OTFLOUlMQmVVSzhjdHNmbXVFY05ReWo4TjB3aDk?oc=5",
+     "published": "2026-12-03T13:11+00:00",
+     "source": "Apollo Global Management",
+     "title": "Peak Growth in AI Capex May Be Behind Us | The Daily Spark - Apollo Global Management"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jS3EwM21kSjZQdmw3QW5ObGlhNnZGQzN5NGtoYU1HTHg2SEt3ZmtFblczZEF0cW1oYkQ1OFZucExUb3dKX1BEWmJod2o3Q3dMZWNoemJ3QzlvZjQ?oc=5",
+     "published": "2026-12-03T12:08+00:00",
+     "source": "BigGo Finance",
+     "title": "Steve Eisman: AI Capex Is Half of US GDP Growth \u2014 and the 2027 Reckoning Is a Financing Problem - BigGo Finance"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb2tScVJQNk53a2JwTW9ZQmttSmRmS1dranZQN2lza0RQSnYwVElNb0FkdXJ0dnJCdl9lRmdTUTBNOGhxbmdza1FrdVpzOXRkbXFHeE5uMm1hVTd4X0dlSzFkbVBTaVcyMmFNS0otc1RDa21SX2dFU2FudEZVRmY5TEhrSUJabDR0aTdoN09fWDlGZjQ4dkdKengzSm1GZmVFWTNMb0dNN0pPQmRQS0hUTFhnWEE2Y1k?oc=5",
+     "published": "2026-12-03T12:00+00:00",
+     "source": "TradingView",
+     "title": "5 Tech ETF Areas Breezing Past the Magnificent Seven in 2026 - TradingView"
     }
    ],
    "labs": [
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdlJ1SmROaXlrU2RQdVpmY3dLQWx1MWt6UVVnTExBVDJjdkpQVW93VFpnMWxOLVRmcWJZckNKWUZySGpmWi15RHBnRFNXR1NjdFBMbktNNkJhaGc5UVRyOFFxR1l3VUJEUllkRnMwekpLbDliWTFWVkkwUjIzUTc0WTJ2WTdtSDRIS1k5LTNxOWVmZnVKQXlnUUdNdDRTVGN4aDIw?oc=5",
-     "published": "2026-12-03T05:41+00:00",
-     "source": "Business Insider",
-     "title": "OpenAI and SpaceX Are \u2026 Friends Again? - Business Insider"
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNXl3cWgtM09qTGYxS1ljc1NPMXRVNXh0SGpOd2xsNFQwMk52dy1tSFdReWZpM3J1SzFuajhwUkhmQ2tiUEtuNl9kOGx1TEhuazBkbnZNU3ZxOVVDelcwNXRoME5Sdjc4R2RPMU96eE93anlCNHN0NWhFMkNyMFlDbWZqcGRtVjZjc3VpV1M0YmZDaDFoS2pQNm9RdVA?oc=5",
+     "published": "2026-12-04T06:15+00:00",
+     "source": "Forbes",
+     "title": "Google Blitzes Ground-Breaking Gemini Models - Forbes"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQNlQ3ckhZRndYOGg4bkJQd2hXckpENXNIT3Q3Q2J1VWY5ZHlIU3ZtbDBjZlk1cDdZakJYWWxBTXgwVXY2aXhJS1RzY0ZrVE9KbjdsYUhpYXE0cWFya3BHZjVtZkxQNlIzQ21FbGZBd3NrU2t2Znp4aHZ4Y2NJNmd6Smh2cXJfcXNIRmlTaFV4UnNsN0dXTTVEcTRmSE1qNWE1WU5QNURYUUlRcU9SOVkxczg2WjVQTV9JcDYzMC1LeW0zQ0ZmM1YtVFVXYlBHcHNxci1ld1IzTS1ROTBjMFlJZ0Y4QTE2RWdpdzhJSzJqSkhHRzNBQ3c0MGlkWUlPZkdYeFE2VEg5c0RDYzVOX2c?oc=5",
+     "published": "2026-12-04T01:51+00:00",
+     "source": "VentureBeat",
+     "title": "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap - VentureBeat"
+    },
+    {
+     "feed": "Hugging Face",
+     "link": "https://huggingface.co/blog/qwen4",
+     "published": "2026-12-04T00:00+00:00",
+     "source": "Hugging Face",
+     "title": "Welcome Qwen 4: Cutting-edge intelligence on-device"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSjV0Ql9pRnFQNHVNWGlRTGs0dUxlU28zSVY4TWctd0g3V1hzamUxZUxjLXlwVi1nRERfTDlJLVBWX2hoeVZtanF0YWZsdFE0S1pBWUI3ZW9nUlBCaUpNNlQ2NkpEaDJlMFdacWlqR0g2RFNva3BWMTVvcTlmVUYtN0F0Y2VhUmtKeW5TbFQwV0NvTzQ?oc=5",
+     "published": "2026-12-03T20:17+00:00",
+     "source": "Unite.AI",
+     "title": "OpenAI Reports Rising Evaluation Awareness Across Model Generations - Unite.AI"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNUpVWEYwNUlKMWxFSXlIZllkZ3QxcFhTbFozeGtuRWItNmtfWUpkSFg3SUVvMmhDOXJXcUZfT0s3RW1nZHBsaXV0VUhSWlFfYUZJSG5NOGNYMlFpWE1HUjdDcVp5OFFjTDNzeTZiREhlWEdRYk91VEhpQmZzWWtkcGlGQzdrcllS?oc=5",
+     "published": "2026-12-03T19:12+00:00",
+     "source": "Interesting Engineering",
+     "title": "OpenAI finds models are aware of safety tests, may alter behavior - Interesting Engineering"
+    },
+    {
+     "feed": "Hugging Face",
+     "link": "https://huggingface.co/blog/allenai/molmo3",
+     "published": "2026-12-03T15:55+00:00",
+     "source": "Hugging Face",
+     "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5CSlQ0U3RYbzRwSFh3WWY0bEtmdk9ONDZOc3Q0RE1IS2lwXzVXLWVUZWtzcVl4d2VPRlpDZ2kxU0dydzcxRDhaZ0N3T3Q2VnhUOUZYN2xlS2xVMnR2MVE?oc=5",
+     "published": "2026-12-03T14:30+00:00",
+     "source": "The New Stack",
+     "title": "What Anthropic, Nvidia, and Reflection look for in a trustworthy AI model - The New Stack"
+    },
+    {
+     "feed": "OpenAI",
+     "link": "https://openai.com/business/customer-stories/intuit",
+     "published": "2026-12-03T14:00+00:00",
+     "source": "OpenAI",
+     "title": "Intuit and OpenAI build NightFalcon to secure complex workflows"
+    },
+    {
+     "feed": "OpenAI",
+     "link": "https://openai.com/index/how-we-measure-alignment",
+     "published": "2026-12-03T12:00+00:00",
+     "source": "OpenAI",
+     "title": "How we measure alignment"
+    },
+    {
+     "feed": "OpenAI",
+     "link": "https://openai.com/business/customer-stories/pillsbury",
+     "published": "2026-12-03T08:00+00:00",
+     "source": "OpenAI",
+     "title": "Pillsbury is rethinking access to its collective legal knowledge"
     },
     {
      "feed": "Hugging Face",
@@ -89,74 +152,11 @@
      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs"
     },
     {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcmxWdVhCNmhHYzc3eFQ0blE0Y1lLc2NyLVVRRTdkYlotU0dOcU5SVHZ1c2REcmdrZjBNSzE1QW83LXFZZHdHZjA5N0lIRzVqRHRubzBFSzJkdFNKbm5heWszTF9ES1lwcU53NWJ1aHMwUkc5dndVSVd4aFVwUWlkR3M1cEUxZWFCSVUyUEdxdHpNaXlwbURsdjE2VmFnLXRjbEhLS3BhZE9YMlN3UzI3MjA3T3NnbWU2dklBQ0Nn?oc=5",
-     "published": "2026-12-03T03:16+00:00",
-     "source": "SiliconANGLE",
-     "title": "Google\u2019s Gemini 4 Live and Gemini 4 Live Translate models are much faster and smarter - SiliconANGLE"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU2NtM09pQzVBdHNDY2RtWW5wSmh4WDZKM0JZeGQyWkswNVpHQ1BmNWx6MzNfbmtrY2VIQ25JWlJpdnhlb3UySGoxTjdzWVBSVy13R2JCX1JlV09MT09HQUNzb0VDTmw2QXZ3LWFWRzM0Y3YzcEtZQThpdTdvbTNfeFE5cTlfVEJF?oc=5",
-     "published": "2026-12-03T00:36+00:00",
-     "source": "shattered.io",
-     "title": "OpenAI Astra Comes to Grok Build: 1 Deal, 0 Terms Public - shattered.io"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSjF1V2tweGRJa1pESjdZbmtlN1lzQmV3WXlITVBmVlAwWE0zT1E4VUNLVHpFc1E4b2NUQ3N1Vnk0aER3T21IZ1FteTdlQkFBNHhVcWFic3hBcjN6SjhoM2xDeUdVZDltNTdwb3RIRDZJUFRrYlZ5RTV0eFp0Zjh2a1VlOURFZU1RWHpUU0pDM0hEaWZYY3hLdmlfT2ViYXphbFZCM2ZQZ294SklxRHc?oc=5",
-     "published": "2026-12-03T00:00+00:00",
-     "source": "The Information",
-     "title": "Google\u2019s Gemini Becomes Hottest Distillation Target in China After Rivals Crack Down - The Information"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVUxlSDdFMGVqUTk5bVptUnNiRU5LT2JlTFNKaDZwWG5uMEMwcmRjcFpDMVotZVUzS201TWdhQjR0eWZTOGR5YzRRRTdDdE5TTXRHYmJ6Tk1SWDNtdl85NFhIRHpvWHRUUEdqZHktSWxQNmNvV2lsUGZ2aWhNeTVveWU1WTFrOEd1c0dCdk4zQThZVEdYMEVPdGcwd251dDVX?oc=5",
-     "published": "2026-12-02T22:18+00:00",
-     "source": "The Information",
-     "title": "AWS Helps OpenAI and Anthropic Models Run in Private Data Centers - The Information"
-    },
-    {
      "feed": "OpenAI",
      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
      "published": "2026-12-02T20:00+00:00",
      "source": "OpenAI",
      "title": "The demand for frontier intelligence"
-    },
-    {
-     "feed": "OpenAI",
-     "link": "https://openai.com/business/customer-stories/leave-a-nest",
-     "published": "2026-12-02T20:00+00:00",
-     "source": "OpenAI",
-     "title": "How Leave a Nest\u2019s CIO caught an outdated slide with his dot"
-    },
-    {
-     "feed": "Hugging Face",
-     "link": "https://huggingface.co/blog/allenai/molmoweb2",
-     "published": "2026-12-02T15:59+00:00",
-     "source": "Hugging Face",
-     "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning"
-    },
-    {
-     "feed": "Hugging Face",
-     "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-     "published": "2026-12-02T15:06+00:00",
-     "source": "Hugging Face",
-     "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You"
-    },
-    {
-     "feed": "OpenAI",
-     "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-     "published": "2026-12-02T08:00+00:00",
-     "source": "OpenAI",
-     "title": "Joint statement on transition to post-quantum cryptography"
-    },
-    {
-     "feed": "OpenAI",
-     "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-     "published": "2026-12-02T01:05+00:00",
-     "source": "OpenAI",
-     "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots"
     }
    ]
   },
@@ -170,5 +170,5 @@
    "industry"
   ]
  },
- "fetched_at": "2026-12-03T07:45:59.659908+00:00"
+ "fetched_at": "2026-12-04T08:01:53.812580+00:00"
 }

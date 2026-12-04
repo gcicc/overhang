@@ -795,6 +795,12 @@
       "model": "inkling-2-mini_xhigh",
       "org": "Thinking Machines",
       "value": 0.4105263157894737
+     },
+     {
+      "date": "2026-12-01",
+      "model": "Ergo",
+      "org": "Amazon",
+      "value": 0.6982456140350877
      }
     ]
    },
@@ -2681,6 +2687,12 @@
      },
      {
       "date": "2026-08-14",
+      "model": "qwen3.8-27b_xhigh",
+      "org": "Alibaba",
+      "value": 0.8920454545454546
+     },
+     {
+      "date": "2026-08-14",
       "model": "glm-5.3_max",
       "org": "Z.ai (Zhipu AI)",
       "value": 0.9090909090909091
@@ -2864,6 +2876,12 @@
       "model": "inkling-2-mini_xhigh",
       "org": "Thinking Machines",
       "value": 0.8680555555555556
+     },
+     {
+      "date": "2026-12-01",
+      "model": "Ergo",
+      "org": "Amazon",
+      "value": 0.9154040404040404
      }
     ]
    },
@@ -3378,5 +3396,5 @@
   },
   "source_url": "https://epoch.ai/benchmarks"
  },
- "fetched_at": "2026-12-03T07:45:55.095615+00:00"
+ "fetched_at": "2026-12-04T08:01:43.787743+00:00"
 }
