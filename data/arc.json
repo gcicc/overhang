@@ -1972,7 +1972,7 @@
     "unit": "fraction solved"
    },
    "ARC-AGI-2": {
-    "generated_at": "2026-12-01T18:47:36.661Z",
+    "generated_at": "2026-12-04T23:23:47.831Z",
     "points": [
      {
       "date": "2023-11-03",
@@ -3929,6 +3929,12 @@
       "model": "Inkling 2 Mini (XHigh)",
       "org": "Thinking Machines",
       "value": 0.4930555555555555
+     },
+     {
+      "date": "2026-12-04",
+      "model": "Yi-Chia Chen @ Fields Model",
+      "org": "ARC Prize 2026",
+      "value": 0.9125
      }
     ],
     "reference": [
@@ -3942,5 +3948,5 @@
   },
   "source_url": "https://arcprize.org/leaderboard"
  },
- "fetched_at": "2026-12-04T08:01:43.667638+00:00"
+ "fetched_at": "2026-12-05T20:40:24.319126+00:00"
 }

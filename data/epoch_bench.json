@@ -797,6 +797,12 @@
       "value": 0.4105263157894737
      },
      {
+      "date": "2026-11-23",
+      "model": "glm-5.4_max",
+      "org": "Z.ai (Zhipu AI)",
+      "value": 0.6736842105263158
+     },
+     {
       "date": "2026-12-01",
       "model": "Ergo",
       "org": "Amazon",
@@ -2878,6 +2884,12 @@
       "value": 0.8680555555555556
      },
      {
+      "date": "2026-11-23",
+      "model": "glm-5.4_max",
+      "org": "Z.ai (Zhipu AI)",
+      "value": 0.9053030303030303
+     },
+     {
       "date": "2026-12-01",
       "model": "Ergo",
       "org": "Amazon",
@@ -3396,5 +3408,5 @@
   },
   "source_url": "https://epoch.ai/benchmarks"
  },
- "fetched_at": "2026-12-04T08:01:43.787743+00:00"
+ "fetched_at": "2026-12-05T20:40:24.460417+00:00"
 }
