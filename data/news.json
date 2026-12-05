@@ -4,31 +4,66 @@
    "industry": [
     {
      "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUWtQV1Z6ZHE2OXhaTEt0S1FLYnJTY2FnR0Nlc1pHRWhkOVFHN3k1SFhtd3N0bEJqODV3aDRHT2RpUXF0TUhIVjBmMFEwWEd4MV9Yc1Z2ZTVaRVk1V1dMTnQzV3NIVGNzTmpQYXM5c0xpeUwwTkpWeTVXRFdVemlUYlV4U1I2Yk1PNUZSMklIbkNRblBlMklWQ2hpeHZaWVJhcnN3clc4VERieUY5NnFRQVMwTjZtOEhk?oc=5",
-     "published": "2026-12-04T20:00+00:00",
-     "source": "Nasdaq",
-     "title": "Bill Gates Urges US Congress To Prioritize AI Regulation; Warns Of Cybersecurity Threats And Risks - Nasdaq"
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOWQtekQySFkxRFMzMUN0ZjU3MFMyZEFKUlhtWlAyUUtYX25zOXVxc3pFTm42WXFqanNPeWxqZ2hDVWwxbFI4TG1rR1JDTnVhTWZzUGd1by15YUs0Y0xMRllHeC1MY0VvTHZMcFBKeGFsUDhPNlg3aWhPVU1rMzhPSzRiU1hXU2UxN0VIckttSHplbHFKVTNHZkJ6NG4?oc=5",
+     "published": "2026-12-05T07:32+00:00",
+     "source": "CASRAI",
+     "title": "EU eyes AI Act proceedings on OpenAI, Anthropic - CASRAI"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMk43bkNTV2FTSzZSNnAxR1dNeUlMVHlDdnh3dGEyNHlGMHhfc3VqXzVjd29KYldWRnZSQmFtQUxMckw4eU9SWENaWGh6bUdfenhNVWE3Z2tQUjFrTVdmNEUydGJXdFlWajBnLTdvdDFia2lvbkZoampDS1FqVzk2Q3lMN2Q1Y3FWeEJ3X2FmcnF0MUpHVkE?oc=5",
+     "published": "2026-12-05T05:43+00:00",
+     "source": "Dealroom",
+     "title": "EU readies formal AI Act probes into Anthropic and OpenAI - Dealroom"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaUt1dkxqN21pSU9mVUQ2c1BXdm9icGVoeEZUdWRxakE2M1k1OVF4NTN1WjE5OXRlRGRmZE01aXJPOWJZOENpbXZua21HUEFHZkt1T2YtMTFYN0NPTmZuQUV3c2pON1FibWNPanNvNU9ndEFpTzIyY2tVdmswaEZQcnhGcWI?oc=5",
+     "published": "2026-12-05T02:00+00:00",
+     "source": "FOX40",
+     "title": "Gov. Newsom vows more action on AI regulation - FOX40"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzTzJpbDZBNklKaURwNjhaRlBzZzdIcEVNU2hZNmR6b3pONEpOSS1fc3NOY1oyeU00Szg0ZUNFaGFLbUFMNDV6QzZRRmsxRnpIQnRjVFFoZ1Z3bEdwNWfSAWNBVV95cUxPTHdJNGo1SjlFSUQ4YWNqSzdJYWszOXRmM2p1dERuenNjbXdlcnZKNzJkdnNTWXNtZUNsajJSeF9Hcm5XSFQ5d1pMcGVvaEFvN2Z6TWFMbGN1ckROb1dmbFk2aE0?oc=5",
+     "published": "2026-12-04T23:34+00:00",
+     "source": "FOX 5 New York",
+     "title": "FULL: Rep. Ryan on his re-election win, AI regulation in NY - FOX 5 New York"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10N0NQeEEzc1A2YWdWbW9uU1dmQU03NktubkpBYWE3SEpaNW9UM3V4RFc1R2Z2ZUR3S3hqZ21KZjZUZHdtLUcyal9YY0pBT0RtcFVBbnAxQURyYWc?oc=5",
+     "published": "2026-12-04T23:08+00:00",
+     "source": "BigGo Finance",
+     "title": "Eisman: OpenAI Revenue Plateau Threatens AI Stocks Making Up 60% of the S&P - BigGo Finance"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZThMY2dTT3dYNVR0NzctNWVPckstT3lRaGJORTdCcGxEYlczMzg1UU5fLVp0SVVIY0FQd0VJT1c3c3hHYVBTMDlVLVhtSGR2dFIwNmhyT21vVlRhcU83VHR4NFNrNHdkUWJiS0ZIOWpBSkdOVFVKS0F4QVNWLXhGajctM3ZONzRJQ2g1UmEzZWVpTkNUOHNHZmdLbUlzSHhicGQ2QVQwNC0yM2lyTkJaVUdTdEs4NTdvaGFhamxpX2tiZHZmZ3c?oc=5",
+     "published": "2026-12-04T22:08+00:00",
+     "source": "TIKR.com",
+     "title": "If AI Slows, Trump\u2019s Top Economist Says US Growth \u201cWould Be Slightly Negative.\u201d Nvidia Carries That Weight - TIKR.com"
     },
     {
      "feed": "Google News: chips & capital",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYXRPczY5SjJQZTRMdGRqMUdMWWxKeXd1eUNxMUdZN3Zic3hVdGVXN1dyaWYyX182WnRDdU1xVVVMdWpJREd0YUFLejRTemk2c0lZczRJWjU2YmhrZU9IX1F6djF6V0c3Q3ppaElMbTFzUmJubkJzT3doQkdQaDFmX1ZVaXNOQXdPLS1xTGV3Z2x0ZC01NFM2ckZ5RE9xazJjaC1UNllKYlFPbTFTOTJ4ZHh3?oc=5",
-     "published": "2026-12-04T19:49+00:00",
+     "published": "2026-12-04T22:08+00:00",
      "source": "Bloomberg.com",
      "title": "Futures Slip on OpenAI Revenue Worries, Looming US Jobs Report - Bloomberg.com"
     },
     {
      "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUE5XVTVhYU5CRHl5T0FOQ3BTUmhjaTJOcU5WelluZ2lldVFEVW9Bd3FlNGpkQ1NHMTUydjBUYzMxTXN3dDlNUklGN2xBMkJlMHhRSWFQSmdQNU9vc2phRnpnN01CUDZTX09DdDF3QW5lZmlIRFVXS0VtNWttd3N0WERtUUNHWE5CM2R1VHp0Z1paUkdXLVJVRjI2YldvdFpTZmgxdk9xbTNHRVlHTXRNTg?oc=5",
-     "published": "2026-12-04T18:45+00:00",
-     "source": "GovTech",
-     "title": "Academic Offenses Prompt University of Kentucky to Review AI Policy - GovTech"
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQmUwS1J5eTFiRVZTSi1wVjZ2VF9QbVJmTFA0NXRTODRDMlRSSTc1ajZtUnhwT1hCaVk1VGZqN0dCU2NuNGZHTzh3bkZfSFh4T2ktOGhTNk45T09JYm9abHU4UEJXb3ZUaWM1UnlZNXM5YkNlRDlJYnFUR1A4RUZHX2tFV295a1BSZ25sYUNhZDA5M2lnZkdRc290bGJFeC1xbndiQmlHZDZKV2V1aVAyVw?oc=5",
+     "published": "2026-12-04T21:33+00:00",
+     "source": "Euronews",
+     "title": "What AI policy for France's next president? - Euronews"
     },
     {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Db3F4ODN1WVNTQ3lEWDZKb0FyTUlJQndmdzAyQjloeUpTcE1QR0VERkpmdmNDaE14VWRzanVSem1YWkVrNlA0WUVMMXEtV0hRTTctQzBqaGhVa0VHWTNUc0p5Y1JoLXBmNlE2UV9XYXlnU2wzRC1LOA?oc=5",
-     "published": "2026-12-04T17:46+00:00",
-     "source": "Legis1",
-     "title": "House to Examine AI Safety as States Move to Regulate Technology - Legis1"
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYU9qWUc5R0c1TkFodXZaR3l3dDQ4b1pGcW00SDNucUNfUFl3ZVJwMWNrREg3VVBpRUxZZEFOS2xVNm5NcEt3b29OZ2dJc0RYWFVIeU1qTUpQbEJoX3RiMjNKUV9FWkZha095VUhyU3M1M3hpTkZXSFhKMnJLbU9tejkwWm4tMGlIeUdocWJaVmx5elZoMEpRX3NKRDZSem1S?oc=5",
+     "published": "2026-12-04T17:43+00:00",
+     "source": "Morningstar",
+     "title": "Strong Demand Keeps Hyperscalers in Buildout Mode - Morningstar"
     },
     {
      "feed": "Google News: chips & capital",
@@ -36,44 +71,30 @@
      "published": "2026-12-04T17:33+00:00",
      "source": "24/7 Wall St.",
      "title": "Prediction: The AI Boom Is Just Getting Started for This Magnificent 7 Stock - 24/7 Wall St."
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBESDV5aVVfX0JxNkZCT1BMbTEzbkJIZ0dXd196cGZBVW1wak9WMUYweXdOWFhSUzJWaVpDWHFiSG42bi1ITXBEbjQzRE1lTXhwMHFteS1rTXowdko3eS1JRUUya3p6VVhjYlZzOEtzbHpNdjliR0ljQWU2cw?oc=5",
-     "published": "2026-12-04T16:18+00:00",
-     "source": "Seeking Alpha",
-     "title": "2027: The Year The Momentum Dies For AI - Seeking Alpha"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd0lQREVZLS1nNlBXNnhYY0o3bW5nT2RnaW1mM1BITnNTWFQ4R2ZndlRhQTlIU0tQbEg3WEVNTHpha2p5eTQ0c09KTnFValZ3TXhvejgzS3NUVFRSblVwSng3T1kwSnN3cFNxNklDRXhpalBHNXR1SmliV3dDM0x3RlNsTTJwN3hWMWdmYjFvWXplMUhjOFpSMkpQS0w4YWNKVVE?oc=5",
-     "published": "2026-12-04T15:31+00:00",
-     "source": "INDIA New England News",
-     "title": "Ro Khanna Calls for AI Regulation and Taxation to Protect American Jobs - INDIA New England News"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxNzdtR0I5VHkwRHdKRG5KekZCaEhOVU1va3NHSDlLMk5wZFhSRDU1cko0QnRNQ2o4TWpyb0NaRkdqVEc2aDI4R2VjUWlHa1ZjZDU5QlA1T2VPaUd3VFV6SVNfMzgtNFpwNXFqbGRRQ094LVY0YUE?oc=5",
-     "published": "2026-12-04T14:25+00:00",
-     "source": "BigGo Finance",
-     "title": "AI Capex to Top $1 Trillion in 2027, Moody's Says, With Cerebras and CoreWeave in Focus - BigGo Finance"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVWkyUFlzZThKcGpPWENjV05jd3FCVHZpVlVuUEVQWG16dGRvUEc2TVBnbVFVUkhHMHdyQkJzQXNaR1M4eEY3TGFHXzhlSENpeW02S3JyNGhIbW9xdFBSb2l6QzRiQmN1VVB5d1ViNXhFZVg3djZaQS1zNFh6RDBYNVBtZ2tJOUU?oc=5",
-     "published": "2026-12-04T14:13+00:00",
-     "source": "Newsmax",
-     "title": "Futures Pare Losses After Weak Jobs Data - Newsmax"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQlU1ZC1PMl9jNWd0R19TRU1pQ0ZlU3BhcldzZHl0OWxNS2hEcWtzUEFJN2gyVDl2YjIzaC1oTnVlTGxxQ0FiNUg2Y25mNDlIVC1TOTlHOWJORG9Wb1hxc0RscXFWVkVDQUxnYkZ1QnhHOVM3UEg5ak5rV2FZUEJiX2U3OTJkNEtEVFZKUnJRVEpwaGFpUVZPZGMwcENORFE?oc=5",
-     "published": "2026-12-04T09:23+00:00",
-     "source": "Williamsport Sun-Gazette",
-     "title": "Williamsport students seek input on board AI policy - Williamsport Sun-Gazette"
     }
    ],
    "labs": [
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kQ3ZZNnhQVVIzUlFTNy1EdGVmdWNiTTNlRW1YR0stZmNFcmNGZVh1Q0RMd090V3BJSkx1eEV2QkcwclNKQW1ERjZCTm51ZGx5UzFlbzRiWWVuWnc5bG9tNjJ6Rk9SZzhtek1R?oc=5",
+     "published": "2026-12-05T02:07+00:00",
+     "source": "OrcaRouter",
+     "title": "Anthropic Model 4: Inside the Unreleased Claude at 178.6 - OrcaRouter"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcGZyVW5Uanc4bXBBLVJBalJHZWZTSmkzV0pCLXNSN2dWWE9MeE1iMFR3RzZLdmUxa3Q2RHBhYjl6a0x1NzBvSDBIQmx5Q3FPR0NKcW5FZUtyS0ZMZ2NiU2l3bFV5a1c1MUFpQWhFUVBWNVY0cUdvajJkRTZ2TE40MVRIMUV5VUdXYTJrZHdYczRLLWlIdlpMTU9xMVRaNHZjNnNyMFdJYzBGNjY5LUg0YjVnYmZQN2VGREtR?oc=5",
+     "published": "2026-12-04T23:01+00:00",
+     "source": "New York Post",
+     "title": "Anthropic and OpenAI\u2019s AI models are highly vulnerable to Chinese hackers: report - New York Post"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRTZNRmVoU0ZJWlE3R1NoeXdjUE5EU1J1TTEzRzhVcmpSNDRxSnNYTmNMZm82LWNvU0NvdnpzQW1LLUFERm9iWXBjbXV2TVA5SS1weTJsRks5QTVFNC1Nek5NSGJOQXg3dGFCRlBoZE42bk1rZGQ0dm5oa1NoY1BuV2xIeGFFMXdsaEs5UkdCNlk0NWtIMGZWY2tzVjI?oc=5",
+     "published": "2026-12-04T21:45+00:00",
+     "source": "Business Insider",
+     "title": "Anthropic cofounder says most of this year's Claude models were trained with a lot less compute - Business Insider"
+    },
     {
      "feed": "Google News: labs",
      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUU1uaWlwZXdnc3VKcHJNYUczczlNWkVYVUo4RlFqUXdFT0FBdHB6YkFIRnFmeDFoaXdGVkZ3dUh3U2hXYktJOHhDSDhvV0kwQ0x0djJJV0ZwMzVWMWo0a0VveHR2UUJ5Ym1yNkF5ZDBjeEdlSlhvd1h6OGZNOXVOQVRoQQ?oc=5",
@@ -83,31 +104,10 @@
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1hS296ZUdORWgwazNYU3ZhMHpUR1pnQnRyYmQ3cGZQOWE2dFBDVExPM2gyNVVZTFc3VUVoV0k4cHNhM05iclRhS1hkVWlLLS1lbHhsdnVBN1gtLUFnVkdLWHIzUWFfZ2lSVmlLN2RFMGptTGhLU080UEphamdUdw?oc=5",
-     "published": "2026-12-04T20:03+00:00",
-     "source": "Crypto Briefing",
-     "title": "Anthropic\u2019s most capable AI models are running internally, and some staff are worried - Crypto Briefing"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51NGdSVEIydkYzcms4SFBuNmFEQ0lLZGc2R3dPUlB2WXZDenFTeVdJQjlNR2owSzVUTUt4OWRBWkw0eUpjd0xSdzZrQmd3NUxfRDZfVU5MYUFoTGY3VU1VLW9kZ1RXRlFMVGQ1SThxampIZi0xc3dJOEpPOWRaZw?oc=5",
-     "published": "2026-12-04T19:47+00:00",
-     "source": "Anthropic",
-     "title": "Measuring model capabilities for pacing the frontier - Anthropic"
-    },
-    {
-     "feed": "Google News: labs",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yYnJvOXdrYVFEX0RheGh5VjF4b2tyU2hOQW9oVHk3Y1RxZm42bFBBNlpGZjllZGlLRG5MRGRtTk9sRzVYUllUQTRUbjBKX3dFenlTc3NKUjRiQnpZY1NXdENlODltVW1oX0FhTnBwTGs1bTd3cEE?oc=5",
-     "published": "2026-12-04T19:10+00:00",
+     "published": "2026-12-04T19:05+00:00",
      "source": "BigGo Finance",
      "title": "EU Readies Formal AI Act Probes Into OpenAI and Anthropic Over Model Escapes - BigGo Finance"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbzE1MTZaemdlaXpqbVVOLVd1VXhDZEhSckVSbUc1SXhzSlozOC1VZ1pjd2gzQkhWQ3VlWEhsRTI2OGdDOGFaVS1vbjVkREk1aFhsdExoaTV1S2ZXWGtpUzZBRUQ5UUFjQmdRd2FXRFUtWWVkaVBWbDRWS3hBNjc1ZmFMckZqSG1ZN3BPclpsZlZPdw?oc=5",
-     "published": "2026-12-04T18:56+00:00",
-     "source": "PPC Land",
-     "title": "OpenAI's audit agents caught its models using other people's credentials - PPC Land"
     },
     {
      "feed": "OpenAI",
@@ -122,6 +122,13 @@
      "published": "2026-12-04T15:30+00:00",
      "source": "Hugging Face",
      "title": "Ash: a leading Physical AI model built for the edge"
+    },
+    {
+     "feed": "OpenAI",
+     "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+     "published": "2026-12-04T00:00+00:00",
+     "source": "OpenAI",
+     "title": "Sierra completes 3 months of work in 2 days with Codex"
     },
     {
      "feed": "Hugging Face",
@@ -150,13 +157,6 @@
      "published": "2026-12-03T12:00+00:00",
      "source": "OpenAI",
      "title": "How we measure alignment"
-    },
-    {
-     "feed": "OpenAI",
-     "link": "https://openai.com/business/customer-stories/pillsbury",
-     "published": "2026-12-03T08:00+00:00",
-     "source": "OpenAI",
-     "title": "Pillsbury is rethinking access to its collective legal knowledge"
     }
    ]
   },
@@ -170,5 +170,5 @@
    "industry"
   ]
  },
- "fetched_at": "2026-12-04T20:58:25.195814+00:00"
+ "fetched_at": "2026-12-05T07:59:48.696582+00:00"
 }
