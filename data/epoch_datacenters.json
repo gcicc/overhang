@@ -45,6 +45,14 @@
     "confidence": "likely",
     "owner": "ByteDance"
    },
+   "China Mobile Horinger": {
+    "confidence": "confident",
+    "owner": "China Mobile"
+   },
+   "China Unicom Hohhot": {
+    "confidence": "confident",
+    "owner": "China Unicom"
+   },
    "Colossus 1": {
     "confidence": "confident",
     "owner": "SpaceXAI"
@@ -766,6 +774,116 @@
     "site": "Bridge Data Centres MY06"
    },
    {
+    "date": "2023-03-01",
+    "h100e": 0.0,
+    "site": "China Mobile Horinger"
+   },
+   {
+    "date": "2024-08-19",
+    "h100e": 0.0,
+    "site": "China Mobile Horinger"
+   },
+   {
+    "date": "2025-02-24",
+    "h100e": 0.0,
+    "site": "China Mobile Horinger"
+   },
+   {
+    "date": "2025-06-11",
+    "h100e": 0.0,
+    "site": "China Mobile Horinger"
+   },
+   {
+    "date": "2025-08-01",
+    "h100e": 0.0,
+    "site": "China Mobile Horinger"
+   },
+   {
+    "date": "2026-03-05",
+    "h100e": 34916.6245578575,
+    "site": "China Mobile Horinger"
+   },
+   {
+    "date": "2026-06-07",
+    "h100e": 34916.6245578575,
+    "site": "China Mobile Horinger"
+   },
+   {
+    "date": "2026-08-18",
+    "h100e": 34916.6245578575,
+    "site": "China Mobile Horinger"
+   },
+   {
+    "date": "2027-01-01",
+    "h100e": 82870.1364325417,
+    "site": "China Mobile Horinger"
+   },
+   {
+    "date": "2027-04-01",
+    "h100e": 100555.83628094998,
+    "site": "China Mobile Horinger"
+   },
+   {
+    "date": "2027-07-01",
+    "h100e": 130368.8731682668,
+    "site": "China Mobile Horinger"
+   },
+   {
+    "date": "2028-01-01",
+    "h100e": 160687.21576553816,
+    "site": "China Mobile Horinger"
+   },
+   {
+    "date": "2029-07-01",
+    "h100e": 283981.80899444164,
+    "site": "China Mobile Horinger"
+   },
+   {
+    "date": "2023-03-30",
+    "h100e": 0.0,
+    "site": "China Unicom Hohhot"
+   },
+   {
+    "date": "2024-07-30",
+    "h100e": 0.0,
+    "site": "China Unicom Hohhot"
+   },
+   {
+    "date": "2024-12-31",
+    "h100e": 22378.97928246589,
+    "site": "China Unicom Hohhot"
+   },
+   {
+    "date": "2025-08-31",
+    "h100e": 29978.77716018191,
+    "site": "China Unicom Hohhot"
+   },
+   {
+    "date": "2025-10-06",
+    "h100e": 30108.135421930267,
+    "site": "China Unicom Hohhot"
+   },
+   {
+    "date": "2026-07-31",
+    "h100e": 70976.84133400707,
+    "site": "China Unicom Hohhot"
+   },
+   {
+    "date": "2026-09-18",
+    "h100e": 70976.84133400707,
+    "site": "China Unicom Hohhot"
+   },
+   {
+    "date": "2026-12-31",
+    "h100e": 91411.19403739262,
+    "site": "China Unicom Hohhot"
+   },
+   {
+    "date": "2027-08-15",
+    "h100e": 143803.18494188983,
+    "site": "China Unicom Hohhot"
+   },
+   {
     "date": "2024-04-24",
     "h100e": 0.0,
     "site": "Colossus 1"
@@ -1396,18 +1514,33 @@
     "site": "Google Cedar Rapids"
    },
    {
+    "date": "2026-08-31",
+    "h100e": 0.0,
+    "site": "Google Cedar Rapids"
+   },
+   {
+    "date": "2026-10-23",
+    "h100e": 0.0,
+    "site": "Google Cedar Rapids"
+   },
+   {
     "date": "2026-12-31",
-    "h100e": 193466.39717028802,
+    "h100e": 323001.5159171299,
     "site": "Google Cedar Rapids"
    },
    {
-    "date": "2027-02-22",
-    "h100e": 415447.1955533097,
+    "date": "2027-08-28",
+    "h100e": 810914.6033350177,
     "site": "Google Cedar Rapids"
    },
    {
-    "date": "2027-05-23",
-    "h100e": 670136.4325416877,
+    "date": "2027-12-26",
+    "h100e": 1370742.7993936331,
+    "site": "Google Cedar Rapids"
+   },
+   {
+    "date": "2029-03-23",
+    "h100e": 2484032.339565437,
     "site": "Google Cedar Rapids"
    },
    {
@@ -3257,37 +3390,37 @@
    },
    {
     "date": "2025-07-01",
-    "h100e": 20970.186963112683,
+    "h100e": 18393.12784234462,
     "site": "VNET Bayin Ulanqab"
    },
    {
     "date": "2025-08-01",
-    "h100e": 20970.186963112683,
+    "h100e": 18393.12784234462,
     "site": "VNET Bayin Ulanqab"
    },
    {
     "date": "2025-11-01",
-    "h100e": 94492.1677614957,
+    "h100e": 82870.1364325417,
     "site": "VNET Bayin Ulanqab"
    },
    {
     "date": "2025-12-01",
-    "h100e": 122789.28751894896,
+    "h100e": 107630.11622031328,
     "site": "VNET Bayin Ulanqab"
    },
    {
     "date": "2026-03-05",
-    "h100e": 122789.28751894896,
+    "h100e": 107630.11622031328,
     "site": "VNET Bayin Ulanqab"
    },
    {
     "date": "2026-05-06",
-    "h100e": 122789.28751894896,
+    "h100e": 107630.11622031328,
     "site": "VNET Bayin Ulanqab"
    },
    {
     "date": "2027-09-01",
-    "h100e": 388074.78524507326,
+    "h100e": 340576.0485093482,
     "site": "VNET Bayin Ulanqab"
    },
    {
@@ -3357,5 +3490,5 @@
    }
   ]
  },
- "fetched_at": "2026-11-29T07:39:55.611957+00:00"
+ "fetched_at": "2026-12-06T07:46:31.632495+00:00"
 }

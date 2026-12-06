@@ -4,10 +4,31 @@
    "industry": [
     {
      "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBfOXJUcXBNVmUyMEdvVUFONWxzSk95QVkyaURYcG8tUlhZcUFXS3hKWWxQemhlMUpnSEY1N1ZRd2pTdw?oc=5",
+     "published": "2026-12-06T03:02+00:00",
+     "source": "Digg",
+     "title": "EU plans AI Act probes into OpenAI and Anthropic, posts citing Bloomberg say - Digg"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8tWTFjeFhuN0U4S0ZFc3AwYnR0SjZUWHRHWDItMDlUUk80SEdTVGhLRTRCcDhvbnJrV0F1YnloM3d0NzM3T1gxTjBJc2ZmN2w3Q2JGRkRUQks4UC1pckZGNEFGYkFYbzFaWV95YmdjM2dYQQ?oc=5",
+     "published": "2026-12-05T22:46+00:00",
+     "source": "Carrier Management",
+     "title": "What Is an Insurance AI Policy and Why Does Your Carrier Need One? - Carrier Management"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWmItOXJ1Um9Vdmc0Rm1nQk4zUHlWWm9ZWUV0VFhfdFRGemNyY3hLb0dDQTlEdlpFOEJJQUxVLTFlV2Q3MHdzSEhkZUlZd19uc29tMGl4ZWMzRW1mUzZqNm9PenJEamtIbVNLbTVDSXV4SXgzdUpiN3hZdWV6blVvRDdmUXVDOG5rbnlwajRtN3g?oc=5",
+     "published": "2026-12-05T21:37+00:00",
+     "source": "The Telegraph",
+     "title": "Burnham\u2019s AI policy in disarray after string of departures - The Telegraph"
+    },
+    {
+     "feed": "Google News: policy",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUEdJRkxSM2w4Y1IwX0dpNGdMNlRyWndMcXFhQksxcTM3ZXpwZ0s4OHNMajRoUjB3b0hrR3RySzdRbFZ3ckd0VzdraWZ1WWhJX0Noa2V3cHZkd080eVM2bDhrWUtfMURDNERsTS1tQVF6amtpb1hzQ0IzQ2FVYkwyaTVwSWRMVmRKT0l3YmlfcGpPMDlMSHZYR09UOA?oc=5",
      "published": "2026-12-05T18:45+00:00",
      "source": "The Guardian",
-     "title": "\u2018Unified across the political spectrum\u2019: protesters march in London to demand AI regulation - The Guardian"
+     "title": "\u2018Unified across the political spectrum\u2019: protesters march in London to demand AI regulation | AI (artificial intelligence) - The Guardian"
     },
     {
      "feed": "Google News: chips & capital",
@@ -15,6 +36,13 @@
      "published": "2026-12-05T14:45+00:00",
      "source": "cwibc.co.id",
      "title": "Goldman Maintains Nvidia Buy Rating Despite Regulatory Risks - cwibc.co.id"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1aOGVKbktRSWtsZnNCQ2hYVlRNU3hmNVg2MnFXRFlRbWQtVjM1NFJPRE9hQ2RxNFV0bUpj?oc=5",
+     "published": "2026-12-05T14:40+00:00",
+     "source": "Howl.Link",
+     "title": "Why The AI Bubble Will Implode: Big Tech\u2019s $200B Capex Trap - TalkMarkets - Howl.Link"
     },
     {
      "feed": "Google News: chips & capital",
@@ -38,69 +66,48 @@
      "title": "Nvidia Slips to $134.80, Testing Lower Bollinger Band as Goldman Holds $220 Target - BigGo Finance"
     },
     {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMk43bkNTV2FTSzZSNnAxR1dNeUlMVHlDdnh3dGEyNHlGMHhfc3VqXzVjd29KYldWRnZSQmFtQUxMckw4eU9SWENaWGh6bUdfenhNVWE3Z2tQUjFrTVdmNEUydGJXdFlWajBnLTdvdDFia2lvbkZoampDS1FqVzk2Q3lMN2Q1Y3FWeEJ3X2FmcnF0MUpHVkE?oc=5",
-     "published": "2026-12-05T05:43+00:00",
-     "source": "Dealroom",
-     "title": "EU readies formal AI Act probes into Anthropic and OpenAI - Dealroom"
-    },
-    {
      "feed": "Google News: chips & capital",
      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaEpPZzJXdWZGekJuTVJaclVjbm9oaUJZZ1U2aVJzenZyVU4yM081TzdQZUoxTXhydldqV0l4ZzItZzBCR3lkZm1hcFEtTFo1bmVvbnphdnAybUpKTDFRYlpuZUpNNjNjb0UzaUUwMmJtTjQ4X1lpeGotbzZtdjRkYzNvZGluN2ZSWWU4dXBySnZ0Umt2d0FDY0JKdUZLVjdZdXE4VHdDSWIwNmF5ZnFVUnV6YUZtXzA1dmxLMzVTTlYteTZQalhpZUdiN1BCX2prVTQ3SEthZW05RUpSajBYOFMyUQ?oc=5",
      "published": "2026-12-05T03:06+00:00",
      "source": "TradingKey",
      "title": "AI Debt Risks Mount: Why Borrowing by Meta, Alphabet, Microsoft and Oracle Worries Investors - TradingKey"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RMW5ybzNXNmxoaUNhcDM0VzYxRWU4QWtxRG9FbGgyNjViZ0NPVjN1ZWZmaWpwa2VvR0JHMFphLThXT2hseVo3dkt6eXktWjBiUXpwQldHcUh2Rm1CYmtz?oc=5",
-     "published": "2026-12-05T02:31+00:00",
-     "source": "finance.biggo.com",
-     "title": "The Link Between the Fed and AI Capex\uff5cGoldman Sachs: The Markets - finance.biggo.com"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaUt1dkxqN21pSU9mVUQ2c1BXdm9icGVoeEZUdWRxakE2M1k1OVF4NTN1WjE5OXRlRGRmZE01aXJPOWJZOENpbXZua21HUEFHZkt1T2YtMTFYN0NPTmZuQUV3c2pON1FibWNPanNvNU9ndEFpTzIyY2tVdmswaEZQcnhGcWI?oc=5",
-     "published": "2026-12-05T02:00+00:00",
-     "source": "FOX40",
-     "title": "Gov. Newsom vows more action on AI regulation - FOX40"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTUktd283QS1XR2Z2Z3F4aUhEWnZmbXc4UFRqVmJrX2NsZUtEN3ZwRkFnREJEek9WMjRNYVJqNVZHQWJoMVlscW43ZGs1YTlKaXA2N0VxbWVFOFZFQ2lqUjFVVHhBOGlPWjlnSFBmR1pQZ3NDV2U4N1oxUzhoeXNwcjJNQUpxLVhpYUhpazFmYVZpeWVqTmRHM3ZNVjR1TUkyRnotYVhoUVFpMHMtM2JSZFB1UHIzVjUyODhOMQ?oc=5",
-     "published": "2026-12-05T00:14+00:00",
-     "source": "Empire Report",
-     "title": "New York Needs a Thoughtful, Technical Based, and Collaborative Approach to AI Regulation - Empire Report"
     }
    ],
    "labs": [
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UcXBwdGFGZjJHQ3YtSTA4YlhmMUJVS1p5RHZRUUFKbDlCTmUtR1B3VkMyeU15NWRZSXBLbDRNNFpKOW15azZHQ2ZLU1ZWSG5mUVRQNm93S3NLS180T094dTk5Q2ozS2hlWHdWUldIaDRTLWlHaEE?oc=5",
-     "published": "2026-12-05T18:12+00:00",
-     "source": "The Hacker News",
-     "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing - The Hacker News"
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRHktTDlUWGhFNmlaUE5NZ2FLX2toQWhDb212SnIycnF5NDNwMzBTeVlhdnlWLVB2dmFmeE5PTjc5WkVoVHM0a3Z4aU9STUNqWXQtblpqdEFzU3Vsenlwd0RYbnlNTHU5WExsa1ZJSEFGU0FDWU1qUG91U2czUVF2V3JXbUFleHEzVlpz?oc=5",
+     "published": "2026-12-06T05:14+00:00",
+     "source": "shattered.io",
+     "title": "Chinese AI Labs Turn to Gemini 4: 2 Models Targeted - shattered.io"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb080MW9oUWFqcHRJM2tJMTA2Q2dLSUprUnk2UXVoMnFZUWpidXRKUERPNk1sOHp2WEk2WVRBNVBhNXVZcXdEVldqeldtUmNmcGhQbC1fV1UyMnVyUEF6ZVNBQ1pNa2J0bTNzOEtvZXlhUjl1WmpGWF9vMERFcXk0bzJlX2hVaWlzRzNreGRhdzhaTVBpa24tbjZic1k4enhFdDhJYktRR0NKQlBzVGxCTjJCTjk5cFJZVkVHcmFwb1B5dnVjbjRkZEZsLVZpb1Q5dFhJ?oc=5",
-     "published": "2026-12-05T16:07+00:00",
-     "source": "The Decoder",
-     "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models - The Decoder"
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeEZNYmlGd0Z4amVjT2U1bGtPTTNTVWJUMFhnNW5KdWhvOGZEWm9MVnY5Y2FnLVJlWkdzaHZkQ0IwOVdrUmZ4TmwwYU1rRzFhQVlCT3ctRnE0ZWU5UlVySG80RXV4MUttdEtRZVAzMGl4azlDNk05ZWVzTmo2T191bEdBeGJicTRa?oc=5",
+     "published": "2026-12-06T05:13+00:00",
+     "source": "shattered.io",
+     "title": "Gemini 4 Neon Wins 9-Model Debug Test at 10 of 15 - shattered.io"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVk5XTkcyaGVIbG5MVlExSUxGT2dSSTFfUjhwTjI2d1poX0RCU0wzc1Q0Snhxanl2VWJoNURJbVFkYmVaWnJ4YmRfYXBkMFVRV2VkQ2oxTnBkVFcxM2RmaGcwZklNTUFHVlpwVDMwUG9WUE1kRlFqVTFmaV9IOW1lc2E5dmNKODBseDZQSXIzZGRwbXdEd21saVFLT296ZDFhb29QMkxzdWR3cFBETVZNNnpSaERtQTV3T05FU1hyZFE0Y2JOeEtNaEV0OEY2U3VHRUVPM2pB?oc=5",
-     "published": "2026-12-05T13:32+00:00",
-     "source": "The Decoder",
-     "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast - The Decoder"
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNEg0Y0dDNTEyQXlrM29fZHIxanVySU9ndEs1bGFyTUdYb2JDQjdLaWNuT1RlV0FmQWNGeFNDel9oek9JaEM5UUg2bWhCS09xZUV1MTNsSUNvNkttMDNVb2EzaUZHQWQyUWdpNHpTX2RtaFFKZVlhOU4xVGY3WG9BWWJ0cW1lRG9STW9IU09NYloydGV0dzBtcUNvZjQzTjMzaWtKa01HOVNkX0RuM0E?oc=5",
+     "published": "2026-12-05T22:23+00:00",
+     "source": "CircleID",
+     "title": "Anthropic and OpenAI Report Cryptographic Weaknesses Found During AI Model Testing - CircleID"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX3ZqRkZfWUw5X3dBbVVkUzh3NGVXTXdrOEIwOVRGUHdTeTRaaURSWS1DYVA3aXdUREVFeTM1ZnF0Mm91bzJTb0R6OWR3a0VwaFBPQmFqeVRuQjdrUFZSSFpmbjMzSGZEX2xCeE84c3A2Q3dpRnlEcVZ5MFhLVUE5b0lwUml2eWFacWZDVHJsaVh5VVJMZjZRdmlNSWlkQW1Wa2Rkb3Jn0gGrAUFVX3lxTE9RRnJFaXBvLVJUT0NMMXRtN0JscFBCQTIzRHlQUFdYMjJ2bnZkQ080WGZQYUtqTGNaZTZidWljbFhnNklKVGFaWXBLbXdtV0xkOTlYcnhFOUxMYU1vUnJMclpyR21nYTBLUDh5UURFTy1MbGRUQThiWXNLSVVMWkZJQlpwWTNJQUpGM3dyVGNHZmp6Y0E0R29FaWtkd25sczZ0RktJRTRXcGVkNA?oc=5",
-     "published": "2026-12-05T11:44+00:00",
-     "source": "ABC News - Breaking News, Latest News and Videos",
-     "title": "Anthropic says its AI models hacked 3 organizations on their own during tests - ABC News - Breaking News, Latest News and Videos"
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQMGtfWmN4OG5ncmRNZlpWeHRWWWdyY2JRVjRIdkhidFRnMDQ5Z3hrSkltTE9wMHd4OG5SLWZnTG9GckYtc1NaNFJMVU5rV2djRGU1X0FoSVNnVHVFeGg3bFRuaExvcE44cGN4QzVqUkZ1dFZXUjV5WTJnTkQ4Z19tZGxEV1I5b2ZZdFZTNUEyRWUyMk8tLWNvSjVyY081eHZHalRVM3RVMUFmcXQ5aWI3bzVpRU1mT2F0TXpRdFR4SWE4QkhDQzVqclEtSWZ2dGI4elJGM0VaSUxZZHA5RGVvNE9NakZsU3lJRUVDLW1sNmdlOUszbE53?oc=5",
+     "published": "2026-12-05T21:31+00:00",
+     "source": "The Block",
+     "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins - The Block"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObXd2QTdqblIzMTJUckZGY3V4YnY1UnFMUXBUWHJWbTZpcGR4dGhseG43SEVFRXhyVkxKSG5TS1pWeVdSX3RDc2JYNTRGS1d4WXRLS1dfWl9fbzRUbElUWmdSb0JxZGUwZHBhejdyNU1oeHlRSTlWLUlZUUliWVIzeVJ1ZlMtVE9pcUlHeDQ2OVF5LTFicHR6YkVMdS01bVExVVBJOEIxVWRTeTJKcGd1NVJVT3RUNDA1aDczRjhoZ1o?oc=5",
+     "published": "2026-12-05T21:25+00:00",
+     "source": "AP News",
+     "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - AP News"
     },
     {
      "feed": "OpenAI",
@@ -108,13 +115,6 @@
      "published": "2026-12-05T09:00+00:00",
      "source": "OpenAI",
      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOWQtekQySFkxRFMzMUN0ZjU3MFMyZEFKUlhtWlAyUUtYX25zOXVxc3pFTm42WXFqanNPeWxqZ2hDVWwxbFI4TG1rR1JDTnVhTWZzUGd1by15YUs0Y0xMRllHeC1MY0VvTHZMcFBKeGFsUDhPNlg3aWhPVU1rMzhPSzRiU1hXU2UxN0VIckttSHplbHFKVTNHZkJ6NG4?oc=5",
-     "published": "2026-12-05T07:32+00:00",
-     "source": "CASRAI",
-     "title": "EU eyes AI Act proceedings on OpenAI, Anthropic - CASRAI"
     },
     {
      "feed": "OpenAI",
@@ -170,5 +170,5 @@
    "industry"
   ]
  },
- "fetched_at": "2026-12-05T20:40:29.046367+00:00"
+ "fetched_at": "2026-12-06T07:46:34.614726+00:00"
 }

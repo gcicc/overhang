@@ -156,6 +156,13 @@
     "value": 383000000000000.0
    },
    {
+    "date": "2022-03-17",
+    "model": "Huawei Ascend 910B",
+    "org": "Huawei",
+    "price_usd": 16854.0,
+    "value": 376000000000000.0
+   },
+   {
     "date": "2022-03-29",
     "model": "NVIDIA GeForce RTX 3090 Ti",
     "org": "NVIDIA",
@@ -496,5 +503,5 @@
   "source_url": "https://epoch.ai/data/machine-learning-hardware",
   "undated_with_flops": 1
  },
- "fetched_at": "2026-11-29T07:39:55.308121+00:00"
+ "fetched_at": "2026-12-06T07:46:31.285462+00:00"
 }
