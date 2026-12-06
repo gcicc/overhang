@@ -3,6 +3,34 @@
   "columns": {
    "industry": [
     {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wdkIyMEVnZk5oNE9pV2EyY2ItdHA5dDk3N3I0dEM2SG5lU1k3TktPT1E3eHpIc0Z1OHV6RHRpbEJWc2o5b2EzcGVTUFdlNEpwZTJRcWp2Z1doSG8?oc=5",
+     "published": "2026-12-06T16:08+00:00",
+     "source": "BigGo Finance",
+     "title": "Guy Adami Bets Jensen Huang Is Out at Nvidia Within Six Months as AI Capex Doubts Build - BigGo Finance"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MV1ZnckNzTzk0a3JPRkJ2ODQxdzQyQXFZN3p2cVZONVY5RXBEbThVbmIzRFQ0TFNGbE5kcFhkVmpXUWl1eHZHQ1BtVkZzVEtoSW53Y00wemJWc1MyNXhr?oc=5",
+     "published": "2026-12-06T15:54+00:00",
+     "source": "finance.biggo.com",
+     "title": "\"Jensen Huang Won't Last 6 More Months\"\uff5cRiskReversal Media - finance.biggo.com"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWTllnVzFTakdTLTl0ZGVXVk9MbnpGckl1UmhmdmhzLWswTzAzRHA2cGdEVU9WNVBoTl8ycGwxeFhDb0h2eElmQVliRFFkZnFOWlJzNFhuSERfaDRET1dWbGJVZVoxeFVRbGc?oc=5",
+     "published": "2026-12-06T15:10+00:00",
+     "source": "Peradaban.id",
+     "title": "Nvidia Shares Fall 7.6% as AI Competition and Risks Grow - Peradaban.id"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZUZaZXF1ZjFNVjZpSXRDOVlNcmNDN2d2UTFULTNxa0V6U1AtWWdhUHZvaURSSVIzVjU4d1MtNTZrMGdDeVprcEM1V2V4RUdHUEptMXlacW5DX1g4QmVEQjhrQUtEN3hiYlljX2l1U3F4d1YtZFFZRWlaSW1GU3NIa0ZSa3pCWnd2NHhPRkNCbGdyTlRkSzJaTVI2d3llcE1lZVlIUDYzT0cyX3ZKZGprMGRtX2UtVGZZWEdiR19uQ0w3aEZreloycHlaN21IUQ?oc=5",
+     "published": "2026-12-06T08:00+00:00",
+     "source": "The Guardian",
+     "title": "\u2018Stab in the back\u2019: Sellers close shops on Etsy in key Christmas period over new AI policy - The Guardian"
+    },
+    {
      "feed": "Google News: policy",
      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBfOXJUcXBNVmUyMEdvVUFONWxzSk95QVkyaURYcG8tUlhZcUFXS3hKWWxQemhlMUpnSEY1N1ZRd2pTdw?oc=5",
      "published": "2026-12-06T03:02+00:00",
@@ -32,82 +60,54 @@
     },
     {
      "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mQk1BbWhxajV0UnZPdjA2bE1tYVpuWm1qSzBJNXdCdG1JVFBuaTdLWHN0ZlBpeFo1NUtVS0h0RHVjN1RYaFJ2SDByazNLcjZ6TkV3YmxzMGNDTUNkbzliQlg2QWs4UVhFVTI3YnpVdG44WkZ0cUx0Y3JxbGk?oc=5",
+     "published": "2026-12-05T17:09+00:00",
+     "source": "Crypto Briefing",
+     "title": "Laser shortages expected to cap AI optical transceiver shipments through 2028 - Crypto Briefing"
+    },
+    {
+     "feed": "Google News: chips & capital",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tYTNzSG90MlVZaVhmN05pQndwN0dMelMxcnUxdEdvd2RFSEdPb2VsOE1xNDZHNHVkQ1FwMmZZZF9oQmxQbXlfekQ3N1otcldTaXk2czMzaVdNb1NuTnN3VmUwbTY?oc=5",
      "published": "2026-12-05T14:45+00:00",
      "source": "cwibc.co.id",
      "title": "Goldman Maintains Nvidia Buy Rating Despite Regulatory Risks - cwibc.co.id"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1aOGVKbktRSWtsZnNCQ2hYVlRNU3hmNVg2MnFXRFlRbWQtVjM1NFJPRE9hQ2RxNFV0bUpj?oc=5",
-     "published": "2026-12-05T14:40+00:00",
-     "source": "Howl.Link",
-     "title": "Why The AI Bubble Will Implode: Big Tech\u2019s $200B Capex Trap - TalkMarkets - Howl.Link"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcUZldDdrdjcycjM0cFFTMjJIZDJ4bHAxbTZUWm1kRExaWnlnRW1rdUxzbF9NT01KcVF1QnQwWGpmZGJ6UFB2RWZaa2k4dElJYnZ4emR3ZXFIMmxZZDg2VXc0REtGLTJlUW9pNUJNVnpOcUJrRzZjSDZnMmlnZ3IyRW1Id1FnS2UxRzVoV0gwSWpJMTRtT3NXQURvWQ?oc=5",
-     "published": "2026-12-05T10:00+00:00",
-     "source": "MishTalk",
-     "title": "Why the AI Bubble Will Implode: Part 4 Big Tech\u2019s $200B Capex Trap - MishTalk"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5WXhrYjNlX3ZKcGdnNGNzMFU0aDdDYXRvOXQzcU5LUERPSkFlU2RqQmt2SjlVRE1yWEFOcnlvZ3hzbDU3N3FzTVpqd3pkNGtVd05yX2hxSDZPV094dUhJYjhla2Y?oc=5",
-     "published": "2026-12-05T08:14+00:00",
-     "source": "aksfellowship.com",
-     "title": "New Futures Fellowship 2027: Earn a $10,000 Stipend Through AI Policy Research - aksfellowship.com"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RdU1RSEJab3N3eWJCYnVabXNFN0NFeHA5TmNMNS1vZWtORjRWNFVQZDM0RmduenBqdU9VdHJwYVlsNWx3VzRxZ3RhTER0Ry02a2QyOWMtMnF2d3lwTVdtc25mQjlsQkxScWZYcnZ6QTlRRlQyMUE?oc=5",
-     "published": "2026-12-05T07:55+00:00",
-     "source": "BigGo Finance",
-     "title": "Nvidia Slips to $134.80, Testing Lower Bollinger Band as Goldman Holds $220 Target - BigGo Finance"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaEpPZzJXdWZGekJuTVJaclVjbm9oaUJZZ1U2aVJzenZyVU4yM081TzdQZUoxTXhydldqV0l4ZzItZzBCR3lkZm1hcFEtTFo1bmVvbnphdnAybUpKTDFRYlpuZUpNNjNjb0UzaUUwMmJtTjQ4X1lpeGotbzZtdjRkYzNvZGluN2ZSWWU4dXBySnZ0Umt2d0FDY0JKdUZLVjdZdXE4VHdDSWIwNmF5ZnFVUnV6YUZtXzA1dmxLMzVTTlYteTZQalhpZUdiN1BCX2prVTQ3SEthZW05RUpSajBYOFMyUQ?oc=5",
-     "published": "2026-12-05T03:06+00:00",
-     "source": "TradingKey",
-     "title": "AI Debt Risks Mount: Why Borrowing by Meta, Alphabet, Microsoft and Oracle Worries Investors - TradingKey"
     }
    ],
    "labs": [
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMVB3RUt1WDZJNm9MR1lXdFA5UTZFdTFwSFBSZnVRZ1loQTZwdnNRYUpFenk3QmJQR2RKem5sUDZGUWlCWHZiUFJzR3VyQnRtOGdHWUM5OThxaC1iTk5XRkpLOXh5TUNZckUwNXZ4NWV3LUpNZzViZHRELVk4Rk51TUo4SFEwRlB3Q19lUld1d1hEcVAzdks2OTVsUFhuelBNRVE?oc=5",
+     "published": "2026-12-06T19:00+00:00",
+     "source": "The Information",
+     "title": "Google\u2019s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI - The Information"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSnQ1ZEcwVGZCakRvcl83bGVVcUhLNDB0RUtSUTFad0RIQ0pRUjJZU2k4dDBIUDV2dC15VzlMTVVmNnFMUG0xbXlxLVU5Ul9jeHpqTXJBTDFEbURtVmZYYTEtaVNacHdjeXNMc3I4ZlJkX094Rml6NHFGaUxIUUcySmR0NHpUb1FKem5OMHFvNHRIcjFCVERLNkdPT0dIa3o0NWxzTXJudk5kaTA5NVZEMG1pN2pDdmlzdzF6eno2Qk1Ya2VtTGfSAcsBQVVfeXFMTUZJRXJNbHlja2JwVURsY19rNDZRN0hIM2dSSFVTVzBmZm5aVmhLSUM4UTJ0Sk5uNC1uc3RiXy1kbFczVm1fU2RvUTU0bndNNVdkMjloX3JyRWVxcy1EVEFHclBfQTJkcEkzazhEWnlMUGxscl9ORFR3d1R4Y3ZEQkZqSHphN09WQW5oeVZBMUMwX2pTWjJnbFFJU09jSVBKTXBvTDdOTHhRU1M5bTJJLTQwb1FxNVRaSmpxa1hBb0hveUFLczgzMzFPbHc?oc=5",
+     "published": "2026-12-06T14:29+00:00",
+     "source": "Fox Business",
+     "title": "OpenAI, Anthropic accelerate encryption overhaul to 2027 after AI models uncover security flaws - Fox Business"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM2djZGJJWGZsLXJETTJNQ2hOQVpIYmowUW1pSEN0MEN5MU1PcUdNVG5kN0IzbTBYNC1JelpXZGVlMVhVc1dkdWdOY3hHTl8yajFUdHJyQVNHRmJQU1pFd2RMMnBuRVdqSnRPSGpLOG9pMDlZTHFJVHU3T1hMQWQ2UHhiRU5LM0RkVHZBSElCZw?oc=5",
+     "published": "2026-12-06T10:04+00:00",
+     "source": "Crypto Briefing",
+     "title": "OpenAI model claims to disprove smooth four-dimensional Poincar\u00e9 conjecture - Crypto Briefing"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUmF6UW1sbUxmWVhxMXBqcDBJMHp6SXBhclJnOVhLOHg5NmcwWUl4aGwyNUM1RjF1WFlycEpSRHhSY2JrZ1FzTGlBbEt4Ujl2dUFuMzFLMXFGVHpGdzQ1RFdTOVk0c2Y1QzFTaFZsdzRVMnVKRnhJWjhHMlQ4OXFHcVRMbUFLNXNLQXBKVEVIUm1sWmpxNVB6NWhQRFVQWHFnV0o2eFAyOWgzTHktcXVmdmZrQ1VRcWdrT013SXFaS2Z6MzJHdnhfWVVNU290aXFnWEE?oc=5",
+     "published": "2026-12-06T09:57+00:00",
+     "source": "The Decoder",
+     "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up - The Decoder"
+    },
     {
      "feed": "Google News: labs",
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRHktTDlUWGhFNmlaUE5NZ2FLX2toQWhDb212SnIycnF5NDNwMzBTeVlhdnlWLVB2dmFmeE5PTjc5WkVoVHM0a3Z4aU9STUNqWXQtblpqdEFzU3Vsenlwd0RYbnlNTHU5WExsa1ZJSEFGU0FDWU1qUG91U2czUVF2V3JXbUFleHEzVlpz?oc=5",
      "published": "2026-12-06T05:14+00:00",
      "source": "shattered.io",
      "title": "Chinese AI Labs Turn to Gemini 4: 2 Models Targeted - shattered.io"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeEZNYmlGd0Z4amVjT2U1bGtPTTNTVWJUMFhnNW5KdWhvOGZEWm9MVnY5Y2FnLVJlWkdzaHZkQ0IwOVdrUmZ4TmwwYU1rRzFhQVlCT3ctRnE0ZWU5UlVySG80RXV4MUttdEtRZVAzMGl4azlDNk05ZWVzTmo2T191bEdBeGJicTRa?oc=5",
-     "published": "2026-12-06T05:13+00:00",
-     "source": "shattered.io",
-     "title": "Gemini 4 Neon Wins 9-Model Debug Test at 10 of 15 - shattered.io"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNEg0Y0dDNTEyQXlrM29fZHIxanVySU9ndEs1bGFyTUdYb2JDQjdLaWNuT1RlV0FmQWNGeFNDel9oek9JaEM5UUg2bWhCS09xZUV1MTNsSUNvNkttMDNVb2EzaUZHQWQyUWdpNHpTX2RtaFFKZVlhOU4xVGY3WG9BWWJ0cW1lRG9STW9IU09NYloydGV0dzBtcUNvZjQzTjMzaWtKa01HOVNkX0RuM0E?oc=5",
-     "published": "2026-12-05T22:23+00:00",
-     "source": "CircleID",
-     "title": "Anthropic and OpenAI Report Cryptographic Weaknesses Found During AI Model Testing - CircleID"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQMGtfWmN4OG5ncmRNZlpWeHRWWWdyY2JRVjRIdkhidFRnMDQ5Z3hrSkltTE9wMHd4OG5SLWZnTG9GckYtc1NaNFJMVU5rV2djRGU1X0FoSVNnVHVFeGg3bFRuaExvcE44cGN4QzVqUkZ1dFZXUjV5WTJnTkQ4Z19tZGxEV1I5b2ZZdFZTNUEyRWUyMk8tLWNvSjVyY081eHZHalRVM3RVMUFmcXQ5aWI3bzVpRU1mT2F0TXpRdFR4SWE4QkhDQzVqclEtSWZ2dGI4elJGM0VaSUxZZHA5RGVvNE9NakZsU3lJRUVDLW1sNmdlOUszbE53?oc=5",
-     "published": "2026-12-05T21:31+00:00",
-     "source": "The Block",
-     "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins - The Block"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObXd2QTdqblIzMTJUckZGY3V4YnY1UnFMUXBUWHJWbTZpcGR4dGhseG43SEVFRXhyVkxKSG5TS1pWeVdSX3RDc2JYNTRGS1d4WXRLS1dfWl9fbzRUbElUWmdSb0JxZGUwZHBhejdyNU1oeHlRSTlWLUlZUUliWVIzeVJ1ZlMtVE9pcUlHeDQ2OVF5LTFicHR6YkVMdS01bVExVVBJOEIxVWRTeTJKcGd1NVJVT3RUNDA1aDczRjhoZ1o?oc=5",
-     "published": "2026-12-05T21:25+00:00",
-     "source": "AP News",
-     "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - AP News"
     },
     {
      "feed": "OpenAI",
@@ -170,5 +170,5 @@
    "industry"
   ]
  },
- "fetched_at": "2026-12-06T07:46:34.614726+00:00"
+ "fetched_at": "2026-12-06T20:41:23.993633+00:00"
 }
