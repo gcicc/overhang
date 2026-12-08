@@ -16,11 +16,11 @@
     "id": "HQObM8ZeuU0YQ3HUdGZ2",
     "kind": "agi_before",
     "note": "Will we get AGI before 2028?",
-    "probability": 0.2884848702870935,
+    "probability": 0.2800000000000001,
     "question": "Will we get AGI before 2028?",
     "resolved": false,
     "url": "https://manifold.markets/RemNi/will-we-get-agi-before-2028-ff560f9e9346",
-    "volume": 183352.56588782975,
+    "volume": 183452.56588782975,
     "year": 2028
    },
    {
@@ -46,8 +46,8 @@
     "year": 2032
    }
   ],
-  "observed_at": "2026-12-07T08:31:07+00:00",
+  "observed_at": "2026-12-08T02:16:07+00:00",
   "source_url": "https://manifold.markets/"
  },
- "fetched_at": "2026-12-07T08:31:07.145682+00:00"
+ "fetched_at": "2026-12-08T02:16:07.038406+00:00"
 }
