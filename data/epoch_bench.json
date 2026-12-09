@@ -2806,6 +2806,18 @@
       "value": 0.9318181818181818
      },
      {
+      "date": "2026-10-21",
+      "model": "flint",
+      "org": "Recursive",
+      "value": 0.73989898989899
+     },
+     {
+      "date": "2026-10-21",
+      "model": "flint-int4-gguf",
+      "org": "Recursive",
+      "value": 0.7089646464646465
+     },
+     {
       "date": "2026-10-23",
       "model": "kimi-k3.1-pro-together_max",
       "org": "Moonshot",
@@ -2881,7 +2893,7 @@
       "date": "2026-11-20",
       "model": "inkling-2-mini_xhigh",
       "org": "Thinking Machines",
-      "value": 0.8680555555555556
+      "value": 0.8693181818181818
      },
      {
       "date": "2026-11-23",
@@ -3408,5 +3420,5 @@
   },
   "source_url": "https://epoch.ai/benchmarks"
  },
- "fetched_at": "2026-12-08T02:16:04.498471+00:00"
+ "fetched_at": "2026-12-09T11:40:29.562604+00:00"
 }
