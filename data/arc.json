@@ -2,7 +2,7 @@
  "data": {
   "series": {
    "ARC-AGI-1": {
-    "generated_at": "2026-12-01T18:47:36.661Z",
+    "generated_at": "2026-12-09T17:11:14.531Z",
     "points": [
      {
       "date": "2023-11-03",
@@ -15,6 +15,12 @@
       "model": "o1-mini",
       "org": "OpenAI",
       "value": 0.14
+     },
+     {
+      "date": "2024-09-12",
+      "model": "o1-preview",
+      "org": "OpenAI",
+      "value": 0.18
      },
      {
       "date": "2024-11-03",
@@ -35,8 +41,8 @@
       "value": 0.757
      },
      {
-      "date": "2025-01-22",
-      "model": "Deepseek R1",
+      "date": "2025-01-20",
+      "model": "DeepSeek R1",
       "org": "DeepSeek",
       "value": 0.158
      },
@@ -78,25 +84,25 @@
      },
      {
       "date": "2025-02-24",
-      "model": "Claude 3.7",
+      "model": "Claude Sonnet 3.7",
       "org": "Anthropic",
       "value": 0.136
      },
      {
       "date": "2025-02-24",
-      "model": "Claude 3.7 (16K)",
+      "model": "Claude Sonnet 3.7 (16K)",
       "org": "Anthropic",
       "value": 0.286
      },
      {
       "date": "2025-02-24",
-      "model": "Claude 3.7 (1K)",
+      "model": "Claude Sonnet 3.7 (1K)",
       "org": "Anthropic",
       "value": 0.116
      },
      {
       "date": "2025-02-24",
-      "model": "Claude 3.7 (8K)",
+      "model": "Claude Sonnet 3.7 (8K)",
       "org": "Anthropic",
       "value": 0.212
      },
@@ -120,13 +126,13 @@
      },
      {
       "date": "2025-04-14",
-      "model": "GPT-4.1-Nano",
+      "model": "GPT-4.1 Nano",
       "org": "OpenAI",
       "value": 0.0
      },
      {
       "date": "2025-04-14",
-      "model": "GPT-4.1-Mini",
+      "model": "GPT-4.1 Mini",
       "org": "OpenAI",
       "value": 0.035
      },
@@ -173,54 +179,6 @@
       "value": 0.5867
      },
      {
-      "date": "2025-05-14",
-      "model": "Claude Sonnet 4",
-      "org": "Anthropic",
-      "value": 0.2383
-     },
-     {
-      "date": "2025-05-14",
-      "model": "Claude Sonnet 4 (Thinking 1K)",
-      "org": "Anthropic",
-      "value": 0.28
-     },
-     {
-      "date": "2025-05-14",
-      "model": "Claude Sonnet 4 (Thinking 8K)",
-      "org": "Anthropic",
-      "value": 0.29
-     },
-     {
-      "date": "2025-05-14",
-      "model": "Claude Sonnet 4 (Thinking 16K)",
-      "org": "Anthropic",
-      "value": 0.4
-     },
-     {
-      "date": "2025-05-14",
-      "model": "Claude Opus 4 (Thinking 16K)",
-      "org": "Anthropic",
-      "value": 0.3567
-     },
-     {
-      "date": "2025-05-14",
-      "model": "Claude Opus 4 (Thinking 8K)",
-      "org": "Anthropic",
-      "value": 0.3067
-     },
-     {
-      "date": "2025-05-14",
-      "model": "Claude Opus 4 (Thinking 1K)",
-      "org": "Anthropic",
-      "value": 0.27
-     },
-     {
-      "date": "2025-05-14",
-      "model": "Claude Opus 4",
-      "org": "Anthropic",
-      "value": 0.225
-     },
-     {
       "date": "2025-05-20",
       "model": "Gemini 2.5 Flash (Preview)",
       "org": "Google",
@@ -228,27 +186,75 @@
      },
      {
       "date": "2025-05-20",
-      "model": "Gemini 2.5 Flash (Preview) (Thinking 1K)",
+      "model": "Gemini 2.5 Flash (Preview, Thinking 1K)",
       "org": "Google",
       "value": 0.16
      },
      {
       "date": "2025-05-20",
-      "model": "Gemini 2.5 Flash (Preview) (Thinking 8K)",
+      "model": "Gemini 2.5 Flash (Preview, Thinking 8K)",
       "org": "Google",
       "value": 0.2583
      },
      {
       "date": "2025-05-20",
-      "model": "Gemini 2.5 Flash (Preview) (Thinking 16K)",
+      "model": "Gemini 2.5 Flash (Preview, Thinking 16K)",
       "org": "Google",
       "value": 0.3333
      },
      {
       "date": "2025-05-20",
-      "model": "Gemini 2.5 Flash (Preview) (Thinking 24K)",
+      "model": "Gemini 2.5 Flash (Preview, Thinking 24K)",
       "org": "Google",
       "value": 0.3233
+     },
+     {
+      "date": "2025-05-22",
+      "model": "Claude Sonnet 4",
+      "org": "Anthropic",
+      "value": 0.2383
+     },
+     {
+      "date": "2025-05-22",
+      "model": "Claude Sonnet 4 (Thinking 1K)",
+      "org": "Anthropic",
+      "value": 0.28
+     },
+     {
+      "date": "2025-05-22",
+      "model": "Claude Sonnet 4 (Thinking 8K)",
+      "org": "Anthropic",
+      "value": 0.29
+     },
+     {
+      "date": "2025-05-22",
+      "model": "Claude Sonnet 4 (Thinking 16K)",
+      "org": "Anthropic",
+      "value": 0.4
+     },
+     {
+      "date": "2025-05-22",
+      "model": "Claude Opus 4 (Thinking 16K)",
+      "org": "Anthropic",
+      "value": 0.3567
+     },
+     {
+      "date": "2025-05-22",
+      "model": "Claude Opus 4 (Thinking 8K)",
+      "org": "Anthropic",
+      "value": 0.3067
+     },
+     {
+      "date": "2025-05-22",
+      "model": "Claude Opus 4 (Thinking 1K)",
+      "org": "Anthropic",
+      "value": 0.27
+     },
+     {
+      "date": "2025-05-22",
+      "model": "Claude Opus 4",
+      "org": "Anthropic",
+      "value": 0.225
      },
      {
       "date": "2025-05-23",
@@ -258,25 +264,25 @@
      },
      {
       "date": "2025-05-28",
-      "model": "Deepseek R1 (05/28)",
+      "model": "DeepSeek R1 (05/28)",
       "org": "DeepSeek",
       "value": 0.21
      },
      {
       "date": "2025-06-10",
-      "model": "o3-Pro (Low)",
+      "model": "o3-pro (Low)",
       "org": "OpenAI",
       "value": 0.4166666666666667
      },
      {
       "date": "2025-06-10",
-      "model": "o3-Pro (Medium)",
+      "model": "o3-pro (Medium)",
       "org": "OpenAI",
       "value": 0.57
      },
      {
       "date": "2025-06-10",
-      "model": "o3-Pro (High)",
+      "model": "o3-pro (High)",
       "org": "OpenAI",
       "value": 0.5933
      },
@@ -330,7 +336,7 @@
      },
      {
       "date": "2025-07-25",
-      "model": "Qwen3-235b-a22b Instruct (25/07)",
+      "model": "Qwen3-235B-A22B Instruct (25/07)",
       "org": "Alibaba",
       "value": 0.11
      },
@@ -425,6 +431,12 @@
       "value": 0.771
      },
      {
+      "date": "2025-09-19",
+      "model": "Grok 4 (Fast Reasoning)",
+      "org": "xAI",
+      "value": 0.485
+     },
+     {
       "date": "2025-09-29",
       "model": "Claude Sonnet 4.5",
       "org": "Anthropic",
@@ -455,36 +467,6 @@
       "value": 0.6367
      },
      {
-      "date": "2025-10-01",
-      "model": "Claude Haiku 4.5",
-      "org": "Anthropic",
-      "value": 0.1433
-     },
-     {
-      "date": "2025-10-01",
-      "model": "Claude Haiku 4.5 (Thinking 1K)",
-      "org": "Anthropic",
-      "value": 0.1683
-     },
-     {
-      "date": "2025-10-01",
-      "model": "Claude Haiku 4.5 (Thinking 8K)",
-      "org": "Anthropic",
-      "value": 0.255
-     },
-     {
-      "date": "2025-10-01",
-      "model": "Claude Haiku 4.5 (Thinking 16K)",
-      "org": "Anthropic",
-      "value": 0.3733
-     },
-     {
-      "date": "2025-10-01",
-      "model": "Claude Haiku 4.5 (Thinking 32K)",
-      "org": "Anthropic",
-      "value": 0.4767
-     },
-     {
       "date": "2025-10-06",
       "model": "GPT-5 Pro",
       "org": "OpenAI",
@@ -497,10 +479,34 @@
       "value": 0.4
      },
      {
-      "date": "2025-10-21",
-      "model": "Grok 4 (Fast Reasoning)",
-      "org": "xAI",
-      "value": 0.485
+      "date": "2025-10-15",
+      "model": "Claude Haiku 4.5",
+      "org": "Anthropic",
+      "value": 0.1433
+     },
+     {
+      "date": "2025-10-15",
+      "model": "Claude Haiku 4.5 (Thinking 1K)",
+      "org": "Anthropic",
+      "value": 0.1683
+     },
+     {
+      "date": "2025-10-15",
+      "model": "Claude Haiku 4.5 (Thinking 8K)",
+      "org": "Anthropic",
+      "value": 0.255
+     },
+     {
+      "date": "2025-10-15",
+      "model": "Claude Haiku 4.5 (Thinking 16K)",
+      "org": "Anthropic",
+      "value": 0.3733
+     },
+     {
+      "date": "2025-10-15",
+      "model": "Claude Haiku 4.5 (Thinking 32K)",
+      "org": "Anthropic",
+      "value": 0.4767
      },
      {
       "date": "2025-11-13",
@@ -534,43 +540,43 @@
      },
      {
       "date": "2025-11-24",
-      "model": "Opus 4.5 (Thinking, None)",
+      "model": "Claude Opus 4.5 (Thinking, None)",
       "org": "Anthropic",
       "value": 0.4
      },
      {
       "date": "2025-11-24",
-      "model": "Opus 4.5 (Thinking, 1K)",
+      "model": "Claude Opus 4.5 (Thinking, 1K)",
       "org": "Anthropic",
       "value": 0.3517
      },
      {
       "date": "2025-11-24",
-      "model": "Opus 4.5 (Thinking, 8K)",
+      "model": "Claude Opus 4.5 (Thinking, 8K)",
       "org": "Anthropic",
       "value": 0.5867
      },
      {
       "date": "2025-11-24",
-      "model": "Opus 4.5 (Thinking, 16K)",
+      "model": "Claude Opus 4.5 (Thinking, 16K)",
       "org": "Anthropic",
       "value": 0.72
      },
      {
       "date": "2025-11-24",
-      "model": "Opus 4.5 (Thinking, 32K)",
+      "model": "Claude Opus 4.5 (Thinking, 32K)",
       "org": "Anthropic",
       "value": 0.7583
      },
      {
       "date": "2025-11-24",
-      "model": "Opus 4.5 (Thinking, 64K)",
+      "model": "Claude Opus 4.5 (Thinking, 64K)",
       "org": "Anthropic",
       "value": 0.8
      },
      {
       "date": "2025-12-01",
-      "model": "Deepseek V3.2",
+      "model": "DeepSeek V3.2",
       "org": "DeepSeek",
       "value": 0.57
      },
@@ -624,25 +630,25 @@
      },
      {
       "date": "2025-12-17",
-      "model": "Gemini 3 Flash Preview (Minimal)",
+      "model": "Gemini 3 Flash (Preview, Minimal)",
       "org": "Google",
       "value": 0.215
      },
      {
       "date": "2025-12-17",
-      "model": "Gemini 3 Flash Preview (Low)",
+      "model": "Gemini 3 Flash (Preview, Low)",
       "org": "Google",
       "value": 0.29
      },
      {
       "date": "2025-12-17",
-      "model": "Gemini 3 Flash Preview (Medium)",
+      "model": "Gemini 3 Flash (Preview, Medium)",
       "org": "Google",
       "value": 0.5767
      },
      {
       "date": "2025-12-17",
-      "model": "Gemini 3 Flash Preview (High)",
+      "model": "Gemini 3 Flash (Preview, High)",
       "org": "Google",
       "value": 0.8467
      },
@@ -696,8 +702,8 @@
      },
      {
       "date": "2026-02-12",
-      "model": "Minimax M2.5",
-      "org": "Minimax",
+      "model": "MiniMax M2.5",
+      "org": "MiniMax",
       "value": 0.6367
      },
      {
@@ -810,25 +816,25 @@
      },
      {
       "date": "2026-04-16",
-      "model": "Claude 4.7 (Low)",
+      "model": "Claude Opus 4.7 (Low)",
       "org": "Anthropic",
       "value": 0.91
      },
      {
       "date": "2026-04-16",
-      "model": "Claude 4.7 (Medium)",
+      "model": "Claude Opus 4.7 (Medium)",
       "org": "Anthropic",
       "value": 0.91
      },
      {
       "date": "2026-04-16",
-      "model": "Claude 4.7 (High)",
+      "model": "Claude Opus 4.7 (High)",
       "org": "Anthropic",
       "value": 0.935
      },
      {
       "date": "2026-04-16",
-      "model": "Claude 4.7 (Max)",
+      "model": "Claude Opus 4.7 (Max)",
       "org": "Anthropic",
       "value": 0.92
      },
@@ -1229,25 +1235,25 @@
       "value": 0.11833333333333335
      },
      {
-      "date": "2026-08-11",
+      "date": "2026-08-12",
       "model": "Grok 4.6 (XHigh)",
       "org": "xAI",
       "value": 0.87
      },
      {
-      "date": "2026-08-11",
+      "date": "2026-08-12",
       "model": "Grok 4.6 (High)",
       "org": "xAI",
       "value": 0.87
      },
      {
-      "date": "2026-08-11",
+      "date": "2026-08-12",
       "model": "Grok 4.6 (Medium)",
       "org": "xAI",
       "value": 0.875
      },
      {
-      "date": "2026-08-11",
+      "date": "2026-08-12",
       "model": "Grok 4.6 (Low)",
       "org": "xAI",
       "value": 0.7483333333333334
@@ -1932,6 +1938,12 @@
      },
      {
       "date": "2026-11-18",
+      "model": "Gemini 4 Neon (XHigh)",
+      "org": "Google",
+      "value": 0.985
+     },
+     {
+      "date": "2026-11-18",
       "model": "Gemini 4 Neon (High)",
       "org": "Google",
       "value": 0.965
@@ -1972,7 +1984,7 @@
     "unit": "fraction solved"
    },
    "ARC-AGI-2": {
-    "generated_at": "2026-12-04T23:23:47.831Z",
+    "generated_at": "2026-12-09T20:04:36.785Z",
     "points": [
      {
       "date": "2023-11-03",
@@ -1982,7 +1994,7 @@
      },
      {
       "date": "2024-07-18",
-      "model": "GPT-4o-mini",
+      "model": "GPT-4o Mini",
       "org": "OpenAI",
       "value": 0.0
      },
@@ -1991,6 +2003,12 @@
       "model": "o1-mini",
       "org": "OpenAI",
       "value": 0.0083
+     },
+     {
+      "date": "2024-09-12",
+      "model": "o1-preview",
+      "org": "OpenAI",
+      "value": 0.0125
      },
      {
       "date": "2024-11-03",
@@ -2017,8 +2035,8 @@
       "value": 0.04
      },
      {
-      "date": "2025-01-22",
-      "model": "Deepseek R1",
+      "date": "2025-01-20",
+      "model": "DeepSeek R1",
       "org": "DeepSeek",
       "value": 0.013
      },
@@ -2066,25 +2084,25 @@
      },
      {
       "date": "2025-02-24",
-      "model": "Claude 3.7",
+      "model": "Claude Sonnet 3.7",
       "org": "Anthropic",
       "value": 0.0
      },
      {
       "date": "2025-02-24",
-      "model": "Claude 3.7 (16K)",
+      "model": "Claude Sonnet 3.7 (16K)",
       "org": "Anthropic",
       "value": 0.007
      },
      {
       "date": "2025-02-24",
-      "model": "Claude 3.7 (1K)",
+      "model": "Claude Sonnet 3.7 (1K)",
       "org": "Anthropic",
       "value": 0.004
      },
      {
       "date": "2025-02-24",
-      "model": "Claude 3.7 (8K)",
+      "model": "Claude Sonnet 3.7 (8K)",
       "org": "Anthropic",
       "value": 0.009
      },
@@ -2108,13 +2126,13 @@
      },
      {
       "date": "2025-04-14",
-      "model": "GPT-4.1-Nano",
+      "model": "GPT-4.1 Nano",
       "org": "OpenAI",
       "value": 0.0
      },
      {
       "date": "2025-04-14",
-      "model": "GPT-4.1-Mini",
+      "model": "GPT-4.1 Mini",
       "org": "OpenAI",
       "value": 0.0
      },
@@ -2161,54 +2179,6 @@
       "value": 0.0611
      },
      {
-      "date": "2025-05-14",
-      "model": "Claude Sonnet 4",
-      "org": "Anthropic",
-      "value": 0.0125
-     },
-     {
-      "date": "2025-05-14",
-      "model": "Claude Sonnet 4 (Thinking 1K)",
-      "org": "Anthropic",
-      "value": 0.008333333333333333
-     },
-     {
-      "date": "2025-05-14",
-      "model": "Claude Sonnet 4 (Thinking 8K)",
-      "org": "Anthropic",
-      "value": 0.020833333333333332
-     },
-     {
-      "date": "2025-05-14",
-      "model": "Claude Sonnet 4 (Thinking 16K)",
-      "org": "Anthropic",
-      "value": 0.058333333333333334
-     },
-     {
-      "date": "2025-05-14",
-      "model": "Claude Opus 4 (Thinking 16K)",
-      "org": "Anthropic",
-      "value": 0.0861
-     },
-     {
-      "date": "2025-05-14",
-      "model": "Claude Opus 4 (Thinking 8K)",
-      "org": "Anthropic",
-      "value": 0.044444444444444446
-     },
-     {
-      "date": "2025-05-14",
-      "model": "Claude Opus 4 (Thinking 1K)",
-      "org": "Anthropic",
-      "value": 0.0
-     },
-     {
-      "date": "2025-05-14",
-      "model": "Claude Opus 4",
-      "org": "Anthropic",
-      "value": 0.0125
-     },
-     {
       "date": "2025-05-20",
       "model": "Gemini 2.5 Flash (Preview)",
       "org": "Google",
@@ -2216,27 +2186,75 @@
      },
      {
       "date": "2025-05-20",
-      "model": "Gemini 2.5 Flash (Preview) (Thinking 1K)",
+      "model": "Gemini 2.5 Flash (Preview, Thinking 1K)",
       "org": "Google",
       "value": 0.020833333333333332
      },
      {
       "date": "2025-05-20",
-      "model": "Gemini 2.5 Flash (Preview) (Thinking 8K)",
+      "model": "Gemini 2.5 Flash (Preview, Thinking 8K)",
       "org": "Google",
       "value": 0.020833333333333332
      },
      {
       "date": "2025-05-20",
-      "model": "Gemini 2.5 Flash (Preview) (Thinking 16K)",
+      "model": "Gemini 2.5 Flash (Preview, Thinking 16K)",
       "org": "Google",
       "value": 0.019444444444444445
      },
      {
       "date": "2025-05-20",
-      "model": "Gemini 2.5 Flash (Preview) (Thinking 24K)",
+      "model": "Gemini 2.5 Flash (Preview, Thinking 24K)",
       "org": "Google",
       "value": 0.025
+     },
+     {
+      "date": "2025-05-22",
+      "model": "Claude Sonnet 4",
+      "org": "Anthropic",
+      "value": 0.0125
+     },
+     {
+      "date": "2025-05-22",
+      "model": "Claude Sonnet 4 (Thinking 1K)",
+      "org": "Anthropic",
+      "value": 0.008333333333333333
+     },
+     {
+      "date": "2025-05-22",
+      "model": "Claude Sonnet 4 (Thinking 8K)",
+      "org": "Anthropic",
+      "value": 0.020833333333333332
+     },
+     {
+      "date": "2025-05-22",
+      "model": "Claude Sonnet 4 (Thinking 16K)",
+      "org": "Anthropic",
+      "value": 0.058333333333333334
+     },
+     {
+      "date": "2025-05-22",
+      "model": "Claude Opus 4 (Thinking 16K)",
+      "org": "Anthropic",
+      "value": 0.0861
+     },
+     {
+      "date": "2025-05-22",
+      "model": "Claude Opus 4 (Thinking 8K)",
+      "org": "Anthropic",
+      "value": 0.044444444444444446
+     },
+     {
+      "date": "2025-05-22",
+      "model": "Claude Opus 4 (Thinking 1K)",
+      "org": "Anthropic",
+      "value": 0.0
+     },
+     {
+      "date": "2025-05-22",
+      "model": "Claude Opus 4",
+      "org": "Anthropic",
+      "value": 0.0125
      },
      {
       "date": "2025-05-23",
@@ -2246,25 +2264,25 @@
      },
      {
       "date": "2025-05-28",
-      "model": "Deepseek R1 (05/28)",
+      "model": "DeepSeek R1 (05/28)",
       "org": "DeepSeek",
       "value": 0.011111111111111112
      },
      {
       "date": "2025-06-10",
-      "model": "o3-Pro (Low)",
+      "model": "o3-pro (Low)",
       "org": "OpenAI",
       "value": 0.0205
      },
      {
       "date": "2025-06-10",
-      "model": "o3-Pro (Medium)",
+      "model": "o3-pro (Medium)",
       "org": "OpenAI",
       "value": 0.0194
      },
      {
       "date": "2025-06-10",
-      "model": "o3-Pro (High)",
+      "model": "o3-pro (High)",
       "org": "OpenAI",
       "value": 0.0486
      },
@@ -2318,7 +2336,7 @@
      },
      {
       "date": "2025-07-25",
-      "model": "Qwen3-235b-a22b Instruct (25/07)",
+      "model": "Qwen3-235B-A22B Instruct (25/07)",
       "org": "Alibaba",
       "value": 0.0125
      },
@@ -2413,6 +2431,12 @@
       "value": 0.26
      },
      {
+      "date": "2025-09-19",
+      "model": "Grok 4 (Fast Reasoning)",
+      "org": "xAI",
+      "value": 0.0528
+     },
+     {
       "date": "2025-09-29",
       "model": "Claude Sonnet 4.5",
       "org": "Anthropic",
@@ -2443,36 +2467,6 @@
       "value": 0.1361
      },
      {
-      "date": "2025-10-01",
-      "model": "Claude Haiku 4.5",
-      "org": "Anthropic",
-      "value": 0.0125
-     },
-     {
-      "date": "2025-10-01",
-      "model": "Claude Haiku 4.5 (Thinking 1K)",
-      "org": "Anthropic",
-      "value": 0.0125
-     },
-     {
-      "date": "2025-10-01",
-      "model": "Claude Haiku 4.5 (Thinking 8K)",
-      "org": "Anthropic",
-      "value": 0.0167
-     },
-     {
-      "date": "2025-10-01",
-      "model": "Claude Haiku 4.5 (Thinking 16K)",
-      "org": "Anthropic",
-      "value": 0.0278
-     },
-     {
-      "date": "2025-10-01",
-      "model": "Claude Haiku 4.5 (Thinking 32K)",
-      "org": "Anthropic",
-      "value": 0.0403
-     },
-     {
       "date": "2025-10-06",
       "model": "GPT-5 Pro",
       "org": "OpenAI",
@@ -2485,10 +2479,34 @@
       "value": 0.0625
      },
      {
-      "date": "2025-10-21",
-      "model": "Grok 4 (Fast Reasoning)",
-      "org": "xAI",
-      "value": 0.0528
+      "date": "2025-10-15",
+      "model": "Claude Haiku 4.5",
+      "org": "Anthropic",
+      "value": 0.0125
+     },
+     {
+      "date": "2025-10-15",
+      "model": "Claude Haiku 4.5 (Thinking 1K)",
+      "org": "Anthropic",
+      "value": 0.0125
+     },
+     {
+      "date": "2025-10-15",
+      "model": "Claude Haiku 4.5 (Thinking 8K)",
+      "org": "Anthropic",
+      "value": 0.0167
+     },
+     {
+      "date": "2025-10-15",
+      "model": "Claude Haiku 4.5 (Thinking 16K)",
+      "org": "Anthropic",
+      "value": 0.0278
+     },
+     {
+      "date": "2025-10-15",
+      "model": "Claude Haiku 4.5 (Thinking 32K)",
+      "org": "Anthropic",
+      "value": 0.0403
      },
      {
       "date": "2025-11-13",
@@ -2522,43 +2540,43 @@
      },
      {
       "date": "2025-11-24",
-      "model": "Opus 4.5 (Thinking, None)",
+      "model": "Claude Opus 4.5 (Thinking, None)",
       "org": "Anthropic",
       "value": 0.0778
      },
      {
       "date": "2025-11-24",
-      "model": "Opus 4.5 (Thinking, 1K)",
+      "model": "Claude Opus 4.5 (Thinking, 1K)",
       "org": "Anthropic",
       "value": 0.0944
      },
      {
       "date": "2025-11-24",
-      "model": "Opus 4.5 (Thinking, 8K)",
+      "model": "Claude Opus 4.5 (Thinking, 8K)",
       "org": "Anthropic",
       "value": 0.1389
      },
      {
       "date": "2025-11-24",
-      "model": "Opus 4.5 (Thinking, 16K)",
+      "model": "Claude Opus 4.5 (Thinking, 16K)",
       "org": "Anthropic",
       "value": 0.2278
      },
      {
       "date": "2025-11-24",
-      "model": "Opus 4.5 (Thinking, 32K)",
+      "model": "Claude Opus 4.5 (Thinking, 32K)",
       "org": "Anthropic",
       "value": 0.3056
      },
      {
       "date": "2025-11-24",
-      "model": "Opus 4.5 (Thinking, 64K)",
+      "model": "Claude Opus 4.5 (Thinking, 64K)",
       "org": "Anthropic",
       "value": 0.3764
      },
      {
       "date": "2025-12-01",
-      "model": "Deepseek V3.2",
+      "model": "DeepSeek V3.2",
       "org": "DeepSeek",
       "value": 0.0403
      },
@@ -2612,25 +2630,25 @@
      },
      {
       "date": "2025-12-17",
-      "model": "Gemini 3 Flash Preview (Minimal)",
+      "model": "Gemini 3 Flash (Preview, Minimal)",
       "org": "Google",
       "value": 0.0333
      },
      {
       "date": "2025-12-17",
-      "model": "Gemini 3 Flash Preview (Low)",
+      "model": "Gemini 3 Flash (Preview, Low)",
       "org": "Google",
       "value": 0.0125
      },
      {
       "date": "2025-12-17",
-      "model": "Gemini 3 Flash Preview (Medium)",
+      "model": "Gemini 3 Flash (Preview, Medium)",
       "org": "Google",
       "value": 0.1278
      },
      {
       "date": "2025-12-17",
-      "model": "Gemini 3 Flash Preview (High)",
+      "model": "Gemini 3 Flash (Preview, High)",
       "org": "Google",
       "value": 0.3361
      },
@@ -2684,8 +2702,8 @@
      },
      {
       "date": "2026-02-12",
-      "model": "Minimax M2.5",
-      "org": "Minimax",
+      "model": "MiniMax M2.5",
+      "org": "MiniMax",
       "value": 0.0486
      },
      {
@@ -2798,25 +2816,25 @@
      },
      {
       "date": "2026-04-16",
-      "model": "Claude 4.7 (Low)",
+      "model": "Claude Opus 4.7 (Low)",
       "org": "Anthropic",
       "value": 0.6208
      },
      {
       "date": "2026-04-16",
-      "model": "Claude 4.7 (Medium)",
+      "model": "Claude Opus 4.7 (Medium)",
       "org": "Anthropic",
       "value": 0.675
      },
      {
       "date": "2026-04-16",
-      "model": "Claude 4.7 (High)",
+      "model": "Claude Opus 4.7 (High)",
       "org": "Anthropic",
       "value": 0.6833
      },
      {
       "date": "2026-04-16",
-      "model": "Claude 4.7 (Max)",
+      "model": "Claude Opus 4.7 (Max)",
       "org": "Anthropic",
       "value": 0.7583
      },
@@ -3211,25 +3229,25 @@
       "value": 0.020833333333333332
      },
      {
-      "date": "2026-08-11",
+      "date": "2026-08-12",
       "model": "Grok 4.6 (XHigh)",
       "org": "xAI",
       "value": 0.6708333333333333
      },
      {
-      "date": "2026-08-11",
+      "date": "2026-08-12",
       "model": "Grok 4.6 (High)",
       "org": "xAI",
       "value": 0.6513888888888888
      },
      {
-      "date": "2026-08-11",
+      "date": "2026-08-12",
       "model": "Grok 4.6 (Medium)",
       "org": "xAI",
       "value": 0.6125
      },
      {
-      "date": "2026-08-11",
+      "date": "2026-08-12",
       "model": "Grok 4.6 (Low)",
       "org": "xAI",
       "value": 0.2763888888888889
@@ -3908,9 +3926,15 @@
      },
      {
       "date": "2026-11-18",
+      "model": "Gemini 4 Neon (XHigh)",
+      "org": "Google",
+      "value": 0.9375
+     },
+     {
+      "date": "2026-11-18",
       "model": "Gemini 4 Neon (High)",
       "org": "Google",
-      "value": 0.9083333333333333
+      "value": 0.9333333333333333
      },
      {
       "date": "2026-11-18",
@@ -3948,5 +3972,5 @@
   },
   "source_url": "https://arcprize.org/leaderboard"
  },
- "fetched_at": "2026-12-09T11:40:29.442117+00:00"
+ "fetched_at": "2026-12-10T23:02:57.525773+00:00"
 }

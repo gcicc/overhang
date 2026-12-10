@@ -1078,11 +1078,16 @@
       "derived": false,
       "end": "2026-07-26",
       "value": 96221000000
+     },
+     {
+      "derived": false,
+      "end": "2026-10-25",
+      "value": 115844000000
      }
     ]
    }
   },
   "source_url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces"
  },
- "fetched_at": "2026-12-09T11:40:30.300039+00:00"
+ "fetched_at": "2026-12-10T23:02:59.098174+00:00"
 }
