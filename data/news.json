@@ -3,111 +3,153 @@
   "columns": {
    "industry": [
     {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNLUZwX1FVN2ZwQlp2c2oxVmlWNnZRTTZtRHYwNUh3dVlFYThJWVR2NmFNME16alhmLUpLSFRNOW14U0VuSDdOSWQ5UXVGUHVBOERBQ1Y4WHJhc0FpX0JoZnU0QnlIMC1aTkpkWEtSY01PejYyNE14bUo2UkVIZHV4eFlRVUg2dw?oc=5",
-     "published": "2026-12-09T11:30+00:00",
-     "source": "Mexico Business News",
-     "title": "Texas AI Regulation: A Green Light for Logistics - Mexico Business News"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UaGhTRmZDaW1XWlM0YnZTdTNBVzBGNloycXpVSjRKdlJMdVhENEZqbEktbWg1SDBKSDB4ZFo3WVdCQnhfZGJKRmxQaXoxbkxzVjZIc3YwYkYyeEhpZ2Z4NlFIV2xrM0pzYW9VQWVDNGluZw?oc=5",
-     "published": "2026-12-09T10:28+00:00",
-     "source": "Axios",
-     "title": "AOC's Senate bid could give Silicon Valley's critics a powerful new platform - Axios"
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE15ZGtjeWhfOFlXSTlielFXQ3ZnTFd2VmM2SF94dTRmY0hBb0RQbWlDZFlDdWU0LUg3U0cw?oc=5",
+     "published": "2026-12-10T02:58+00:00",
+     "source": "Howl.Link",
+     "title": "Apollo's Slok: the Fed is fighting the wrong battle, with 6 signs AI capex is cooling - Howl.Link"
     },
     {
      "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPS3Bubk5TVDVnLW1relZMc0g0aThIYTZFcHk1cGlTbVpPeWFlbFgzVGpOdmNKY1lHN1NTYV9BUk1HeGNmOU1CRFBRT2h6bzBpMTRzZjBkSkV2MlBrdXA1UkNVQ0N3cHh2aUlOMUxVeUY5aU1rZV94MUdObzBUN1pxbzRXdGxvUHhjcmhNS2RCU3NWTndXVFNvWTVEQXowS3I1bWZRX2Z3ME5VUS1KTVFJTFdkWjZQT1E?oc=5",
-     "published": "2026-12-09T10:10+00:00",
-     "source": "Finextra Research",
-     "title": "Fintech wrapped: A month of cyber-scares, Nvidia turmoil and AI regulation - Finextra Research"
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWVRoLXlrWk92VDl6bWIzR0IwYjNEcXE0QTRFZXR5dmc5SnJHMWdReHdUUTJuQ3lZNnhhNXBnVm1HdFlFVjBpQmlpNFdFeTBiNXl2bFI1VzJ5QmJwd2RoTXYwc2Z4eHlQNFRwUjBuVTg0anhIVU9XRUY2OVByeTJNTWZybEVFc2M3NUZGMml2dGw5NXVOMnJKbFg0Mi1zY3NsdGpfNzRlRzNfQlpSTW1PdVJZUnF3OEstd0NRVDVvU1doUkVTUmQwQmhvd05QNjhP?oc=5",
+     "published": "2026-12-10T02:29+00:00",
+     "source": "cbs8.com",
+     "title": "AI regulation tops early agenda in Sacramento - cbs8.com"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JNXNPM19aU0JXM2ZncG1Yems0QkY4ZHBvaWY5ZUdFX1hYVHExNjhsakhoODByOGUwdHBFNWNLUDlqZmFJcEMyUzl6azZFQ1QyMnQ0LTQzNDljb1U2dG9n?oc=5",
+     "published": "2026-12-10T01:16+00:00",
+     "source": "finance.biggo.com",
+     "title": "Nvidia\u2019s Crash = 1.5 Fed Rate Hikes\uff5cRiskReversal Media - finance.biggo.com"
     },
     {
      "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMWIxbzlmeDlkbDNOWm5sQm5PV3RfQkdlZVFJME5qSFM4RG1wOTNTcFpDTFJUSG81eVd1TjlMZ3ptckNCVVNBNjBnOHk5SU1MdFFEYnZtMmYya25mZHpNYjA3MWo4a3ZKNUY3ZUdINGVaRVVuWE9WSndSM1hzaUVqTHRZcWhUT25DTnJ2d1ZwSXpHZHMxUG5MRmpoYWxJWENRYlhIMVNpWG9JUHdyZUlpUVk0a3ZTNW5nWUx5dXRB?oc=5",
-     "published": "2026-12-09T09:44+00:00",
-     "source": "Reuters",
-     "title": "UN human rights chief urges AI regulation amid growing risk concerns - Reuters"
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80OXhrbzVDajFaeEdTNkFiTDBGWENucEtyeHB4d0UyQ1BoelJsZjdNUm5kWmc2amRPRUZROV90OW1wNlNselRGVVhhRmhTM1loQUNHc2ltYVJCQkFMY01zaFRERkZaWUtvTjJBZzJmOW9UWUU?oc=5",
+     "published": "2026-12-09T23:21+00:00",
+     "source": "Crypto Briefing",
+     "title": "Anthropic is steering US anti-China AI policy, Ben Norton argues - Crypto Briefing"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNellocGp0ZnVXOU1RdHNsX1ZCekxiSUUxT0FZQk1iNFppdDlCWkZZck5jdVdudnpNZ1BBam9HZnBHZ2M4ZFlyZHdwS3hFMVYzU01BZEJBVUZqODN4Xy13RmJFdjVlRHhPR290dmNCd1NQel9VM3I1blpxZXBRR2JaYXZJanVSdzd1YldOeFF4Znctc2FjUlpOMktONlkzZFY0UldtbmpjekF5Q3luWk91UEFZbVBQVDJYdkQ3YnB6U0NYa3c?oc=5",
+     "published": "2026-12-09T21:11+00:00",
+     "source": "TIKR.com",
+     "title": "Vertiv Sinks 12% in a Week on AI Spending Fears. Is a Capex \u201cPlateau\u201d Already in the Price? - TIKR.com"
     },
     {
      "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZEIyeWNzZjFUeExBMGhWSWQydzl5aXBWVGtidndndHU4eEkxdUIyVXF0Q01tYjQ1S2ZCTEZUYURRN1ctYjBBY2FDWEw1dXMyb1p5UXVRSlpkSzQ5YmlXdHBiWnFFUkFVU0hIY0ZrOFhvM2VTcWlNd09xcmx2UFJBNlJIZzRiaDFnWXdKSjJ2aFlSbk5EZ3JpUW5pLXJGZUVtNy1Zc1RSck94VGNnd1RhZlB5c3FaS3NLaGhB?oc=5",
-     "published": "2026-12-09T09:14+00:00",
-     "source": "Instant Gaming News",
-     "title": "Rayman Legends Retold hides a message criticizing Ubisoft's AI policy - Instant Gaming News"
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeFRoZ0tuQkphSjFuUnk3cWxhWWNkWnNMcTU2VHNTNnFxWFk2QV9tSUM3Yl9CQTN4bXdvUjl2Z3VVeEc5bG9QZjRzYmNteHd3QjlFNlU2NHpCSThyZ2pNRnZ1NmhQU0RxMWhTUlBVVDNRaXdyZFhhN3lXdXpIOVU5Zk9mLVVHUFRlSldHLUswR2lLX1BfRXp0MjBONW5IN3U5a1kxQkJYUzdXTTR6SkJXQ2JzZDctUzBqMnhBZVRMUVpacHZqdE56Qg?oc=5",
+     "published": "2026-12-09T20:30+00:00",
+     "source": "C-SPAN",
+     "title": "Incoming Banking Chair Elizabeth Warren on Nvidia CEO & AI Policy Agenda - C-SPAN"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQnJtMmxXVl82SktGSzZ1ZklJa2tDcS12aXBwQXJPQUxkR3lfQmk5VUlRWWhLdTI0TlV4SEJpNEM5RXlrU0FUQUxpM1hQZWE5QUdQOExVWjRWOEM4WVJsbDZvSVZXMEtfbldWOURzRWduWWNsRk9IVTFlT3hmYTlWd1c1dGZhaW1YdXpEbmk5R3U1QzFHcFd6QVhVMEtESVVZa0VHNHNGcEJNa2NtRkE?oc=5",
+     "published": "2026-12-09T18:48+00:00",
+     "source": "Bloomberg.com",
+     "title": "Warren to Blast Big Tech \u2018Gods\u2019 In Fresh Push to Regulate AI - Bloomberg.com"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVnB6ZnRYUUhRbGFoVXZYWjFQaTZDU3dEQ29ST1dmVmNFZ1BJTkc3RGNRdktWM0dPVDdlZk9wQnZhVG41c2dqa3lZeHdDMDEweWpGU3kwQ1JoQ3c5UUUtdU9vMlJNeWVvLS1pM2NrWEZPVHc5amlSVlY1T0E4emRORWh6anEySVpXUGRxNE1GSXR6VlBQcmw5aVdnOW50XzBrRC04c1FzYnlhN3h5c092SVFVOW5IVExEOGRBQVpIOGR2UQ?oc=5",
+     "published": "2026-12-09T18:43+00:00",
+     "source": "IAPP",
+     "title": "The long arm of EU digital law: NIS2, the Cyber Resilience Act and the AI Act beyond Europe - IAPP"
     },
     {
      "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVjZPYV9yeS12eHpxa3RZNjNxSW9ISTlETnpyYUtPcDUtUHgzcVNraWl1dGExdlF4azJxb1lLWGxiU0xuaHBQTUVvVTZmSENFSjVmS2c0OW95a3M2WTJtSjhHeGk1Tkd2Z0tCTnlpQ2Q0cEdVeTFjZlhnZ3VVenlNZ184NUlqbmNDV0tlbjBvWUw1dWdBNlhDWXJhWDFpWjEtcG56aDFCc3pQTWtW?oc=5",
-     "published": "2026-12-09T07:06+00:00",
-     "source": "Morningstar",
-     "title": "Strong Demand Keeps Hyperscalers in Buildout Mode | Morningstar UK - Morningstar"
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9QMVN1MFNVYWhrWlFwbzdXLTZldlBXUmtISFNMZ1EyZ0lNalowWi1XNXBhQnNSakw4TWx6d2txd214WU9GOWhuT3pyMnJ1cjk0ajJVVUdweVp4eENPNGUwbW1neU81RUhwLWdyTFpnVm1vUExSTnRJ?oc=5",
+     "published": "2026-12-09T14:43+00:00",
+     "source": "TIKR.com",
+     "title": "Opinion: AI \u201cInvestment and CapEx Cycles Have Peaked,\u201d per Steve Weiss. That\u2019s Bad News for Nvidia and Broadcom - TIKR.com"
     },
     {
      "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNamhVYlJiMGRYSEg0WC1rWUo3N3hvTkc2WEFSaEM2bEJieGk1MjJJWEp1WGFFQ182ZUQ4a3JWS3BTMUs1eTZhQVd0NFpQRkN1U0s1ckt5RTlqVlNKaHM3bXBHRGR6NEcwZWc0Tk9TbmtCZkZPOHJGQ19SVnJGZl9YaklXWkZRd1VYV1otQ0YwZVNvcW42TzdZU2xiYUxtSjRsSjhwMVlIeHhPQmM?oc=5",
-     "published": "2026-12-09T00:52+00:00",
-     "source": "24/7 Wall St.",
-     "title": "Semiconductor Growth in 2027 Won\u2019t Meet WSTS\u2019 Forecast of 44.1% - 24/7 Wall St."
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMkZiTlNRbUVGSDJ4VnE1UGhsNFJZVEx1aU4xalBHNkxxbWxJaHR4MEFLUjF5Vkh2eXg4TkRnNlAySXg0dTlNUFdGR0JaNVF5RlA5aUplM0hEdnQzQUdiN1g3QXpQcF90Zzd3dlR2cnZVZS1PenRVUEpSX2lja3pkU3JYOA?oc=5",
-     "published": "2026-12-08T17:45+00:00",
-     "source": "Gotrade",
-     "title": "AI Bubble Debate Turns to Bonds as Oracle Notes Hit 67 Cents - Gotrade"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX1dvTENiRWF6Nk5BT0dMMHJYUkpLVUlyYmgzSVlJY3JhcFNYWENsN3hWcmNQYU8ycThRTmFlczRkMEUteUJ0U0x5UXF0SkIyd3RKT1lrRHJmOGZ4Z2gxbGJ1R09Oa2ZhNFpNV0k4RXdzWW83XzlvSkFzRjY2VEJ6Z21IXzA1Rl9Za2E4RldiRXJ1Umc5Szh6bHZ6dHNmaUI4SFdF?oc=5",
-     "published": "2026-12-08T15:05+00:00",
-     "source": "TradingKey",
-     "title": "TSMC Deep Dive: As AI-Bubble Talk Spreads, the Market Misreads the Shovel Seller - TradingKey"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQa00zWHhPRTBqU25MTmhjTDNxdmVUUDk5WTBXc0ljT0FyVFF4dzdna01VclpDejRnSHFpNFdLcWFTamVXZUM2TjIwUVhmN3pWQkJTdFZJRmhBemxDeHFtSTY2bXF4amZpTjdhblBjYjgxTVhCZW9velNzY21VUnc3YjBnOUVWVjZocTZnbXI2Y0Zvc0czMEtReEh1ZDQtajQzbldaVEw0OGdOV3FaaGNlanFrNG1mTE5qcGZhVWo4NGtaamFjWFc40gHMAUFVX3lxTE8yWGRrUy1IQXM4bXpqcmxpTmF5dHh3cVNaT3I4TXFkMXgtc3p2d3B3QTdFSkc2UkVfaThHV252UTUwRG44bUNNZTJYbThFdmdWaElwWm42V0k1U1IzcnNBX1YxRHROVGRuSnpEU3lKWDV5NjROemFGOHZmUHBIQ0R3V2JQSFdfYnc4RTZSQmQwMlhQeENkZlF2djJYQm9vUUpDSE5IRTJodXdiNlBqX0J5UHdHSTZUQ1lzRjdzLVFXYUNWSENPOGEySU9mVQ?oc=5",
-     "published": "2026-12-08T13:13+00:00",
-     "source": "Simply Wall St",
-     "title": "Nebius Stock Faces AI Spending Cut And Financing Pressure - Simply Wall St"
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWHBYSzVZeGd2Nk1DMm91WGpqSTZsUjNfNlAxYTlpMllWVmItcDBwSklkeXFTZTY2dzZvejA2R1FCcU1XMzkycWtjdVEyR0g3VWJDTDAwLWMySUQ1Nl9RdU1SajRoODZjSFR0RjdtbFpYLW82SkpLX1o0TmJYZi1SZGtLLURJTHdjaEN1d1MtXzBTN3FuLWdCR1YxSXRmSy1Rb0IteWRWWEZ6YzJQMFNlclZBVHNEbE1TRDVXZ3VZNW1VZXRRMXBNVk5sakU2Zw?oc=5",
+     "published": "2026-12-09T13:10+00:00",
+     "source": "Disruption Banking",
+     "title": "Why Are AI Credit Markets Pricing Hyperscaler and Chipmaker Default Risk So Differently? - Disruption Banking"
     }
    ],
    "labs": [
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oRGlzRndJdGdzZDI4d3l3eC1YZGJ1YlpybHhzU3NDaTBSakIzelJ2TU94djlSMGxIa1lGS1RoT3paVXhLODNRdXk5Umc2Qmw5b3NsTy1OWGk3TTA?oc=5",
-     "published": "2026-12-09T09:49+00:00",
-     "source": "BBC",
-     "title": "Anthropic tries to block Claude AI from being used to crack security systems - BBC"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNY0FzLVJPWlU5YkZrZTRqMmwyQ1pGYTBGNlZiTkdzdGlMa1NHbDJCaklzWFc2d3BIcENGelFnR3dEMVdGcTFjNkM1OGI4dHBTbWJHNXhxSTEzSUFBcW14VHpOX2tuMGRfOXROdzZZTFk2LUoxeEJJakxRdHhVQkM0TTZUaHVMcGprUUc5Qkh3?oc=5",
-     "published": "2026-12-09T09:12+00:00",
-     "source": "AI Weekly",
-     "title": "OpenAI flags rare 'update-aware reasoning' in internal model - AI Weekly"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNlNlNWNkNWFYeE1lRFRVbkYzNVRQbXh2QVROc3EwUUpGVERCZVdCYlZUcXlfYWVlSDctMnRGSGFVRGZRbVRWVTFVWmlvUWFsN0RQNk9vSlF2UnNZOHpQSnVxN1l2Rk5sV1llM3pLTmdoU2x5SmFOSk1ScUxGcXZMbzVzcnM3RHdfU0NrSEstYUlFb1Rib1RXbTVKNjRmcGdRT3lBQVB3c1J6UjA?oc=5",
-     "published": "2026-12-09T08:03+00:00",
-     "source": "Computer Weekly",
-     "title": "AWS pushes model choice as Anthropic, OpenAI stay out of China - Computer Weekly"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pMV93aGZqRXlBQ0NqZ2t6RFhTMm0yNFVjeTdZVzU2MTBZclV3U3R4RlhqdzFqZVVGNndxczZVbmROeFRGckhubmZvQlNXUThsZ3VIVnEzNkdDZ0xGUjVDMUtMaDVMdlJ6aWFiSnRORC02V09UWEE?oc=5",
-     "published": "2026-12-09T04:55+00:00",
-     "source": "BigGo Finance",
-     "title": "OpenAI Internal Model Reasons About \"Impact on Next-Generation Models\" During Training, Confirmed in 0.008% of Cases - BigGo Finance"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SNXUxdThiai1qRWp5Tng5VGZ1dkJ3RG9OZ25yemNSQ2pLZzdnV3pfckZJUGlaRnhzYkdrYVAyaHRkTW8zZ0h4azY3VDNKUVM3czdB?oc=5",
-     "published": "2026-12-09T02:42+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE42UlFsLS1NdW5sVFBGRkwzazkteDA5RjAyUWl0bzYydFZ0SW5TVTgwZzF4dy1KQTFSLVVJVHdpTXlWOWFXQjZFU2RuRnlsZk1DVjM4?oc=5",
+     "published": "2026-12-10T00:42+00:00",
      "source": "36Kr",
-     "title": "OpenAI Unveils Bombshell Revelation: Internal Teams Already Planning Next-Generation AI Model - 36Kr"
+     "title": "Google Unveils First-Ever Full Enterprise Agent Ecosystem: Integrates OpenAI & Claude as Native Plugins - 36Kr"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0eVlHY2JpRTA0ck4yZjR1SkVyWE9qUkQ5VFNCeXBLZnBWOGlEdmhoSkpBX2t3QWY1aFlMa1J6TWk4Y2FVaGhkTXN0dGQ5LUxxSlBocVlZVzN1OXJudnUzVDRlSjUyVTdaOEJCVVRMOHppZ2JUZktB?oc=5",
+     "published": "2026-12-09T20:08+00:00",
+     "source": "Crypto Briefing",
+     "title": "OpenAI says internal Astra model produced its latest math results - Crypto Briefing"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbTRQYkwyZ2EwNHNOeVpPai1vRm1sX2xFajFuQl9FU0tWT1VOd2VjSXMwUDlOVmNRcGJsbEZkdkdXUkxXMWRpUU5BOXM5QVVHMWE4RVo4YndOelY4bHdjZUtXamRvTG11WmlDNUVIZFhPbEVSekVpdDJxN1NMTFRhazBWWlZsalIyZG04eUVtOTZiNUpSNmlBTWhtYVJzUF9sRGktRmVKbm9taEV5TUVDYnVfUURmd09vVm9Nbzlpa2REMWYyZ3RnaXZFbE93V2tHWERFWHpn?oc=5",
+     "published": "2026-12-09T20:05+00:00",
+     "source": "Gizmodo",
+     "title": "Chinese AI Model Matches Anthropic's Restricted Mythos in Tests - Gizmodo"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UTHN4dlctdGYtYUtXWWU1WlMyUml3Mkl3QWtaY2dhdXhsTlVmTVJpdFJWdDZ3blRNbGpMZ1hWVUs2S3pxSlR0YVBpVW13VGpUZlpvRnhFMmo1R0czelpQMU84QWViN2pMX3lxT3dDOA?oc=5",
+     "published": "2026-12-09T19:59+00:00",
+     "source": "Anthropic Alignment Science Blog",
+     "title": "Pretraining Data Can Play a Large Role in Misalignment - Anthropic Alignment Science Blog"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOHptY1BwX1FFWjBMTm83VGdPSzZhWnNuM2d0N2x5dzdUVEZYejhIcG53WkQyOVJIcEhOOTV1M3BqakFaTlZXWDhmYmFXbnN6LWFaQlM2MjVUV1BERlhIUEVFZUUxQXpoQ1BQdmxMMm5Tdk9rdWtSRmpxSjVkclV1aEVDTnVTNU1sMnVPWlVPTE1tTTF4RlZseXE4R21pZHZZYUxpVlUwRjdzX29KUXR4dnptMC1xbXVrT045Q0RCRlhMY0I1ZnV1Z0ZVNkw?oc=5",
+     "published": "2026-12-09T19:18+00:00",
+     "source": "TIKR.com",
+     "title": "Google \u201cDoubled the Price of Its Top Model,\u201d Matching Anthropic. That\u2019s Pricing Power for Alphabet - TIKR.com"
+    },
+    {
+     "feed": "Hugging Face",
+     "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+     "published": "2026-12-09T19:14+00:00",
+     "source": "Hugging Face",
+     "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)"
+    },
+    {
+     "feed": "OpenAI",
+     "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+     "published": "2026-12-09T18:00+00:00",
+     "source": "OpenAI",
+     "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm"
+    },
+    {
+     "feed": "Hugging Face",
+     "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+     "published": "2026-12-09T17:04+00:00",
+     "source": "Hugging Face",
+     "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back"
+    },
+    {
+     "feed": "OpenAI",
+     "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+     "published": "2026-12-09T16:00+00:00",
+     "source": "OpenAI",
+     "title": "How Mazda and OpenAI are rethinking automotive design with Astra"
+    },
+    {
+     "feed": "OpenAI",
+     "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+     "published": "2026-12-09T09:00+00:00",
+     "source": "OpenAI",
+     "title": "How much water and electricity does AI use?"
+    },
+    {
+     "feed": "Hugging Face",
+     "link": "https://huggingface.co/blog/recall-eval",
+     "published": "2026-12-09T00:00+00:00",
+     "source": "Hugging Face",
+     "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval"
     },
     {
      "feed": "Hugging Face",
@@ -115,48 +157,6 @@
      "published": "2026-12-08T20:06+00:00",
      "source": "Hugging Face",
      "title": "SPECTER3: Embeddings for scientific search and patent retrieval"
-    },
-    {
-     "feed": "OpenAI",
-     "link": "https://openai.com/index/vulnerability-response-with-ai",
-     "published": "2026-12-08T18:00+00:00",
-     "source": "OpenAI",
-     "title": "Scaling a coordinated response to critical vulnerabilities"
-    },
-    {
-     "feed": "Google DeepMind",
-     "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-     "published": "2026-12-08T14:20+00:00",
-     "source": "Google DeepMind",
-     "title": "Nano Banana 3 brings precise creative control to your images"
-    },
-    {
-     "feed": "OpenAI",
-     "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-     "published": "2026-12-08T08:00+00:00",
-     "source": "OpenAI",
-     "title": "Perplexity builds and secures AI search with Codex and Daybreak"
-    },
-    {
-     "feed": "OpenAI",
-     "link": "https://openai.com/index/millennium-expands-openai-access",
-     "published": "2026-12-08T05:00+00:00",
-     "source": "OpenAI",
-     "title": "Millennium expands access to OpenAI models and expertise"
-    },
-    {
-     "feed": "Hugging Face",
-     "link": "https://huggingface.co/blog/ssh-post-quantum",
-     "published": "2026-12-08T00:00+00:00",
-     "source": "Hugging Face",
-     "title": "Post-quantum SSH on the Hub"
-    },
-    {
-     "feed": "Hugging Face",
-     "link": "https://huggingface.co/blog/harness-adapters-for-all",
-     "published": "2026-12-07T00:00+00:00",
-     "source": "Hugging Face",
-     "title": "Harness Adapters for All, Now!"
     }
    ]
   },
@@ -170,5 +170,5 @@
    "industry"
   ]
  },
- "fetched_at": "2026-12-09T11:40:33.235130+00:00"
+ "fetched_at": "2026-12-10T03:18:44.525929+00:00"
 }
