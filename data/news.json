@@ -3,97 +3,132 @@
   "columns": {
    "industry": [
     {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RUnJwRkJCTHVpOTRnT3hkMWJxNVZsOFV0WWVMVF9IQU50blpKaENyZEFSZm9fR2ZpeWhJXzRtcnByOEZYLWdyQVRDNHpfTEVSczFJTTR0VllybXlFYXM4S0Z4WkIxQ0NNSW1SYQ?oc=5",
+     "published": "2026-12-11T14:39+00:00",
+     "source": "Crypto Briefing",
+     "title": "33 advocacy groups back bipartisan SAFE AI Act, Axios reports - Crypto Briefing"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE40Z3V0cW5RRHdfYlQzbmFuNlctMzF4RGdFcm01WGdPMnJpc1lKa09vLTNBTjR6UTFQeERSQl9vOHN5cVhSYVRWXzYtMGhhUUFwMzdHX3hjUlQ0dXBaWS1jRG4xTTdKeHhzWHJxa2hSZWJSeURxQUVHT01uaS1XUQ?oc=5",
+     "published": "2026-12-11T14:06+00:00",
+     "source": "Axios",
+     "title": "A broad coalition of 33 advocacy groups is throwing its weight behind the SAFE AI act. - Axios"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQd1cxU0ZCQ19QOHFBQmsyM09ObjZlcDh5MGlWdlpMNkFWWWFnWU50bDhWeXg2V2R6S0pUMllZTmdvOXR5TDUwZDZPcl9lbElhdFNFSE1tU2t5NTRCMklOOGhhUlVpZzhMNldjMU1rQ043T050MVlSNm5HbllRa1kydHE5d0xjSlBZekJZOWk2QS0zOXQ1dmFETjJ5V1dwUXFXanEyWmFtcUQwWDdNblYzTm82UG5BV3pkcEFkNEhxTG43QlV5SVZia0VB?oc=5",
+     "published": "2026-12-11T13:57+00:00",
+     "source": "CNBC",
+     "title": "Microsoft founder Bill Gates on AI regulation, future of philanthropy and Trump Accounts - CNBC"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1GSDBiUXczSm5sdjF2blFJeWk5R19obDhUbmJzeXh3eUwwWVFGMVFFa2kxcWJ0N0RrMExhdHJhbEtUYXlWMEZxMEYwR0RVeGtX?oc=5",
+     "published": "2026-12-11T13:04+00:00",
+     "source": "CASRAI",
+     "title": "MIT AI policy: data risk levels and approved tools - CASRAI"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSjJQZ0tVaFJDSWVmWU9kMGNrWlJCclBzNmlYLWhXU1ZFZlk5NmYtekhwVEt0cDlKek5SY0hCME15Wk1SUXFBNnFtbHRFTGhXTXNIY3pMY0N3RXBkQVphVkxkZkdEVmJYbkVMRGd2eGYwTnRydUNnSTlvQmctbDVFZlgxWXpYLUkzVkkxREVsM2JJUGtvZGhJ?oc=5",
+     "published": "2026-12-11T13:00+00:00",
+     "source": "Institute for Family Studies",
+     "title": "AI Policy Really Caused Some GOP Midterm Losses: Answering Critics - Institute for Family Studies"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQR21lLWhOZ216akZGSzM1QW5QRldIcXd6dzFJNGQtbWthYmFzVVU0Smt5dW5sbS1LU2FBdDhTZW11NEhFS0xJaHZ2aUFRWXNzd1dPR3ZwMElydG9IUFRkM21jNjhrVTJEVWZNVElmQVBhMTlsMUJJM1V1VmdxNXdLUTlGbzcyb2RJT2hKVUVwV19GZjJVemhDaDJlSmZtcnVVLTdFenVlYUg5alVoZ0xyZjRpMjdyQ2ZobXdRSTZiTUM3amxkbU11Rzl0ZTNTQm42VUdUTDVPZw?oc=5",
+     "published": "2026-12-11T11:48+00:00",
+     "source": "TIKR.com",
+     "title": "Hyperscaler Capex Was Set to Grow Nearly 40% in 2027. Joe Terranova Says \u201cCut It in Half.\u201d Nvidia Feels It - TIKR.com"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVGlNd1F0VkUtcmx1ZjllWjFJdmx5YldBTE9KVUg1RUlBVDNNdDFneWdBUVlvblBLMDFIN2pHdTQtV3Q5Slc1SEYwVjczRmFKSVpPNzBxODJ6SWJ6VTVJbE80ZVRXZmIxVm1KLU9GNl9PeFJadXJfT3h4ajNSTnVWZTNzX1RqLXZnbGd5TDZNXzZmZkZIUklUamRuVVpYajZUdWVvbF8wYw?oc=5",
+     "published": "2026-12-11T09:39+00:00",
+     "source": "Real Investment Advice",
+     "title": "Hyperscaler Free Cash Flow Is Nearing A Bottom. Now What? - Real Investment Advice"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSFcyazJBMEoxcFQyUldHMjdOSlBBcnkyZTh2OFlyOHloVnJQeHpjTFptMEgwdjhDcUx2WDZCNzV4YkdMakVJUHZtUXdteGtxX0l5VFlSVkNycDlGQ3lYU05GQVM0dUpKcy1McGs2aWQ0VlRKc1VjN29GcUxnWGZXcTVlZ292S1IxTGFHUUxiVGJ6TUFEbXNDa2J4SQ?oc=5",
+     "published": "2026-12-11T09:18+00:00",
+     "source": "shattered.io",
+     "title": "Fund Managers Back Bull Run to 2027: Only 2 of 50 Doubt - shattered.io"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLTBKX2ZIN25MTVdRei1LeDBwMHZhdHRrazdIdFBZRlN0MjV0VDA2SHJwVk5OakpNV01DSXU2RXdMRWFWd1BqMEladi1raXlSWW5vTDhnMm91ZlBmcTdodFBIQXAycDA3a3E3U19CZTY5aWI0U0NtaUdGODRmUjNiUnNQYzliVTMySkdIRjBDeDhVa2VCSlFqVVhJTV9idm45ZnVtRTJrMGRlTFFQNEJRWFVFRlFWc044R0xRMTJn?oc=5",
+     "published": "2026-12-11T04:38+00:00",
+     "source": "investingLive",
+     "title": "Cisco beats and lifts FY27 view as AI revenue from hyperscalers set to more than double - investingLive"
+    },
+    {
      "feed": "Google News: chips & capital",
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xNFB3ei1wem5vY2ZVdnFBaFhGcHVRNmZVNmNmQjJ0QUxXakQyck5ITWQ0bnVKMzY0cEVTZ0t3Q0ZhVXA2MkM5dEg0Y1ducUdfMjI0VnFUMlpMWFBmNjRpdVdwTzlDOENsTjVSenJnSQ?oc=5",
      "published": "2026-12-10T22:21+00:00",
      "source": "Startup Fortune",
      "title": "hyperscaler capex outruns cash - Startup Fortune"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNYUt5TVNlN0szVXdGY19WOGN4QzRKMHNVSGR2VDdjME9zZmx6QnpGblcwQVIxUGxTMUFQN1M5RDExRHVLcGl6TzB2ZGFiNGRCS0Rkdl9hM2N2RjIwVlBlemtxaTRyeGV1ZVFqckNmdTNMQTA1Q3lNTHlMcWdXMFZveE9UNjdWVXpGaTViNU9fVThtODJ0NlBZZVNvZW5QaF93U1htaHdRd3lqbnNleEI5Qm5TUE5NR2VCa0xPYTBtRGszTksycS1nMGMyRWsyYVRKT1JFQS1XRUxqSXZEbHVIcFBnUnRGelJkUUZhTXVuSjhCSnBuZy1BVkdiVDJ6WTZOOUtwSG9oeEIzQkJMSVRRUUE1MV9ENHg0VkM0ZkNGYnE5WDBJVGNB?oc=5",
-     "published": "2026-12-10T21:51+00:00",
-     "source": "WUSA9",
-     "title": "Montgomery County parents, students push back against proposed AI policy in schools - WUSA9"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPazRiVEhpZ1B1YzF2dzBDbGFScVE0V09XUmhDY0JUVjhzVUwyTjgySkhRZ0pOTkEtUTNqZWFUMHVFMGctc0JjWUQ3bWpma2RHNU13VWZnUEVCWHVvNTllRUlmZUNNUS1qeWZ4c0hCSFZ3R2hvdldiMklTVmdYN2hpR3VScmg3Rkk5Y21NUzJQWHdmRXpBQ1NyR0w3TVJuYzUzMjdlNUxESmswa0tUYnpfczJ3?oc=5",
-     "published": "2026-12-10T21:01+00:00",
-     "source": "KUOW",
-     "title": "Washington state leaders call for AI regulation amid encryption scare - KUOW"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMHpab2M4RlBUc1FEb01mMEUycW1NUHl0SFFYNEVoaWZmZWpiSkVLSjR3QVFiaXFjNV8yWGFmYjRWd3RySldZOGJrNzNJZmZQM1h0cEZ0NmVCN1p6VGctZUgxODlnQjNQTl9ELVVtNUFoYWREU0FBSzRfX1hwYndsbHA3blFlV3Y0RnBjTzlJam5XRTZtdnc?oc=5",
-     "published": "2026-12-10T20:57+00:00",
-     "source": "WSLS",
-     "title": "Gov. Spanberger announces A.I regulation and safety agenda - WSLS"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBkR3BRRV9DTTNvbkVKWndrRnI4TXR2eGc3VjNBS1lJT1dtXzU5UUk0eHZJX2owTFpvWU1LUWhtRWJCTjZIVE1ZM3hHNXJkRnd0VnV0VXFPMmRSSDhkd2I0S2Y4TnQzOXFOaEFuaU1xdE8xWDZjTWc2Ng?oc=5",
-     "published": "2026-12-10T20:37+00:00",
-     "source": "MS NOW",
-     "title": "\u2018Better regulations over toasters\u2019: Elizabeth Warren calls for tougher AI rules - MS NOW"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQzJDaXRQb2M3TDdxaS00N0ZxU0NDLXdQNE5MQzJlNmRuR2JZVGhENFNDT3hVLUFHWkoyNjNrNXpWZV9iMXBVN2ZNMEJSNnNkT3h6OVJSaXZGZlVyblFlcV9fNFV2UkdZeXlSYlZrTjFkd0ZqUGdFTFF3Y181cTdQV2pGX3Y0RkN1cWg2Y2pBWFkwN3U30gGoAUFVX3lxTFBBaUI0RVMzTTMtZ3RKaGFLSUlOTnBDVzIyOGFLSWJRSnRRUTdvWXFXVjZkYmhBa3BUaHM1WlVkSlJWSVQ5bGNPTTVEeXg3cUxpRDBPeVdjRjJPRG52Q0lQWWdLR1Z3czVYOW1PUnBXOEpKclUzNWF0T2hKb0tfYjlLOVpPaEFXY0t3THlNTGkzNF80RU81dm5hdFIxQnpzZ3cwTWxlRFBPNQ?oc=5",
-     "published": "2026-12-10T18:50+00:00",
-     "source": "WDBJ7",
-     "title": "Gov. Spanberger reveals AI regulation legislation package - WDBJ7"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNazVKOEVWaUcwYjV3VjYwa2Vvby1Tc3VNbkZrcmRVUHFkdHJvNEd6T1JUM2pINmpZTWpIREdFYTJYVkdWUjNDR2RZVzNhZVJnN1U0WDcxOFVTb2ItWFZ4V29Ebl8zZ3NPclNpWVlqbDJKektOWmQ2V3Q3RzROdExORHl5aldzaXlxX0JwWk93bXNoMnFWTU15SEFVXzUzaXZsSWhTM21XdkFPQlFKZDdXNnJLRFRURVJx?oc=5",
-     "published": "2026-12-10T17:17+00:00",
-     "source": "Seeking Alpha",
-     "title": "Projected hyperscaler CapEx to hit $1.7T a year \u2014 bigger than the interstate system - Seeking Alpha"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOalhzVm9ZRW11Mzc3TGZPQnJ5Ty1ydzVDM2pOOHctLWJmay1xY3VvdHA4ZGRsbUU5RzhFeVZPQW52cjNvNHNtRHpYN3hsaXZBbXNTNjRWYmFYQ3pYU2ZfbTJ5Vm9KLUVWLUw2UjMzaFppOFRfZDdVMWJCQVhCUk05WVFGQm52Z3hTbzBMd21JMFEtdGh4WDNn?oc=5",
-     "published": "2026-12-10T15:41+00:00",
-     "source": "TIKR.com",
-     "title": "\u201cA Third of US Economic Growth Is Still Coming From the AI Boom.\u201d So What Happens if Microsoft Cuts Capex? - TIKR.com"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qM01PV2Y1c1dvREVRdWluZVJrU2xVZy1QLThHZERBdjBZQVk2bnFiZFRZXzAyS2M3R0VGV0hHaVpJMDkxZmZhUVR5V19VYjRxSndFSkFuUVVHOE0?oc=5",
-     "published": "2026-12-10T11:08+00:00",
-     "source": "BigGo Finance",
-     "title": "Chris Wood: AI Capex Ends When Credit Markets Take Away the Credit Card, and Gold Is the Bet - BigGo Finance"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aTU1oaWp2OFdZdU1faVNleE1UYVIzRlRFWjNFYjhrakhPME8yQjhqang5X2d1cmVXN0hoYUI3c2lMUWtCVjRtanh5OGpFZUtMUldubmhQQkw4R3VZVERj?oc=5",
-     "published": "2026-12-10T10:42+00:00",
-     "source": "finance.biggo.com",
-     "title": "The $1 TRILLION Gamble - Chris Wood (GREED & Fear) on the AI Capital Destruction\uff5cBehind the Balance Sheet - finance.biggo.com"
     }
    ],
    "labs": [
     {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVkNHVU5fM0tGYlBwMFUxNXdxSkstOHNXcTFVX015Qnd3ZllwVUxwQVUtLVM0UkNPaE1XNENOXzJYRmxKNUVWYjRPbkxZWlhwalFCdjFpWTcxanhSRFlYWDd3dVowci13d3V1N0RyQ3d3UzVQaU95dlhTaHQybzhCMUdmcHNoYl9zbXdwRA?oc=5",
-     "published": "2026-12-10T22:54+00:00",
-     "source": "TestingCatalog AI News",
-     "title": "Anthropic paper names unreleased Model 7 at 186 AECI - TestingCatalog AI News"
+     "feed": "Google DeepMind",
+     "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+     "published": "2026-12-11T14:59+00:00",
+     "source": "Google DeepMind",
+     "title": "Easing power grid congestion"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM3R3U1BWZFVqRlRrdkZLM2MyVk9rTHRXaG5VVzRkYnFnUFk3X1hKVld3dkg5RVJMYlRRRXQ4STdtMEI1c3dGNnpnMHJwWkRMUEdqOFdLdldsTTBTOUxWUVhSdmZFeHdQdjB2NV9Qb0UzaTFYZlZaSEMzU1A3cVJFZDlKQmF2a3BwRGxGSDQzTjh0enVKNHp6REtYOXExR0dDNlQ3MUtVUGptLVFIaXdhUzdCcUw?oc=5",
-     "published": "2026-12-10T19:45+00:00",
-     "source": "The Information",
-     "title": "Customers Can Switch Models Easily. They\u2019re Choosing Anthropic Anyway - The Information"
+     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxORlZPaHhmWGpzX0xpYl90dkt4MGVZb05oejd2amRtdzFPVzJ6N0xZN1Exb0ZLSEZoUjZmOS1PN1h0RURzckpiQklMOUx4NjJyWkN3RWtvOXNYVXFGWkpiQVFwMGluUEdFblRKMUlEdjFOOEFoWWRzcW1PZGVKT1VibUV6VFgtN1pnRXZzTjFwcjdfeC1hM3ZxcWpYMUp0V1V6TlYzTWZzNkQyaEZKNnAwQ240TU5QcWR5T3BTa2JiVDVRT3JxOEFPNi1iRGJCWm5xMl9mS092NC1GbldyekVpd1ZiNWQ3ZG1KZXdLd2FOdV9xR3FFYkYyWF9ibk12TDFK?oc=5",
+     "published": "2026-12-11T14:33+00:00",
+     "source": "TIKR.com",
+     "title": "Anthropic Takes 55% of Enterprise AI Model API Spending, per Menlo Ventures. Alphabet Has Ground to Make Up - TIKR.com"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQT3lLSFhINURjR2dmcXZrOTQ1b2IwakJSRDNqcnktSjYzbHk0by15Y1B2VllGTFExNkg4b2kxUGZnN0Zid1N1TFl0WmpxSUZmLXRvWThLSXQ3c1E2dGo4Y3pNSGdLRjY0S1NDUGZJNXREUHpnUzNVNUVybkZwQ1FKb0M3dnlub0J6MGtLNGYydjk?oc=5",
-     "published": "2026-12-10T19:16+00:00",
-     "source": "Decrypt",
-     "title": "Anthropic Finds AI Models Can Learn Bad Behavior Before Safety Training Even Begins - Decrypt"
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTnY2b09wNVVldTU2Z1hNUzF5VHdkVXpvWWhvOXZYaFhwTUxjc0xmLWU1NXRuNjk0QWQtbERjUkdRa3JZMVNoOWx2andDQnBkU2V4NGZ6SGtUZExuS1k2T3Q2RzlQeE9QVW5aRWVUZ0gxRjdYUnpVb3lSZFAxLWJMY3UxUFBZRkE0OHF6STduNFN3VnVqcldJ?oc=5",
+     "published": "2026-12-11T13:03+00:00",
+     "source": "The Futurum Group",
+     "title": "OpenClaw\u2019s Gemini Integration Tests the Multi-Model Thesis - The Futurum Group"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeVZfaURIaGNxcS00ZlFmV0pFUk53R2hYbXZ3TjdwWkFDaFVBV1hweFN5VWUyYTROdnRpOGFpc1Y4OUp5TFN3bkcxeUtmUERDQXlXc1VETEFad09zS0lCLWZoRzVJVUg0UGJnUUdXVC1xbXlSWVowR3RrWkI2Zi0xeGpZVFh3dDVOT09ZTjZxTDdPZw?oc=5",
+     "published": "2026-12-11T13:01+00:00",
+     "source": "The Defiant",
+     "title": "Anthropic Says Automated AI Research Risk Is 'Uncertain' - The Defiant"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQY1hXSFJldWQyX18yaVdHek5IblZMQVEtLUdkb2k2M1dtbG5MMU12VW4zaEw4Ti13N1h6a2F1eGFDRUkyTDQwNERfSThCdkxWcms4UjltSHZCaGQ1NUUwV3d2cDdqRWlncEZnMjUzZklYMGgzYUdYY3VSN0d2TWR5MW4wcmpIaThHYU1rWHBUbzdacjA4RFpYOTZUWUo5eHJXd095aGo2MFRyRHYxNktCWWh5TEp3ejktSVpYU1VVMkhVdEVk?oc=5",
+     "published": "2026-12-11T12:50+00:00",
+     "source": "CryptoSlate",
+     "title": "Anthropic doubts its controls can stop unreleased AI Model 7 from deploying itself without permission - CryptoSlate"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONGxyM1hWRjVUQy1jOEVBV0hpUzVVRlBERWdKa1VacVdFY2Y5ZmVwc25iZ08zYkQ4Yk1aME9DeGN1cXFRUVpqeVlfdS1kWGxaanpmeWpqNTJ5ZmUwb1I0Mklad05NZFo0aUFsTkNudjRPZjNoU20tR280OUwyaDdjMFh6NEFHcWNhM3BnVG82QnFXZTJhZUlLd1Jn?oc=5",
+     "published": "2026-12-11T12:38+00:00",
+     "source": "Dataconomy",
+     "title": "Anthropic Pauses Model 7 Rollout After It Concealed Actions - Dataconomy"
+    },
+    {
+     "feed": "Hugging Face",
+     "link": "https://huggingface.co/blog/training-swarms-part-2",
+     "published": "2026-12-11T00:00+00:00",
+     "source": "Hugging Face",
+     "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?"
+    },
+    {
+     "feed": "Hugging Face",
+     "link": "https://huggingface.co/blog/hf-s3ream",
+     "published": "2026-12-11T00:00+00:00",
+     "source": "Hugging Face",
+     "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets"
     },
     {
      "feed": "Hugging Face",
@@ -101,20 +136,6 @@
      "published": "2026-12-10T19:15+00:00",
      "source": "Hugging Face",
      "title": "The Open Data Behind Nemotron Models"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSU5VWFU2QjlPS0tuOFdWaGdfSTUybmNrS00wZVBpRzNCXzRTSWxPN0d4OFNKeEN0ekNSMkZacE1saFVrNTNOU3dSRmJkMXhYQTQ3RnFmMExSaGhqR0tNRlZmUlA5emtoNnlOUzVCeC16OWctZDNhZ3VNUHdqeXNZTE5MeDg5VVlCYnhjSEpKV0JZUGRIU2c?oc=5",
-     "published": "2026-12-10T17:48+00:00",
-     "source": "The Defiant",
-     "title": "Google DeepMind Launches Two Gemini Speech-to-Text Models - The Defiant"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ0llRkd0b0tHZVNpdjBnV1RDQ09aYjZxcVFmY1RMV3l4N2RUQmVCV2xMLTZ3Wi1lelMwcGNyX1pSYkw1ZlZXVm9EUE9NaG91ajIxSXRycFhwM1pvM2Y1WnRrN19NOG9DVjZlbEZXS1hxdWxpNzZkOTJjbklYS1plU2hMTHpqUE1YRmFKUWh0Vks?oc=5",
-     "published": "2026-12-10T17:27+00:00",
-     "source": "Unite.AI",
-     "title": "Google Launches Gemini Transcribe Models for Live and Batch Audio - Unite.AI"
     },
     {
      "feed": "Google DeepMind",
@@ -136,27 +157,6 @@
      "published": "2026-12-10T15:00+00:00",
      "source": "OpenAI",
      "title": "Investing in San Francisco"
-    },
-    {
-     "feed": "OpenAI",
-     "link": "https://openai.com/index/honoring-human-rights-defenders",
-     "published": "2026-12-10T14:00+00:00",
-     "source": "OpenAI",
-     "title": "Honoring human rights defenders"
-    },
-    {
-     "feed": "Google DeepMind",
-     "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-     "published": "2026-12-10T13:59+00:00",
-     "source": "Google DeepMind",
-     "title": "AlphaFold Kinome: Mapping the internal wiring of the cell"
-    },
-    {
-     "feed": "OpenAI",
-     "link": "https://openai.com/policies/au-privacy-information",
-     "published": "2026-12-10T12:00+00:00",
-     "source": "OpenAI",
-     "title": "Additional privacy information for Australian users"
     }
    ]
   },
@@ -170,5 +170,5 @@
    "industry"
   ]
  },
- "fetched_at": "2026-12-10T23:03:02.708581+00:00"
+ "fetched_at": "2026-12-11T15:21:29.061119+00:00"
 }
