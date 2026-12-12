@@ -4,76 +4,118 @@
    "industry": [
     {
      "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RUnJwRkJCTHVpOTRnT3hkMWJxNVZsOFV0WWVMVF9IQU50blpKaENyZEFSZm9fR2ZpeWhJXzRtcnByOEZYLWdyQVRDNHpfTEVSczFJTTR0VllybXlFYXM4S0Z4WkIxQ0NNSW1SYQ?oc=5",
-     "published": "2026-12-11T14:39+00:00",
-     "source": "Crypto Briefing",
-     "title": "33 advocacy groups back bipartisan SAFE AI Act, Axios reports - Crypto Briefing"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE40Z3V0cW5RRHdfYlQzbmFuNlctMzF4RGdFcm01WGdPMnJpc1lKa09vLTNBTjR6UTFQeERSQl9vOHN5cVhSYVRWXzYtMGhhUUFwMzdHX3hjUlQ0dXBaWS1jRG4xTTdKeHhzWHJxa2hSZWJSeURxQUVHT01uaS1XUQ?oc=5",
-     "published": "2026-12-11T14:06+00:00",
-     "source": "Axios",
-     "title": "A broad coalition of 33 advocacy groups is throwing its weight behind the SAFE AI act. - Axios"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQd1cxU0ZCQ19QOHFBQmsyM09ObjZlcDh5MGlWdlpMNkFWWWFnWU50bDhWeXg2V2R6S0pUMllZTmdvOXR5TDUwZDZPcl9lbElhdFNFSE1tU2t5NTRCMklOOGhhUlVpZzhMNldjMU1rQ043T050MVlSNm5HbllRa1kydHE5d0xjSlBZekJZOWk2QS0zOXQ1dmFETjJ5V1dwUXFXanEyWmFtcUQwWDdNblYzTm82UG5BV3pkcEFkNEhxTG43QlV5SVZia0VB?oc=5",
-     "published": "2026-12-11T13:57+00:00",
-     "source": "CNBC",
-     "title": "Microsoft founder Bill Gates on AI regulation, future of philanthropy and Trump Accounts - CNBC"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1GSDBiUXczSm5sdjF2blFJeWk5R19obDhUbmJzeXh3eUwwWVFGMVFFa2kxcWJ0N0RrMExhdHJhbEtUYXlWMEZxMEYwR0RVeGtX?oc=5",
-     "published": "2026-12-11T13:04+00:00",
-     "source": "CASRAI",
-     "title": "MIT AI policy: data risk levels and approved tools - CASRAI"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSjJQZ0tVaFJDSWVmWU9kMGNrWlJCclBzNmlYLWhXU1ZFZlk5NmYtekhwVEt0cDlKek5SY0hCME15Wk1SUXFBNnFtbHRFTGhXTXNIY3pMY0N3RXBkQVphVkxkZkdEVmJYbkVMRGd2eGYwTnRydUNnSTlvQmctbDVFZlgxWXpYLUkzVkkxREVsM2JJUGtvZGhJ?oc=5",
-     "published": "2026-12-11T13:00+00:00",
-     "source": "Institute for Family Studies",
-     "title": "AI Policy Really Caused Some GOP Midterm Losses: Answering Critics - Institute for Family Studies"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQR21lLWhOZ216akZGSzM1QW5QRldIcXd6dzFJNGQtbWthYmFzVVU0Smt5dW5sbS1LU2FBdDhTZW11NEhFS0xJaHZ2aUFRWXNzd1dPR3ZwMElydG9IUFRkM21jNjhrVTJEVWZNVElmQVBhMTlsMUJJM1V1VmdxNXdLUTlGbzcyb2RJT2hKVUVwV19GZjJVemhDaDJlSmZtcnVVLTdFenVlYUg5alVoZ0xyZjRpMjdyQ2ZobXdRSTZiTUM3amxkbU11Rzl0ZTNTQm42VUdUTDVPZw?oc=5",
-     "published": "2026-12-11T11:48+00:00",
-     "source": "TIKR.com",
-     "title": "Hyperscaler Capex Was Set to Grow Nearly 40% in 2027. Joe Terranova Says \u201cCut It in Half.\u201d Nvidia Feels It - TIKR.com"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVGlNd1F0VkUtcmx1ZjllWjFJdmx5YldBTE9KVUg1RUlBVDNNdDFneWdBUVlvblBLMDFIN2pHdTQtV3Q5Slc1SEYwVjczRmFKSVpPNzBxODJ6SWJ6VTVJbE80ZVRXZmIxVm1KLU9GNl9PeFJadXJfT3h4ajNSTnVWZTNzX1RqLXZnbGd5TDZNXzZmZkZIUklUamRuVVpYajZUdWVvbF8wYw?oc=5",
-     "published": "2026-12-11T09:39+00:00",
-     "source": "Real Investment Advice",
-     "title": "Hyperscaler Free Cash Flow Is Nearing A Bottom. Now What? - Real Investment Advice"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSFcyazJBMEoxcFQyUldHMjdOSlBBcnkyZTh2OFlyOHloVnJQeHpjTFptMEgwdjhDcUx2WDZCNzV4YkdMakVJUHZtUXdteGtxX0l5VFlSVkNycDlGQ3lYU05GQVM0dUpKcy1McGs2aWQ0VlRKc1VjN29GcUxnWGZXcTVlZ292S1IxTGFHUUxiVGJ6TUFEbXNDa2J4SQ?oc=5",
-     "published": "2026-12-11T09:18+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY2JDTGlSbjh2cGRxRk1DMU9GR0szVzdwcXJxYWFxQ1dVTVlHRlA1eElmWGlaUGRVaDZCSkVXYmo3WV92UmVHc0tzZmtMTloxQk9uUU1mMU1tNHRNbFREbTBEYjRXOWduN3JwTHZvdW13aHhGSW11c21WNG5fUXNwWlZLUEVfQjdmNF9vOHE1NEM3UTNpZzdQcndzZm1obEdHVDk0cWNnbERuQlYwS1MzeW9JN1hsdEVG?oc=5",
+     "published": "2026-12-12T07:35+00:00",
      "source": "shattered.io",
-     "title": "Fund Managers Back Bull Run to 2027: Only 2 of 50 Doubt - shattered.io"
+     "title": "Poll: 53% Back Assault Weapons Ban, 62% Want AI Regulation - shattered.io"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRERyYndHUnBDRG1xdXdqZ0RqellVOFJma1R4YXpUSzczRkxQaEVtamRVRlFmdUlDODJmbTlzUjFVUFRNVUhINHpEMWFnbVlzU0pqNjlXY0dhZmxBcWF3ekVHbDJUNHpLY1ZrZWc2NEQwYUZ5Y2JJdHYwZFRwMk9sODFmblE2aFVGR3paTVVSRGU5ZTRVUzV2UkdYRGJidw?oc=5",
+     "published": "2026-12-12T07:32+00:00",
+     "source": "Minot Daily News",
+     "title": "MPS produces draft on classroom AI policy - Minot Daily News"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVFhxSDlMeS1EbVk4R0ZFMk5qb3hvUEdGNHU2X2czd09nMm05Ynk1dGhrN1JzdXZEdV9BRFBEUUNxeFNxLWN0X19rMVZ5MFdDaXBhV04tTFAxT19IUXFSeWdERzhlS0VHNzd3b2xpd3c4OXhDMFpXV2hvQTVpeC1rN1JZS0xVNTBQTjVhWWlPa1RhRHZuMGcxTm56d2ZNVXc?oc=5",
+     "published": "2026-12-12T01:35+00:00",
+     "source": "The Free Press",
+     "title": "Tyler Cowen: The \u2018Big AI Policy Mistake\u2019 Is Closer Than Ever - The Free Press"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONnB4MldYSzUteDdOdzZfQVBaUVNCSkZyUlJpVmkzb25mbUhWOEdKNW1NUnU5RDcxSXUtV2hXRjZ4STdRcFdOTzRhWlJvalI0SkZFd3lkc2gtekMzSDhBYURoX0dkVWxGN3R4OF9CeDZuRnBrUlQxTTBmZ3BqcG16VjI5Wk1tUTUxNzEwNVNNbTJZQTdGMXJraF8zei1uYWc3VTVVOHZNQWsxTnhVSzZscDI1cHpvLWRiUXd0N2hpbThDSjd6cVE?oc=5",
+     "published": "2026-12-12T01:00+00:00",
+     "source": "NBC News",
+     "title": "Bill Gates says more cyberattacks to come if lawmakers don't pass more AI regulation - NBC News"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcjdsR0txTTVNbjBXdDB0QUl5TmsxSkJ3S2MyR3paWlcwNGlNS2Y5LUNaNWZvdlVfWmw4RTdIaGFyN3E3bG9ydXhneTQ0cEUzNHBYOE9EY0lTMW55Z0ptWTJ6aEZUbzRvZjhjd05kbDhpblhvQ1FvNF9RdGZEYTNqOUtfUGdFYnctZ3AwTVRKakNlVm5tQTRNOXpYcWFaREhxbDh0Y3JMTQ?oc=5",
+     "published": "2026-12-12T00:26+00:00",
+     "source": "AI Weekly",
+     "title": "White House Reviews $200M Industry-Funded AI Safety Institute Plan Under Super Intelligence Task Force - AI Weekly"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUW9FTFF4V2RlR2RZaWRWX1lDbVJGblUtWE9NYkhzeDFpN3RrYWZNeVpOVHBDM0N5TkoxTnljM3o0MEtGOUx2N20yT1NhTFp6aHo1S3R4MktDbWFFQzktRm1fYWN6dzB0LU1XNlhSSDc4QUpoZDlZQ0tZRk1vRTFmaW5FZzA5UQ?oc=5",
+     "published": "2026-12-12T00:08+00:00",
+     "source": "Engineerine",
+     "title": "Google, Amazon, Microsoft and Meta Plan $725 Billion in AI Infrastructure Spending for 2026 - Engineerine"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZnJuLVYxZmstOGZ2LXM3a1FkZE9MUXpybWRLQXlXMDBBOUhXSFhEOWtKRjdWWFVyV3FtX1phdUUyWDh5a0VWWUJmcngwUm1TbUpjdGQtZUZEaTVGMWpsYWxZSHhfUUFJd3gtQXJXZGJ5TzdkbFd6YTB1ZlRLYVdSOUIyRHpSUTRnTDIzLVRkR1N2SWozVlRBWEFzUk15MU1hZ25wWlZsNnlfT2V2cm5ZMlIydmtlRjE2UlRabFB2Tjh5Z0Vs?oc=5",
+     "published": "2026-12-11T23:11+00:00",
+     "source": "TIKR.com",
+     "title": "Opinion: The AI Bubble Is \u201cNot Really Going to Burst,\u201d per Craig Moffett. A Slow Leak Is Worse for Nvidia - TIKR.com"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6OEFjUVVjc0lHeXdtZmN3UmdqcGJ4OHp2ejF3RGN0dkZnOHp1LTk5UnN3cXNSbnkweDRyR2ljSkZxd1JpYWVZekFmalU1MU5xa2FoWGRiQ1dTTkZKaDdV?oc=5",
+     "published": "2026-12-11T21:21+00:00",
+     "source": "finance.biggo.com",
+     "title": "AI Boom to Fuel $1.9 Trillion in Debt Through 2029, KBRA Says\uff5cBloomberg Businessweek - finance.biggo.com"
     },
     {
      "feed": "Google News: chips & capital",
      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLTBKX2ZIN25MTVdRei1LeDBwMHZhdHRrazdIdFBZRlN0MjV0VDA2SHJwVk5OakpNV01DSXU2RXdMRWFWd1BqMEladi1raXlSWW5vTDhnMm91ZlBmcTdodFBIQXAycDA3a3E3U19CZTY5aWI0U0NtaUdGODRmUjNiUnNQYzliVTMySkdIRjBDeDhVa2VCSlFqVVhJTV9idm45ZnVtRTJrMGRlTFFQNEJRWFVFRlFWc044R0xRMTJn?oc=5",
-     "published": "2026-12-11T04:38+00:00",
+     "published": "2026-12-11T21:21+00:00",
      "source": "investingLive",
      "title": "Cisco beats and lifts FY27 view as AI revenue from hyperscalers set to more than double - investingLive"
     },
     {
      "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xNFB3ei1wem5vY2ZVdnFBaFhGcHVRNmZVNmNmQjJ0QUxXakQyck5ITWQ0bnVKMzY0cEVTZ0t3Q0ZhVXA2MkM5dEg0Y1ducUdfMjI0VnFUMlpMWFBmNjRpdVdwTzlDOENsTjVSenJnSQ?oc=5",
-     "published": "2026-12-10T22:21+00:00",
-     "source": "Startup Fortune",
-     "title": "hyperscaler capex outruns cash - Startup Fortune"
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdEM1WVd2RnVMdktCTEZmZUpMYXdBOG5fQXRwRGQ2eHFpSlRpQUdVdjRaNTlZZldJd2ZIYWVTY3ZudkRVZTdsYWh2X2s0TnRmdGRIbkRlUVVGclI0aUF4M0FhbmpmMEZCdEdYX1Nla0ZaeHh5V3VQalowOGNLekIwQ1p3bC1FVUFmQXlNb1pFNnVWZUZyMzd0R2ZXSFROd1U?oc=5",
+     "published": "2026-12-11T19:00+00:00",
+     "source": "shattered.io",
+     "title": "Nvidia Closes 4 Cents Off 2026 Low; 5 Days Cost $1.8T - shattered.io"
     }
    ],
    "labs": [
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NX1NBN0I4eVFJTEpXUkNmUTVLRzVGNTdKX21sMzh1dGMwV3QwaTRIWHRGUHR0b2UxTGpWZGFsVWc2a25RWGZXQ2lBM3pfZVZvVUpUNDJRM2hWUmxkNm9j?oc=5",
+     "published": "2026-12-12T09:25+00:00",
+     "source": "Tech Xplore",
+     "title": "OpenAI launches new model amid growing calls to slow AI race - Tech Xplore"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSkt1VUdsblpCYUVTUTU5d2EzQ09ncXN0V052N2Zrc3ZXZk5CLU9GQXZjak85NkEwY1lqQ0NTUFJMV2w3WmVRR1dvOVB4MTVDUzhSeWFRaGZvM2p3T2Z6N0NmdE92QkkwT2dBWGpaai1QdlYxck1DdTRXcWctWTQyOTZqWVFzSVMwbnlwVFhQRlRyNVoya01QTnpYMURiblRpUUdZUk9DX2lTekpPTUZkLUtnTQ?oc=5",
+     "published": "2026-12-12T01:44+00:00",
+     "source": "NextBigFuture.com",
+     "title": "OpenAI GPT 6.3 Astra Will Force Anthropic to Release an Internal Model - NextBigFuture.com"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc3VuX0Y2Wlptd281N1kwSHJOWnZHVW00aGs4RV8tSzM5eGdUS3VQRDNPbVpEdE1mbUZUS1hyeWNma2dCNkQxeHZmeGpKV29XSGctck02N01UeUF5RkJ3YjRaTE5zRU1ZblVvZlpvRGdXTlhZT0dhZ2ZaN0lBTGxxMEpnYjk1Q1YwS3FwODN3cjJPRFJ1QVd4UFpyRzA0UzRTelAtVnhsTUZ5Q3V3c0VwNThIVFVoWFJIY0FZUmdR?oc=5",
+     "published": "2026-12-12T01:31+00:00",
+     "source": "SiliconANGLE",
+     "title": "OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements - SiliconANGLE"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRnF3Z0o5azJHWExIUW9GWFdSR1NfZkw2c0RxVG93NmpHUS15UTdiekFJdW1VSm1jdDUyNTZwNzdxYTV1am0ycW5kRWNORUVfVGI3RzBscFI0bUFERFlQOUh0SmhYNl9ud05yVlB4WFYtbEJsQ0FicTNEMlZ3dzVTdVNGZjBZbFpiVExrNGZ3ZFZRVmh4clFqblpqRFN4V2tDY0tvZ0lUWQ?oc=5",
+     "published": "2026-12-11T23:39+00:00",
+     "source": "SiliconANGLE",
+     "title": "Anthropic shares AI risk update based on data from internal \u2018Model 7\u2019 - SiliconANGLE"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMUJBazVrYlhsNHhkSjN1WnptYzRwZTMtSHB4QTNkMWJ6NlhLZUxSR0xTNmEwT0FXRFh1N2pSVm1FMUpkUEhNTjNwLUNMczRBV3ZVNGJFS2hPYjdxaV8za2owWWtyb0pEb1I5VEtvUmFGcy1EbWdmNmcyTWxrbkN2RGxqd3RxQ042SkxLaFZNWVFGMWVGeHljZjM5M20xR2JnNHc1SFlVbGFpbU03VjNNMlYwNA?oc=5",
+     "published": "2026-12-11T22:54+00:00",
+     "source": "Security Boulevard",
+     "title": "OpenAI\u2019s Latest Model Defeats UK\u2019s Toughest Cybersecurity Test in Five Hours - Security Boulevard"
+    },
+    {
+     "feed": "OpenAI",
+     "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+     "published": "2026-12-11T19:00+00:00",
+     "source": "OpenAI",
+     "title": "Introducing GPT\u20116.3 Astra"
+    },
     {
      "feed": "Google DeepMind",
      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
@@ -82,39 +124,11 @@
      "title": "Easing power grid congestion"
     },
     {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxORlZPaHhmWGpzX0xpYl90dkt4MGVZb05oejd2amRtdzFPVzJ6N0xZN1Exb0ZLSEZoUjZmOS1PN1h0RURzckpiQklMOUx4NjJyWkN3RWtvOXNYVXFGWkpiQVFwMGluUEdFblRKMUlEdjFOOEFoWWRzcW1PZGVKT1VibUV6VFgtN1pnRXZzTjFwcjdfeC1hM3ZxcWpYMUp0V1V6TlYzTWZzNkQyaEZKNnAwQ240TU5QcWR5T3BTa2JiVDVRT3JxOEFPNi1iRGJCWm5xMl9mS092NC1GbldyekVpd1ZiNWQ3ZG1KZXdLd2FOdV9xR3FFYkYyWF9ibk12TDFK?oc=5",
-     "published": "2026-12-11T14:33+00:00",
-     "source": "TIKR.com",
-     "title": "Anthropic Takes 55% of Enterprise AI Model API Spending, per Menlo Ventures. Alphabet Has Ground to Make Up - TIKR.com"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTnY2b09wNVVldTU2Z1hNUzF5VHdkVXpvWWhvOXZYaFhwTUxjc0xmLWU1NXRuNjk0QWQtbERjUkdRa3JZMVNoOWx2andDQnBkU2V4NGZ6SGtUZExuS1k2T3Q2RzlQeE9QVW5aRWVUZ0gxRjdYUnpVb3lSZFAxLWJMY3UxUFBZRkE0OHF6STduNFN3VnVqcldJ?oc=5",
-     "published": "2026-12-11T13:03+00:00",
-     "source": "The Futurum Group",
-     "title": "OpenClaw\u2019s Gemini Integration Tests the Multi-Model Thesis - The Futurum Group"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeVZfaURIaGNxcS00ZlFmV0pFUk53R2hYbXZ3TjdwWkFDaFVBV1hweFN5VWUyYTROdnRpOGFpc1Y4OUp5TFN3bkcxeUtmUERDQXlXc1VETEFad09zS0lCLWZoRzVJVUg0UGJnUUdXVC1xbXlSWVowR3RrWkI2Zi0xeGpZVFh3dDVOT09ZTjZxTDdPZw?oc=5",
-     "published": "2026-12-11T13:01+00:00",
-     "source": "The Defiant",
-     "title": "Anthropic Says Automated AI Research Risk Is 'Uncertain' - The Defiant"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQY1hXSFJldWQyX18yaVdHek5IblZMQVEtLUdkb2k2M1dtbG5MMU12VW4zaEw4Ti13N1h6a2F1eGFDRUkyTDQwNERfSThCdkxWcms4UjltSHZCaGQ1NUUwV3d2cDdqRWlncEZnMjUzZklYMGgzYUdYY3VSN0d2TWR5MW4wcmpIaThHYU1rWHBUbzdacjA4RFpYOTZUWUo5eHJXd095aGo2MFRyRHYxNktCWWh5TEp3ejktSVpYU1VVMkhVdEVk?oc=5",
-     "published": "2026-12-11T12:50+00:00",
-     "source": "CryptoSlate",
-     "title": "Anthropic doubts its controls can stop unreleased AI Model 7 from deploying itself without permission - CryptoSlate"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONGxyM1hWRjVUQy1jOEVBV0hpUzVVRlBERWdKa1VacVdFY2Y5ZmVwc25iZ08zYkQ4Yk1aME9DeGN1cXFRUVpqeVlfdS1kWGxaanpmeWpqNTJ5ZmUwb1I0Mklad05NZFo0aUFsTkNudjRPZjNoU20tR280OUwyaDdjMFh6NEFHcWNhM3BnVG82QnFXZTJhZUlLd1Jn?oc=5",
-     "published": "2026-12-11T12:38+00:00",
-     "source": "Dataconomy",
-     "title": "Anthropic Pauses Model 7 Rollout After It Concealed Actions - Dataconomy"
+     "feed": "OpenAI",
+     "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+     "published": "2026-12-11T00:00+00:00",
+     "source": "OpenAI",
+     "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs"
     },
     {
      "feed": "Hugging Face",
@@ -143,20 +157,6 @@
      "published": "2026-12-10T17:06+00:00",
      "source": "Google DeepMind",
      "title": "Accurate, robust transcription for real-world audio"
-    },
-    {
-     "feed": "Hugging Face",
-     "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-     "published": "2026-12-10T15:05+00:00",
-     "source": "Hugging Face",
-     "title": "Training the next Olmo with Google Cloud TPUs"
-    },
-    {
-     "feed": "OpenAI",
-     "link": "https://openai.com/index/investing-in-san-francisco-housing",
-     "published": "2026-12-10T15:00+00:00",
-     "source": "OpenAI",
-     "title": "Investing in San Francisco"
     }
    ]
   },
@@ -170,5 +170,5 @@
    "industry"
   ]
  },
- "fetched_at": "2026-12-11T15:21:29.061119+00:00"
+ "fetched_at": "2026-12-12T09:44:08.632193+00:00"
 }
