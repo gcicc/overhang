@@ -1244,7 +1244,7 @@
     "site": "CoreWeave Norway"
    },
    {
-    "date": "2025-05-31",
+    "date": "2025-05-01",
     "h100e": 0.0,
     "site": "Coreweave Helios"
    },
@@ -1439,6 +1439,11 @@
     "site": "Goodnight"
    },
    {
+    "date": "2026-09-20",
+    "h100e": 0.0,
+    "site": "Goodnight"
+   },
+   {
     "date": "2027-03-15",
     "h100e": 124305.20464881253,
     "site": "Goodnight"
@@ -1494,7 +1499,7 @@
     "site": "Google Bristow"
    },
    {
-    "date": "2024-06-14",
+    "date": "2024-05-01",
     "h100e": 0.0,
     "site": "Google Cedar Rapids"
    },
@@ -1619,7 +1624,7 @@
     "site": "Google Council Bluffs (East)"
    },
    {
-    "date": "2024-04-01",
+    "date": "2024-03-01",
     "h100e": 0.0,
     "site": "Google Fort Wayne"
    },
@@ -1779,7 +1784,7 @@
     "site": "Google Mesa"
    },
    {
-    "date": "2023-04-01",
+    "date": "2023-11-28",
     "h100e": 0.0,
     "site": "Google Midlothian"
    },
@@ -1790,12 +1795,12 @@
    },
    {
     "date": "2026-04-19",
-    "h100e": 95743.48069732188,
+    "h100e": 95743.3046993431,
     "site": "Google Midlothian"
    },
    {
     "date": "2026-07-01",
-    "h100e": 143580.85118746842,
+    "h100e": 143581.1015664477,
     "site": "Google Midlothian"
    },
    {
@@ -1954,7 +1959,7 @@
     "site": "Google Pryor (North)"
    },
    {
-    "date": "2023-04-30",
+    "date": "2023-03-01",
     "h100e": 0.0,
     "site": "Google Red Oak"
    },
@@ -2139,7 +2144,7 @@
     "site": "Huawei Wuhu"
    },
    {
-    "date": "2024-05-30",
+    "date": "2024-03-01",
     "h100e": 0.0,
     "site": "Meta Aiken"
    },
@@ -2604,13 +2609,23 @@
     "site": "Microsoft Fairwater Wisconsin"
    },
    {
-    "date": "2027-02-20",
-    "h100e": 889338.0495199596,
+    "date": "2026-10-23",
+    "h100e": 445679.63617988885,
     "site": "Microsoft Fairwater Wisconsin"
    },
    {
-    "date": "2028-05-13",
-    "h100e": 4527539.161192521,
+    "date": "2028-09-01",
+    "h100e": 1379484.5881758465,
+    "site": "Microsoft Fairwater Wisconsin"
+   },
+   {
+    "date": "2029-02-01",
+    "h100e": 4133400.707427994,
+    "site": "Microsoft Fairwater Wisconsin"
+   },
+   {
+    "date": "2030-03-30",
+    "h100e": 7124810.510358767,
     "site": "Microsoft Fairwater Wisconsin"
    },
    {
@@ -3114,7 +3129,7 @@
     "site": "Oracle Batam"
    },
    {
-    "date": "2025-01-17",
+    "date": "2024-12-01",
     "h100e": 0.0,
     "site": "QTS Cedar Rapids"
    },
@@ -3149,12 +3164,7 @@
     "site": "QTS Cedar Rapids"
    },
    {
-    "date": "2023-10-01",
-    "h100e": 0.0,
-    "site": "QTS Eagle Mountain"
-   },
-   {
-    "date": "2025-09-08",
+    "date": "2024-04-01",
     "h100e": 0.0,
     "site": "QTS Eagle Mountain"
    },
@@ -3359,7 +3369,7 @@
     "site": "Start Campus Sines Data Campus"
    },
    {
-    "date": "2022-10-30",
+    "date": "2023-08-01",
     "h100e": 0.0,
     "site": "Stream Phoenix"
    },
@@ -3490,5 +3500,5 @@
    }
   ]
  },
- "fetched_at": "2026-12-06T07:46:31.632495+00:00"
+ "fetched_at": "2026-12-13T21:54:48.418348+00:00"
 }
