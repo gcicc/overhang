@@ -4,8 +4,36 @@
    "industry": [
     {
      "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRUVDVEdtMTZpSVpMdFl2M1ZHNXBrR3lVWFByQVpEbjVLRWZrUGx3VlVoZHJ0Yjh0WC1OZzZndi01Y1FDQ3FVUE04NkIxS0hpQ2VZQkNUb1hlbmMyX2VXQlpPQmpDMEt4cWVlN2FneS1iN240dUpVNVVIOHJibi1Tc2U2UmhMOTVZYk9VREpmaFhkLWNQWXBDTEJMaXgzUQ?oc=5",
+     "published": "2026-12-13T03:00+00:00",
+     "source": "WSJ",
+     "title": "Exclusive | Behind Xi\u2019s Purge of Shanghai Boss: Clashes Over AI Policy - WSJ"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZ3NoRTVpSTMwZWNfZXhmQk1tdy1YNWVFVm5SRWwyQmdkRWtKTTRqT1V5Mkw4SEo1c2Y0RTVsZDl5ZTZfc3QwakJKUmRiTVNoeHBFS3BHMXdqS2Y1QWpwSnI2bklXZHZhRVhnV1Y0aVJGZUg4YzJpbjVMS0lGMnd1Y0dWaS0xRDNVcDVUV29JQlBFUXRweEJZTG9UaVlPbVVuWjMxNVY1Z3VYbXNqZlZ6Q1lWeU9qRlBNYzk5N2s5aFVnN0hxUks2LVZaT01QRHQwejYtVmhHUTlCejRLYlZUZWpNYkxFNEh6UUgxLUdR?oc=5",
+     "published": "2026-12-12T18:22+00:00",
+     "source": "TIKR.com",
+     "title": "Hyperscaler Capex Growth Slows to \u201cAbout 45%\u201d After 110% This Year, per an Investor on Bloomberg. Nvidia Feels the Downshift - TIKR.com"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUWRMaHhkODBrdzZfcDNKZXNic2hMUjVUYU9RQk4tS3B3cGtta1ladVgycXRfMlNSYWhucUpYZWc3QTNwUXRXSUV2OFN2aHdrYkd2SHN2eHE1SzFMWUN1WllFQ0RTY25mWWN3Wk9HWHhFendJT3FtWHl3bDBOY2xhOEVtYUk3NXk0bTlLSDRBM24tVzZ3bHl1RnZ3?oc=5",
+     "published": "2026-12-12T14:21+00:00",
+     "source": "Yahoo Finance",
+     "title": "\u201c$1.6 Trillion in Hyperscaler Capex\u201d in 2027, Up From About $1 Trillion, per Morgan Stanley\u2019s Mike Gapen - Yahoo Finance"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQb0FHNC1lY3ZJOGZkVVFPeENfT0syUTdZcW5mVXhZUXIzUUlpSlVVNG5TU1VBVXFXWVpHT2VkR1pPNHNTM3FIT1djSzlaMUhBOGtzd2xtSkV1akR3V3BrUjdxQWdzSWlHZUwxaDJEa3J3TGpRLS15RDF2OWN6cFd3aXZLd25tS2ZBb0ozRjFGMnhsejZKcTVReE9DczhXTkdqYmhzOFJuYUNrcUJ2YUNvM3Q5TWZfMmw4bWpiYVJQZHl3RkhRbkE4ZUViQ29zdUxiTXljUFlaYjBvNVlySEpJdg?oc=5",
+     "published": "2026-12-12T13:41+00:00",
+     "source": "TIKR.com",
+     "title": "Suppliers May Be Building for More Capex Than \u201cWe Can Actually Install,\u201d per a Fund Manager. Bad News for Nvidia - TIKR.com"
+    },
+    {
+     "feed": "Google News: policy",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY2JDTGlSbjh2cGRxRk1DMU9GR0szVzdwcXJxYWFxQ1dVTVlHRlA1eElmWGlaUGRVaDZCSkVXYmo3WV92UmVHc0tzZmtMTloxQk9uUU1mMU1tNHRNbFREbTBEYjRXOWduN3JwTHZvdW13aHhGSW11c21WNG5fUXNwWlZLUEVfQjdmNF9vOHE1NEM3UTNpZzdQcndzZm1obEdHVDk0cWNnbERuQlYwS1MzeW9JN1hsdEVG?oc=5",
-     "published": "2026-12-12T07:35+00:00",
+     "published": "2026-12-12T07:50+00:00",
      "source": "shattered.io",
      "title": "Poll: 53% Back Assault Weapons Ban, 62% Want AI Regulation - shattered.io"
     },
@@ -31,13 +59,6 @@
      "title": "Bill Gates says more cyberattacks to come if lawmakers don't pass more AI regulation - NBC News"
     },
     {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcjdsR0txTTVNbjBXdDB0QUl5TmsxSkJ3S2MyR3paWlcwNGlNS2Y5LUNaNWZvdlVfWmw4RTdIaGFyN3E3bG9ydXhneTQ0cEUzNHBYOE9EY0lTMW55Z0ptWTJ6aEZUbzRvZjhjd05kbDhpblhvQ1FvNF9RdGZEYTNqOUtfUGdFYnctZ3AwTVRKakNlVm5tQTRNOXpYcWFaREhxbDh0Y3JMTQ?oc=5",
-     "published": "2026-12-12T00:26+00:00",
-     "source": "AI Weekly",
-     "title": "White House Reviews $200M Industry-Funded AI Safety Institute Plan Under Super Intelligence Task Force - AI Weekly"
-    },
-    {
      "feed": "Google News: chips & capital",
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUW9FTFF4V2RlR2RZaWRWX1lDbVJGblUtWE9NYkhzeDFpN3RrYWZNeVpOVHBDM0N5TkoxTnljM3o0MEtGOUx2N20yT1NhTFp6aHo1S3R4MktDbWFFQzktRm1fYWN6dzB0LU1XNlhSSDc4QUpoZDlZQ0tZRk1vRTFmaW5FZzA5UQ?oc=5",
      "published": "2026-12-12T00:08+00:00",
@@ -50,64 +71,43 @@
      "published": "2026-12-11T23:11+00:00",
      "source": "TIKR.com",
      "title": "Opinion: The AI Bubble Is \u201cNot Really Going to Burst,\u201d per Craig Moffett. A Slow Leak Is Worse for Nvidia - TIKR.com"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6OEFjUVVjc0lHeXdtZmN3UmdqcGJ4OHp2ejF3RGN0dkZnOHp1LTk5UnN3cXNSbnkweDRyR2ljSkZxd1JpYWVZekFmalU1MU5xa2FoWGRiQ1dTTkZKaDdV?oc=5",
-     "published": "2026-12-11T21:21+00:00",
-     "source": "finance.biggo.com",
-     "title": "AI Boom to Fuel $1.9 Trillion in Debt Through 2029, KBRA Says\uff5cBloomberg Businessweek - finance.biggo.com"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLTBKX2ZIN25MTVdRei1LeDBwMHZhdHRrazdIdFBZRlN0MjV0VDA2SHJwVk5OakpNV01DSXU2RXdMRWFWd1BqMEladi1raXlSWW5vTDhnMm91ZlBmcTdodFBIQXAycDA3a3E3U19CZTY5aWI0U0NtaUdGODRmUjNiUnNQYzliVTMySkdIRjBDeDhVa2VCSlFqVVhJTV9idm45ZnVtRTJrMGRlTFFQNEJRWFVFRlFWc044R0xRMTJn?oc=5",
-     "published": "2026-12-11T21:21+00:00",
-     "source": "investingLive",
-     "title": "Cisco beats and lifts FY27 view as AI revenue from hyperscalers set to more than double - investingLive"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdEM1WVd2RnVMdktCTEZmZUpMYXdBOG5fQXRwRGQ2eHFpSlRpQUdVdjRaNTlZZldJd2ZIYWVTY3ZudkRVZTdsYWh2X2s0TnRmdGRIbkRlUVVGclI0aUF4M0FhbmpmMEZCdEdYX1Nla0ZaeHh5V3VQalowOGNLekIwQ1p3bC1FVUFmQXlNb1pFNnVWZUZyMzd0R2ZXSFROd1U?oc=5",
-     "published": "2026-12-11T19:00+00:00",
-     "source": "shattered.io",
-     "title": "Nvidia Closes 4 Cents Off 2026 Low; 5 Days Cost $1.8T - shattered.io"
     }
    ],
    "labs": [
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NX1NBN0I4eVFJTEpXUkNmUTVLRzVGNTdKX21sMzh1dGMwV3QwaTRIWHRGUHR0b2UxTGpWZGFsVWc2a25RWGZXQ2lBM3pfZVZvVUpUNDJRM2hWUmxkNm9j?oc=5",
-     "published": "2026-12-12T09:25+00:00",
-     "source": "Tech Xplore",
-     "title": "OpenAI launches new model amid growing calls to slow AI race - Tech Xplore"
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNHJucjBkWjZaU1JpSDN3dWNMR09XWnZiRUt1TUJWRkJVRTB4MWJpVEpYaG5BbmZzZ0RLSE5yb19LZVRxNVdUd2x2WE5OVF91UXJ2YkVoSVZUNXhYNWgzVmxKUVZ6TFJfY1YyU08wMlhxZDhzM2U5NXU1RjFIVUVITU92WVlRLUFCVEFvVXpVMEZCeGcwZlE?oc=5",
+     "published": "2026-12-13T00:24+00:00",
+     "source": "shattered.io",
+     "title": "Anthropic Model 7: 186.32 Score, R&D Risk Uncertain - shattered.io"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSkt1VUdsblpCYUVTUTU5d2EzQ09ncXN0V052N2Zrc3ZXZk5CLU9GQXZjak85NkEwY1lqQ0NTUFJMV2w3WmVRR1dvOVB4MTVDUzhSeWFRaGZvM2p3T2Z6N0NmdE92QkkwT2dBWGpaai1QdlYxck1DdTRXcWctWTQyOTZqWVFzSVMwbnlwVFhQRlRyNVoya01QTnpYMURiblRpUUdZUk9DX2lTekpPTUZkLUtnTQ?oc=5",
-     "published": "2026-12-12T01:44+00:00",
-     "source": "NextBigFuture.com",
-     "title": "OpenAI GPT 6.3 Astra Will Force Anthropic to Release an Internal Model - NextBigFuture.com"
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaC1yUVI1MTJ1SDhFQ1d5bVEydk9sTWFJT1VFY25lWHF0V2hBbjBKMmxkQU9UR0NRYnRZRy1ydFYyMWtEclROUnVGTFowSEYtblJ6R0pzYlZybWhmU2RIVl9iSDNYSHJTd3ZKZC1UMkhrRXBHTS1wQlBoRGp6ZU4teUx4YzJuOHNVSGowY1JB?oc=5",
+     "published": "2026-12-12T20:43+00:00",
+     "source": "FourWeekMBA",
+     "title": "Arena\u2019s Top 15 Has No OpenAI Model; Anthropic Holds 8 Spots - FourWeekMBA"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc3VuX0Y2Wlptd281N1kwSHJOWnZHVW00aGs4RV8tSzM5eGdUS3VQRDNPbVpEdE1mbUZUS1hyeWNma2dCNkQxeHZmeGpKV29XSGctck02N01UeUF5RkJ3YjRaTE5zRU1ZblVvZlpvRGdXTlhZT0dhZ2ZaN0lBTGxxMEpnYjk1Q1YwS3FwODN3cjJPRFJ1QVd4UFpyRzA0UzRTelAtVnhsTUZ5Q3V3c0VwNThIVFVoWFJIY0FZUmdR?oc=5",
-     "published": "2026-12-12T01:31+00:00",
-     "source": "SiliconANGLE",
-     "title": "OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements - SiliconANGLE"
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WbXF0cDFtdnlTZ2o2NlMycmZZWnJxeE9jN3h2QVJUdkZEeWR5eFB4aDlTMlRlT3lGeTZ1dUdCNmdvSHNCbVVJMFJiLW90cEpmZnRlYnFfekNIQkZiaXd5ekxfVl9vSUpUZFVvYmM2dVVqN1RKZEE?oc=5",
+     "published": "2026-12-12T17:50+00:00",
+     "source": "shattered.io",
+     "title": "Latest AI Models Alert: Build It in 12 Steps, 70 Min - shattered.io"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRnF3Z0o5azJHWExIUW9GWFdSR1NfZkw2c0RxVG93NmpHUS15UTdiekFJdW1VSm1jdDUyNTZwNzdxYTV1am0ycW5kRWNORUVfVGI3RzBscFI0bUFERFlQOUh0SmhYNl9ud05yVlB4WFYtbEJsQ0FicTNEMlZ3dzVTdVNGZjBZbFpiVExrNGZ3ZFZRVmh4clFqblpqRFN4V2tDY0tvZ0lUWQ?oc=5",
-     "published": "2026-12-11T23:39+00:00",
-     "source": "SiliconANGLE",
-     "title": "Anthropic shares AI risk update based on data from internal \u2018Model 7\u2019 - SiliconANGLE"
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUHJVRzQzVFNONm1CTEt0bEhYb2ZyY2NPZm9uSXlIQ0hqcXRVSmhrZDJ2b1F6ajZFbUQtQTNqSTlBWjVjLWJtOHVrdVRhNHF3djYwWVdWcnZqYWc0N2h0NmFmdmY0ZXpjTUljdkgzSFYzM19hcXM0OTBLN25SNTJ5MFBKZ09KNnJ5?oc=5",
+     "published": "2026-12-12T17:13+00:00",
+     "source": "TIKR.com",
+     "title": "Gemini \u201cHas Reached More Retail Consumers\u201d Than Any Other Model, per Sebastian Mallaby. OpenAI Can\u2019t Match Alphabet\u2019s Reach - TIKR.com"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMUJBazVrYlhsNHhkSjN1WnptYzRwZTMtSHB4QTNkMWJ6NlhLZUxSR0xTNmEwT0FXRFh1N2pSVm1FMUpkUEhNTjNwLUNMczRBV3ZVNGJFS2hPYjdxaV8za2owWWtyb0pEb1I5VEtvUmFGcy1EbWdmNmcyTWxrbkN2RGxqd3RxQ042SkxLaFZNWVFGMWVGeHljZjM5M20xR2JnNHc1SFlVbGFpbU03VjNNMlYwNA?oc=5",
-     "published": "2026-12-11T22:54+00:00",
-     "source": "Security Boulevard",
-     "title": "OpenAI\u2019s Latest Model Defeats UK\u2019s Toughest Cybersecurity Test in Five Hours - Security Boulevard"
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUWxRR0ZxdExNZkgyYm81X1cxRE9WZ0JTT0N1MGsyZUhNcEJiZGxSQWhYeEprU3VzaGVRX2w3SXhHSEowcFJTWDlkN09ucUFmRl9SVFBSTUVGM2pFNk9yTHBxSmllTXFCQzVyUkJVRzBQZHVwUGFUSDktSHF6ZFZ6a3RqX0VSVTMyUXVJb0w5V0dTYTJNTERXN3hkTENaTi1tLVdRM25saUJ2LW1wWFQzM3Z3?oc=5",
+     "published": "2026-12-12T15:03+00:00",
+     "source": "Reuters",
+     "title": "AI upends mathematics as machines tackle problems once reserved for humans - Reuters"
     },
     {
      "feed": "OpenAI",
@@ -170,5 +170,5 @@
    "industry"
   ]
  },
- "fetched_at": "2026-12-12T09:44:08.632193+00:00"
+ "fetched_at": "2026-12-13T04:38:57.184878+00:00"
 }
