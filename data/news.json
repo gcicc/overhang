@@ -3,118 +3,153 @@
   "columns": {
    "industry": [
     {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNFJvUjFTcmRsMExUR2lGSnR4ejRpWXdvMXJRSUU5QnFNSzdlZ20yYnVkT2VFS2pSRTBTSmZZQmJMV3hrNjdxTHBKYnUtWV9tYWs2c1dTTkZVWktxNnBMaFI1a3F0d01mVGdlWmExNXFyMGxxQ2tPeEhBVmN6TEJ1SA?oc=5",
-     "published": "2026-12-14T13:44+00:00",
-     "source": "remio",
-     "title": "Microsoft AI Regulation Push Targets Congress - remio"
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM1owbkQtbEpSTHFxNTNtSWE1eU1Yam1CTlViTGlIcURpYVF6S2JZQ1N6ZU4tMHcyS3FTZll4bzdBN0JrczAzMGVpTGl2aHNMdC0zUEtpNnp2WXVIN1gyOHNMRzhjRGUwVTB2a0t1eERMcktRYVdpNDV0VFRvVlFWZ2tIT2NIREgzZ1RkYUp3U3pJbkg5TFg0NnhBN1hOSUZyYTJyU2oybDhoNFFoN0NOUDROZVBBU2UtNXNQQQ?oc=5",
+     "published": "2026-12-15T13:51+00:00",
+     "source": "TIKR.com",
+     "title": "AI Capex Is \u201ca Little Bit of a Magical Profit Machine,\u201d per a Northwestern Economist. Meta and Microsoft Pay Later - TIKR.com"
     },
     {
      "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbGFQei1HWXVwX0ZUZnBJZ3JhTENvWlFzVEZQdFVGVm10MUN3OFB2X1VMQlNyMGd4UlBESF9qVXZPYU9lX18zMFFiXzBwRmlqVGZCZUZKSXItV1dva3JpU3Q4XzBlcnNCTkFLLVlRR1VHQmVyQXB2MW1GbFZnYktiVW5Id2RweUx0NEFha0VKemd6cW5VYk5zM1ZWWHhuOFBxeE5XOU0tTVJ4N1RBeGNHM2FCckhzVjA0LUhIblkzaE9BSklTbHU0SkUtbHBaQnh0ZmdiSGVVWG5tTWtSVHA5a1dVeFlGSWRpT2Q3WEs4Snlxd1hudjdhZWF2MA?oc=5",
-     "published": "2026-12-14T12:21+00:00",
-     "source": "TIKR.com",
-     "title": "Deloitte Sees Memory Taking 36% of Hyperscaler Capex, Up From About 30%. Micron Gains at Nvidia\u2019s Expense - TIKR.com"
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnUEZfV3VIX3hWeUtoeDZDRjhpMGZOZ0FtS1VsVnNXZnVmRDBRaldrRjUwS2xGY2JLVzFLT3V2Wkx0Q0V0UjVUX3VtNjVLaEx0cUJXRi1SbFlKdw?oc=5",
+     "published": "2026-12-15T13:12+00:00",
+     "source": "www.tokenpost.com",
+     "title": "Bank of America Survey Finds 56% Expect AI Hyperscaler Capex Cut - www.tokenpost.com"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DdkNJMUJGQ203UTctdmFvNVBNVGE4eXFDaHhxby1yekRVNXdUZ090VENGOXlFdzBiLXhhaFV0bEZ4R2M4VjZ1MnpWa3VfOG1sNlhNbHFRYnJtaXczQllhajg1dDhoMmJzMnA4dFZxTy03ckxxMXc?oc=5",
+     "published": "2026-12-15T13:05+00:00",
+     "source": "Crypto Briefing",
+     "title": "Bank of America survey shows 56% of fund managers expect an AI capex cut - Crypto Briefing"
     },
     {
      "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ0ZYc09hYmNIZmZzemVLWGNLeDZCbGs5bWxYcWpHMVV4Vks2X29KN0hKaXFsX0gtSWwzaDBnU3EyQVpJT1hYR2ZfdE5Oc1NJVWZJOGE5UktGeFg5NFBhdzRYT19pUFpPdTA4VXVLTjhhNlcxRVNzYmE5OG5Wa1E3N21Wd00xNmczNkNoMmI5c1VfQWloLUtZV05n?oc=5",
-     "published": "2026-12-14T12:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUlQ0cDljdUgxNVZVMnNzN3BMdmRKWTY3WmJTSlBmT0pEZGVGTGNWc0Z6TUFBMTlpRFlfUjZOaUZ4WExfc3NEYm9qOHZxZWhKaGVfVXdxUXlKU3dPWGRNR2RPZ2dKRlpUMlczSHMyR0F6Y0RBaDNsb01YQmxYVU05TmtXSlg?oc=5",
+     "published": "2026-12-15T13:03+00:00",
+     "source": "Candid",
+     "title": "Beyond AI policy: Who is accountable for AI decisions? - Candid"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdXdOM2lBb2ZlYVRZcVlIRTJlT1RqSUJPb1E3TTVqNFZILVZ2VG94aU12NlFtd0E5YzNRRjFfcmtnUmI1dzE4RHVrVGw4ME93WWpSNy1XcDNoUHh1ZjVpUkdPZndHMlplalpBX0tQT0J5S3ExakhVUFpaQ3JoUGhmOC1QWGlIaHZVcm9rUjFVcHZaR1k?oc=5",
+     "published": "2026-12-15T12:34+00:00",
      "source": "Semafor",
-     "title": "Microsoft CEO joins growing calls for AI regulation - Semafor"
+     "title": "AI regulation set to dominate Trump-Xi meeting - Semafor"
     },
     {
      "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRlZZMEctakwxcjN5cGJsc01jVk1SX2wyUUdxWWZOeDhHZlNiYVR1ZjdHaHpPWFpRTTd5Z2s3aDBzYWgtNXcwVElPQVpySUtDRTdZdUNKVzZVNjVNY0hIQzZwS050djhBNWRHd0FGRzRyX19RRjFtdFhrVDFDejQtSWtIYw?oc=5",
-     "published": "2026-12-14T11:18+00:00",
-     "source": "41NBC News",
-     "title": "Morning Business Report: Microsoft president calls for stronger AI regulation as new vehicle prices hit record high - 41NBC News"
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSjFVel81RWItSldDVmZEZUZNTkplZE1fWFVsT3cyR2wySGFPaXgtMmJscG9PaEZPa3Z6Q0UtcUpOUWRDTTl5VkhPMHpCWDhRZXpaY1Ntc1F1MHI5YV9xUFcxZVZ0UkxUQUlZUm9NNmlaQnhQcTVOQzV2ZHlySHJjSDA0UUx2RTJtSlpuMTQ3U0k1eEE?oc=5",
+     "published": "2026-12-15T09:15+00:00",
+     "source": "102.7 KIIS-FM",
+     "title": "World Leaders Call For AI Regulation At G20 - 102.7 KIIS-FM"
     },
     {
      "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV253SE01LVNEUjQ3RG1zQ25jYnRFcVdFNWNYRnRIeWZaVWNOeTdxVUNDTkhQWlRueE1PUzZEeVp1alFzbkxKMmhUdk42Z3lILUZiX3pmc3g5bERPOTJhVWdTRHl3Z3h6c2NqQVY5ZXFrRTRNMnpwTzE1Qmw4NjU2R2dHYjh0NC1WRzMyTEtjZzBzR2QyX2xqR3ZSdkJab0FGRFBBQ1hmdzUzUFNxbTlyNmRDYw?oc=5",
-     "published": "2026-12-14T11:01+00:00",
-     "source": "Yeni Safak English",
-     "title": "Microsoft president urges incoming US Congress to accelerate AI regulation - Yeni Safak English"
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYkdCSEp5NWhfSUNkRzhhWS1DUWNZZC04VGdXNkdwVEFEY0dnUHBKaXN6TGk0Sno1bWUxQldBZjZ4SkNyNmFZT0dSekRKTUNaUnpzNmNVWjkwSmZCNTVVNXgxdnVJdFZDR3p3UUhTcVVON253YXRjTnI4NmNWWDFWSGpVYTZFSUdQQ2tVMjRWSlBYaldp?oc=5",
+     "published": "2026-12-15T09:15+00:00",
+     "source": "WOC 1420",
+     "title": "World Leaders Call For AI Regulation At G20 - WOC 1420"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSG9MVnpUNHVNZVdZQ3ktcnBMSmdUSGNCOUk4WEZfNmUxM3FIdm9LS1lONnNDVVpsc1o3eURFUEthcHhsUGtJUnMzcUVTQS1ZZHFKUGxNNUd1N3pCZVBlQTQ4RlU2blNPQ3FLeUs5VjkwU0pBY3RqOWpnQ2JCZXN4WnhEaDA4czgtUldhRXY1NW52Q2Z4UVBhckNoS1R6U1U0?oc=5",
+     "published": "2026-12-15T06:35+00:00",
+     "source": "MLQ.ai",
+     "title": "Nvidia reportedly gave Amazon 364 days to pay for AI chips - MLQ.ai"
     },
     {
      "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcElOZFRQS0hPVjJfYmU4Wks4TWZlMUdlSEtuU1N6Nzh2ZjByOHp2ajlvYWd5SFZENTVZZDlJNV83ZDZySmRISDJqUDVPZjNVX05JVmhtWmRHckU1ZVI4ZzR6QTI3MWs3RlBIVW9fcHl0NHM1SzAtai1XWklQazhoU0Z0T0trV3hfRThldl9pUFFhbzYtYU9WUUNwXzQ0TTk1WTNhNWJSREVIdnVhMm4teGM0YW0xZzEtMlBjeDZwME94QQ?oc=5",
-     "published": "2026-12-14T10:34+00:00",
-     "source": "MassLive",
-     "title": "Mass. Gov. Healey says AI is what scares her most and states may have to rein it in | Bay State Briefing - MassLive"
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbl9ZbHJQZmgwWlNRQ2wxbk42MDV1ejh3S1BfS1VaQUNuRkxDVHd3bV9ETVdmOFJFckc2NGFrMHhlTEdGNEZCRjZWdXRmemZnLUxmUTJlYVczNU9SdTA5aVVHbjZHaVlzTXZwcm5NRkdZNlU1NXM5NDJ3RlJJS3RNVnRoMHFLN3JMRjFKc1BXZko1SkRCZzBYUWk1NE9ZWDNRVWtMeEVidGR2dFpPLUk5bnNwM2c2SjkxeENTQnlBaXNScVVfNnfSAcsBQVVfeXFMT3N1OVJwWHllZUVXV3BzaU53bE5JRXJYSzdod2V4TGJWQnBnaFhkaGlmbDlOOUlWX0FsSGN6NklRWUthQ3RzSUlWYVJzY0hhX2hZVk14VVBfbUFmNllkQ3lMVGxLRk9CX0NUdGc5bzY0R0FJNFdGcFVMel9GbnRJSk9CdFFOcnE5N24xSGw4OTBkNkFBZTlsV0hNUXlteXMwT0ZlVXE5cDVDN3FlSFBUMERtaGp1VXhfY2VteW5CM3VWNzMzYzB5ekphd1E?oc=5",
+     "published": "2026-12-15T02:52+00:00",
+     "source": "NewsNation",
+     "title": "Etsy seller closes online shop after 13 years due to AI policy | The Hill - NewsNation"
     },
     {
      "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNN2x0VlRTSUtrelJNOVRYUDNQNVVOOXFCbGlBcmNPcG5LeVppX244Sk9IdU1VaVV4UTNmeDhUdXVRbnpRdVRCREFaRktnRHZoOFZrSVhoQjJNb25pcFM3ZzJGMGcwZFpoQW9BLUpkdHFCdHdmV0IySGRLY0JzVDBtVUVwWjlVVFBKaWtPUjZIcWxSSC1JT0VaTjduN0xCbVdnSmNNYldIeGJyQ244bTNwTzFGMTVWaWQyVm1jbnI1UVQ3Tk1IZXVVTGFTWktYcHNwandpZTdn?oc=5",
-     "published": "2026-12-14T05:54+00:00",
-     "source": "TIKR.com",
-     "title": "\u201cAbout a 70% Increase in Hyperscaler CapEx\u201d Means $1.6 Trillion, per Morgan Stanley. That\u2019s Still Great News for Nvidia - TIKR.com"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNU09sTUxIWktNQ0l2OVhvcTYzc2ktVV9PZGRfRU9xbWFMVjRvNkV0ekRxTDBVdTRWdXJsb2E1SUhfeWhiRkUyLWxSdXJmYnpsQy01YU15M2JvQjFZdFBRbUZWV1gxeGQxb0hyVE5IMVBQcEtELUpNYldodlB6UTkyclhKVFk1cEU0c04yUkZRN2ViQUluSGlyMkZiUjFBaFNxeF96b2R1bF9hWllwdm8wSHNHSmdVR0QxU1ltUUlrRGZYWkxVbnBaUWh2b0M?oc=5",
-     "published": "2026-12-14T00:14+00:00",
-     "source": "TIKR.com",
-     "title": "The Market Says AI Capex Is \u201cBeing Downgraded for Next Year,\u201d per David Rosenberg. That Hits Growth and Nvidia - TIKR.com"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV2EyandtUGRib3pWNGFXRjZ6cXJaQWpxZnNIMGM1YmJlQXFfT1NxZWVWSlR2MnNZbGwxY2czWXhsc0xFZTQtSVBESlR3bmgxc0x2NUFzeWZ3bVlPLVd6LVAwMHJhX3VOTWRSUzQ4aVBWaVZSYXJQQ0JaX09GM1RqeFBNSHhxOFFyaDk4?oc=5",
-     "published": "2026-12-14T00:00+00:00",
-     "source": "JournalArta",
-     "title": "Don\u2019t Rule Out Asian Chipmakers as AI Capex Climbs to $1.17T - JournalArta"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONGl3WWVteC1WYUYtRWZ6NHh5UENKeVE4Mll5NkJFQ1dvaWRYSkdHNUlFeWVMX25FTGF6cGl4Nnk5eDlVZUtOQzhxOG5aY0s0SFRzWjI4SXFVeHdMclFOa1kzeG1YS3RSVU9YMFJkRDRHak1HbU9oRXlpN1BYeHFIZnc2dEYweXZnU2x6QUpiTFoxbTI3bXZGODduR2MzNVlsczJtWGVjTTFyV01qNTRORHptVjhvRjdkcjZJbTItYk5uUUptSFhvdG14ZV8?oc=5",
-     "published": "2026-12-13T23:48+00:00",
-     "source": "TIKR.com",
-     "title": "Opinion: \u201cThe U.S. Economy Is Basically an AI Economy,\u201d per a CNBC Guest. Nvidia\u2019s Slide Is Everyone\u2019s Problem Now - TIKR.com"
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMktwSjIzclRRRmc4OEI2NjFhN0RGMWtjY2lHQmxtNnhxdjRhaDFXaFF0SVpfVDBpdkdnRHFJelFKdmRuQktxWUNiak1WdmtuT2YzS21WMzJOV3E4LVJRNHlSWWFFYnRHcDF5cnRCNGdGUkw5TmtDbFM4LUIwZDBXUFB3ZXMyREZ0aTNZUlJBOUFkNkI5ODlTWlpWOUhVbXFwdUNTcXF2azBuWTBkOXZEMnpSaWpHT2dqWmFWNTFxTlJMOWV6cFQ4?oc=5",
+     "published": "2026-12-14T22:39+00:00",
+     "source": "Energy News Beat",
+     "title": "Hyperscaler Cash Flow Turns Negative as AI Spending Doubles, and Lance Roberts Sees a 2028 Recovery - Energy News Beat"
     }
    ],
    "labs": [
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaXFYbWt6czlDNnFjSDRzN0ZBRmR3V0d0RWpJRWxKY2Y2NExPOGxPU3k2R2NlNFJoTDdMZkt2Z2RWaElJdTI0QWlFQ1dXWG8tNHJkT0pCUUNwc3FlOFpIYkEyVnlLN3Z6ckZNQ1UzZ0JUTDBnVkQyZFRMS2huaHRmTXVrWl8zbkhFUzBtUmdzVXhsLThsOVpWV3ZmUFc4c2VVbW1zd0RhWXBmempOd2NwOVRTSWlfUQ?oc=5",
-     "published": "2026-12-14T14:00+00:00",
-     "source": "AI Magazine",
-     "title": "What is Anthropic\u2019s Model 7? Alignment Risks and AI Safety - AI Magazine"
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NU2RmRTlxV3NxNTdwMll5Rmg1YTV4SXVDQ2diM1k3MTZtQTY2WGV4M3EwZ1Q5QUt3ek1ZMFRTa2gza1ZLWlNYcXhRb0taX0RhcTFUM254bDlRTUNRM2U0TmFDOTQxRTF0RFBnaXVuYw?oc=5",
+     "published": "2026-12-15T12:19+00:00",
+     "source": "Axios",
+     "title": "Wall Street bets on Anthropic widening its AI lead - Axios"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTHdJeE5IbWVRZGpqNTk2cE9sRmRFZTN0V2p5VGM1UzE4a1hlZXFKNk9hNUFnS0RLRzRTMjBNUEgwc0xMQU9ZSDVKNlJBT1hJNTB5M3BBcGRDelp5R0IwSDVoMnNTSnJfX0lfUENrc2pHdVBxb3pGaUlNQW5TMENDLVEtSEtTUFVwQUFtRTJKNU9uM0VjN1hzSVpscm1Gb2YzRjE3TlNDdXpHVVIwOHYwNGwwQjlPV0VoWVN0TF8xRWdtaEdZelZVdTJWYWd2WS1WM2fSAdcBQVVfeXFMT2NTSC1OVVpGQlZidVVRRHdGdzBuV3Z4S2swUmswSjJIWm9TM3dRUFZVMWtmTzlDZDU4ZE5Odm9ndGU1NmtkeEZ6cHJ0YVlBbkIzeVZkM2pkRHJXSmZoODM4WmZCQ29xN3FRUE5NVXlPeEZzVWxwMDV3ODlKTFFsMUdzTmRrSnVQWm91dktXRXNaN2lOVWNMRkdZbXNtZ2FqLTVkMnlYWjBodTJuVTluOGJjLWstNkpWS01HQ1lOYWRfS3ZWeFVqM0x3TmlkNk10QzRKVi1IcFk?oc=5",
-     "published": "2026-12-14T12:57+00:00",
-     "source": "Fox Business",
-     "title": "Anthropic details safety risks of unreleased Model 7 after CEO says no current models are too risky to release - Fox Business"
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVDJnamtheFVlU0ZmWHJsenU0bEY1aWx6UzYtc3VQZEwzRk5sdXlBa3o2UHhmTlVPdXl2ZFFNSkpoTFJEMDgwb0FzVmhWNXpMLWtpalNYdkMyODl4clJkVDV5Y2Rsa1hJcEtKZFEwT2VFbm9wV2RDU1VQOHNwd0k0ZzZmQkZLUQ?oc=5",
+     "published": "2026-12-15T09:23+00:00",
+     "source": "Unite.AI",
+     "title": "OpenAI Releases Model-Generated Proof of Beal\u2019s Conjecture - Unite.AI"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zU19JWmdVb2NYMnpUdVdkRm9kZmhqWE51Q3YxZXNSRXI1WWk4S0FfQ3lkaFhpMFBVV2NYbExiX0RGRk5hRFYzNHdLUFllbEZrMm9vbUY2RjFHYkNMUXp4Y25iZTVGX1pCR1VkMmoyOWM?oc=5",
-     "published": "2026-12-14T12:56+00:00",
-     "source": "OrcaRouter",
-     "title": "Anthropic Model 7: Amodei's 60 Minutes 'No', Explained - OrcaRouter"
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdUl3YjItNjhhWHZxeUIzM2l2N3dSLTN3UUVhVVlwZXJocXQ2MmFqV0g4QjJWOVpOZk9WbXNiRk5HdHBWRDZqSWlmX3EzNVdWQmVSNWVPMjBWeUJWdjhXS3JNRXdwRjlwZ1VyYXN4cWpiOXV4a3AxZVdVYnFyOThHdnJ0Y0t3RE9TcjBERnA3R1ZpRWJY?oc=5",
+     "published": "2026-12-14T23:46+00:00",
+     "source": "shattered.io",
+     "title": "Amodei: 0 Anthropic Models Too Dangerous to Release - shattered.io"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOHM5c3BFaHBLSGlyd3pzU0Zfak9yNkEwelMyamM5QmpsbllOWHlSYVFZYzVQWVZZWFFGTlloVldKVnkzVHVPTnFJX2pYbTRJVXFwWGdMekdEZFdoS2h5VmlQY3BwYUtVYnJtWDhNdTJjdzNIXy0tSlBzbVVfcW9IVS1yUE1BOUk4?oc=5",
-     "published": "2026-12-14T12:56+00:00",
-     "source": "Bloomberg",
-     "title": "Watch Stocks Rise Ahead of Busy Week; OpenAI\u2019s New Model Wins Praise; Trump Hosts G20 - Bloomberg"
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUmJHZWVGVnJSZmhiSl92ZF9YVTQ5YUQwbGk3QThtZEthRXhmOUZXZ3FPU2J0T05NN0VuUktCRV9MS09sOFIteWJSMWhyVktLRzRRaGlsd3hlbFhlZTQ5QUxweU1LZm1ONEJGM00wZXFjQnJIeWc3VmpCN3plVmNjZlFzQjJXdkFfNzBQaWY1UQ?oc=5",
+     "published": "2026-12-14T23:35+00:00",
+     "source": "NextBigFuture.com",
+     "title": "Looped Transformers for XAI Grok 1.8T Model - NextBigFuture.com"
+    },
+    {
+     "feed": "Hugging Face",
+     "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+     "published": "2026-12-14T21:49+00:00",
+     "source": "Hugging Face",
+     "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yajdDM0pnZ2xxcTBiWlotNG5XR3BtNkc5YzhEZTZSZ1JlOC1DVGM5XzQ0SE55ZXBMbkdKNXZSaEFyWXA3dHIxOExtLUFqamE3SFF6bENZbmFQcFY2cVBpWHV2dV9OeU1LZlNjR1hRN1lidjRl?oc=5",
-     "published": "2026-12-14T12:19+00:00",
-     "source": "Quartz",
-     "title": "Anthropic CEO says nobody knows how AI models work, including his own company - Quartz"
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeWlraTNBdElJak0xU1RwY1ZXTU9TenNlMGpOWDd6UVViSE9NZ2dZZkNib2R2U0FBRWFVckR6V2FQY3Z5UnRtRUFWNjhkT2NsbUlVNnJZUjMzb1pOc0wxUUg3Y2U2UGNTbGg1ZFJ0NEgzR3lhQjJBZ3Bkc0JMd25TMjdIZ3N5MmlCV2E3a1l0SDRQVnZ4OXZyYTlsZw?oc=5",
+     "published": "2026-12-14T21:40+00:00",
+     "source": "PCMag",
+     "title": "OpenAI Wants to Replace Your Mouse, Keyboard With Skydive Voice Agent - PCMag"
     },
     {
      "feed": "OpenAI",
-     "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-     "published": "2026-12-11T19:00+00:00",
+     "link": "https://openai.com/index/norad-tracks-santa-2026",
+     "published": "2026-12-14T20:00+00:00",
      "source": "OpenAI",
-     "title": "Introducing GPT\u20116.3 Astra"
+     "title": "OpenAI and NORAD bring more holiday magic to \u201cNORAD Tracks Santa\u201d"
+    },
+    {
+     "feed": "OpenAI",
+     "link": "https://openai.com/index/meet-skydive",
+     "published": "2026-12-14T18:00+00:00",
+     "source": "OpenAI",
+     "title": "Meet Skydive"
+    },
+    {
+     "feed": "OpenAI",
+     "link": "https://openai.com/index/is-insurance-the-answer",
+     "published": "2026-12-14T18:00+00:00",
+     "source": "OpenAI",
+     "title": "Is insurance the answer?"
+    },
+    {
+     "feed": "OpenAI",
+     "link": "https://openai.com/index/preserving-human-understanding",
+     "published": "2026-12-14T12:00+00:00",
+     "source": "OpenAI",
+     "title": "Preserving human understanding in the age of superintelligence"
+    },
+    {
+     "feed": "OpenAI",
+     "link": "https://openai.com/business/customer-stories/mixi-codex",
+     "published": "2026-12-14T00:00+00:00",
+     "source": "OpenAI",
+     "title": "How teams across MIXI build software with Codex"
     },
     {
      "feed": "Google DeepMind",
@@ -122,41 +157,6 @@
      "published": "2026-12-11T14:59+00:00",
      "source": "Google DeepMind",
      "title": "Easing power grid congestion"
-    },
-    {
-     "feed": "OpenAI",
-     "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-     "published": "2026-12-11T00:00+00:00",
-     "source": "OpenAI",
-     "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs"
-    },
-    {
-     "feed": "Hugging Face",
-     "link": "https://huggingface.co/blog/training-swarms-part-2",
-     "published": "2026-12-11T00:00+00:00",
-     "source": "Hugging Face",
-     "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?"
-    },
-    {
-     "feed": "Hugging Face",
-     "link": "https://huggingface.co/blog/hf-s3ream",
-     "published": "2026-12-11T00:00+00:00",
-     "source": "Hugging Face",
-     "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets"
-    },
-    {
-     "feed": "Hugging Face",
-     "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-     "published": "2026-12-10T19:15+00:00",
-     "source": "Hugging Face",
-     "title": "The Open Data Behind Nemotron Models"
-    },
-    {
-     "feed": "Google DeepMind",
-     "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-     "published": "2026-12-10T17:06+00:00",
-     "source": "Google DeepMind",
-     "title": "Accurate, robust transcription for real-world audio"
     }
    ]
   },
@@ -170,5 +170,5 @@
    "industry"
   ]
  },
- "fetched_at": "2026-12-14T14:27:51.403106+00:00"
+ "fetched_at": "2026-12-15T14:07:56.542567+00:00"
 }
