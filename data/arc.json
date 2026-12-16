@@ -2,7 +2,7 @@
  "data": {
   "series": {
    "ARC-AGI-1": {
-    "generated_at": "2026-12-09T17:11:14.531Z",
+    "generated_at": "2026-12-15T15:45:46.142Z",
     "points": [
      {
       "date": "2023-11-03",
@@ -1965,6 +1965,36 @@
       "model": "Inkling 2 Mini (XHigh)",
       "org": "Thinking Machines",
       "value": 0.845
+     },
+     {
+      "date": "2026-12-11",
+      "model": "GPT-6.3 Astra (Max)",
+      "org": "OpenAI",
+      "value": 0.985
+     },
+     {
+      "date": "2026-12-11",
+      "model": "GPT-6.3 Astra (XHigh)",
+      "org": "OpenAI",
+      "value": 0.975
+     },
+     {
+      "date": "2026-12-11",
+      "model": "GPT-6.3 Astra (High)",
+      "org": "OpenAI",
+      "value": 0.985
+     },
+     {
+      "date": "2026-12-11",
+      "model": "GPT-6.3 Astra (Medium)",
+      "org": "OpenAI",
+      "value": 0.985
+     },
+     {
+      "date": "2026-12-11",
+      "model": "GPT-6.3 Astra (Low)",
+      "org": "OpenAI",
+      "value": 0.98
      }
     ],
     "reference": [
@@ -1984,7 +2014,7 @@
     "unit": "fraction solved"
    },
    "ARC-AGI-2": {
-    "generated_at": "2026-12-09T20:04:36.785Z",
+    "generated_at": "2026-12-15T15:45:46.143Z",
     "points": [
      {
       "date": "2023-11-03",
@@ -3959,6 +3989,36 @@
       "model": "Yi-Chia Chen @ Fields Model",
       "org": "ARC Prize 2026",
       "value": 0.9125
+     },
+     {
+      "date": "2026-12-11",
+      "model": "GPT-6.3 Astra (Max)",
+      "org": "OpenAI",
+      "value": 0.9583333333333334
+     },
+     {
+      "date": "2026-12-11",
+      "model": "GPT-6.3 Astra (XHigh)",
+      "org": "OpenAI",
+      "value": 0.9416666666666667
+     },
+     {
+      "date": "2026-12-11",
+      "model": "GPT-6.3 Astra (High)",
+      "org": "OpenAI",
+      "value": 0.9333333333333333
+     },
+     {
+      "date": "2026-12-11",
+      "model": "GPT-6.3 Astra (Medium)",
+      "org": "OpenAI",
+      "value": 0.8958333333333334
+     },
+     {
+      "date": "2026-12-11",
+      "model": "GPT-6.3 Astra (Low)",
+      "org": "OpenAI",
+      "value": 0.8625
      }
     ],
     "reference": [
@@ -3972,5 +4032,5 @@
   },
   "source_url": "https://arcprize.org/leaderboard"
  },
- "fetched_at": "2026-12-15T14:07:52.737971+00:00"
+ "fetched_at": "2026-12-16T21:13:05.612043+00:00"
 }

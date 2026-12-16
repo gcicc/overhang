@@ -341,6 +341,12 @@
       "value": 0.32280701754385965
      },
      {
+      "date": "2026-04-02",
+      "model": "gemma-4-31B-it-self-hosted",
+      "org": "Google DeepMind",
+      "value": 0.4
+     },
+     {
       "date": "2026-04-07",
       "model": "glm-5.1",
       "org": "Z.ai (Zhipu AI)",
@@ -453,6 +459,12 @@
       "model": "qwen3.7-plus_none",
       "org": "Alibaba",
       "value": 0.34385964912280703
+     },
+     {
+      "date": "2026-06-05",
+      "model": "gemma-4-31B-it-qat-w4a16-ct",
+      "org": "Google DeepMind",
+      "value": 0.3087719298245614
      },
      {
       "date": "2026-06-09",
@@ -741,6 +753,12 @@
       "model": "gpt-6.1-terra_max",
       "org": "OpenAI",
       "value": 0.9087719298245615
+     },
+     {
+      "date": "2026-11-04",
+      "model": "hy4-fp8-modal_high",
+      "org": "Tencent",
+      "value": 0.8315789473684211
      },
      {
       "date": "2026-11-09",
@@ -2452,6 +2470,12 @@
       "value": 0.8535353535353535
      },
      {
+      "date": "2026-06-05",
+      "model": "gemma-4-31B-it-qat-w4a16-ct",
+      "org": "Google DeepMind",
+      "value": 0.8516414141414141
+     },
+     {
       "date": "2026-06-09",
       "model": "claude-fable-5_max",
       "org": "Anthropic",
@@ -3468,5 +3492,5 @@
   },
   "source_url": "https://epoch.ai/benchmarks"
  },
- "fetched_at": "2026-12-15T14:07:52.913715+00:00"
+ "fetched_at": "2026-12-16T21:13:05.732813+00:00"
 }

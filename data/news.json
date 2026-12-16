@@ -4,17 +4,52 @@
    "industry": [
     {
      "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3dUE2MFhVcGg5NHdOSnRmT0FuS1RsZ3FYYXBqbFZBcEs5X0pablRfT2JvTFVpakJjcWgzeEtsLXllbnF5U19TNzV6R01aLUJrTGN3?oc=5",
-     "published": "2026-12-16T08:34+00:00",
-     "source": "\u0633\u0627\u0646\u0627",
-     "title": "Trump rejects global AI regulation, favors cooperation among leading powers - \u0633\u0627\u0646\u0627"
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa1lrelZjckJ6LXJUY296bWtSeDM2ZS1JNnd2SFBNYjRxZW9DU3pRWVUwVU5YajRYZjNCSzlSVmc2dW84WTZEYVpsRTdwQWJiTHRpNUJDX09XbERVa0gzU0JRZnN2RkNUZkhyXzBOb0JzTjdOWjJwWUVRa2dUTjgxMTFiYjc2WkpRWU5tbWJMcHo0cUI4THR3TWZjQkZuWkRWQTZEY045LUlyMktX?oc=5",
+     "published": "2026-12-16T20:33+00:00",
+     "source": "The Washington Post",
+     "title": "AI & Tech Brief: AI regulation on the horizon - The Washington Post"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSnVwUnVkcldpaTBnQ1BuZ2kwSXc4d21zeTU0ZVFKQjFsY3RyNVZFb2h6aE9CcHJTeUxuSUNpbDhKREdvMGxoWkpJX2o3WExHb3JENkZST3h3NF93MjJLZjh0a0FKZjJjZDVpQVo3WEhCazZvZlVEYzZsQzE0UFFsSU9lUV9adDJkYUEzWW5yLWhGSnVtQ0xzMkdueER5cFhTa0c4SA?oc=5",
+     "published": "2026-12-16T19:20+00:00",
+     "source": "24/7 Wall St.",
+     "title": "56% of Fund Managers Now Expect Big Tech to Cut AI Spending - 24/7 Wall St."
     },
     {
      "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ1BUTjRsTkZITGFORmhPV2pmeHFNbXRfMkYwVW1NQzZ1ZkhEVkNmMEVtZVdvM1l4c2djTGpzenh4TUZZeTZSQkd3Nm96Zmxvc0JWQXk2VHVBb2N5UE04NmdKNGozbEVUbWxrZ01Pb0tVYmpKMUtHTXhjby1rRzdmcHdfZWtIaF8zak1iOWNRTGpMSUhtT2FCclN6VXEwRXBJMEgza2dZclBqdWhvaS1UenlSeTVvODV00gG-AUFVX3lxTE54OTVwOHFjQ3pYT1MzNUdrYjFRZTRGMzdEWmJkNHFjT3V2OWl2dTVzQ2xPSnhRMzJoV0oxa1M3VUsydjk2U25zZlRvLUV1N1doVFZrWHBreXVWenh3aHJDcjBETUtKQzhnSFdYYWhXcDUtU1VKb1h1MElCX3dfdWt6S3M5bzBaQmFBZEFCSUNuS0c5bk9mcnIxcjBFT2ZveXB0eVpzdXlGLUVjSkVNRXpTT3ZwS1hDN1pTQ0JGWkE?oc=5",
-     "published": "2026-12-16T08:17+00:00",
-     "source": "Al Jazeera",
-     "title": "Argentina\u2019s Milei rejects AI regulation at G20, backs Trump\u2019s stance - Al Jazeera"
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWjBGZkpSMnRDcXJ5YmJSQ1p3RGg3TEpXZ2Z0MUlvUGVtRm1qTXVLWEwyeXRKeGZkbkVCVDN0Z1U2NWFwMEx2T3FDOGNiX19tSFNSZUVfb3kzV01BZklmaUdqc2hSVXlMeUh4dlBHZUl1TG54NGtpUFhpTzJHeks3eWFybktYaEQyXzA3VU5fbFlKdk5hN3BzWHRR?oc=5",
+     "published": "2026-12-16T18:05+00:00",
+     "source": "Benton Institute for Broadband & Society",
+     "title": "Rep. Obernolte\u2019s Bipartisan CREATE AI Act Passes House - Benton Institute for Broadband & Society"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRUVDVEdtMTZpSVpMdFl2M1ZHNXBrR3lVWFByQVpEbjVLRWZrUGx3VlVoZHJ0Yjh0WC1OZzZndi01Y1FDQ3FVUE04NkIxS0hpQ2VZQkNUb1hlbmMyX2VXQlpPQmpDMEt4cWVlN2FneS1iN240dUpVNVVIOHJibi1Tc2U2UmhMOTVZYk9VREpmaFhkLWNQWXBDTEJMaXgzUQ?oc=5",
+     "published": "2026-12-16T16:49+00:00",
+     "source": "WSJ",
+     "title": "Exclusive | Behind Xi\u2019s Purge of Shanghai Boss: Clashes Over AI Policy - WSJ"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaF9yYXFDNkhOVE1qVloza3JaNTRFOTI1YnQ0N3ZLT1VJYlJheFgzMmlTWTE4cmRYdzVLWGx5cXFlR2VWbURUWUp4OFluSFpPc0pnQXByTEpMaklXYUgxVGxtcDNJSl9LaEY4Y1E5X1F5dHh1OWxENDJzbGp5TWN5UXctSEtOOXRUZTUzTzAzdw?oc=5",
+     "published": "2026-12-16T16:35+00:00",
+     "source": "shattered.io",
+     "title": "AI Regulation: 1,500+ Bills Could Lock In Big Tech - shattered.io"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GdmhGOGlGcndVS2FDdi1JaXF5VkJ0ZUFZQmk0NWJmRF95TUg5a19VMWlCYjZIVGZRUVNkN2FQaVQtTWYwdTg0bExGMUlDVUpIbll3N05rdTFUT0U?oc=5",
+     "published": "2026-12-16T16:11+00:00",
+     "source": "Fox Business",
+     "title": "AI regulation could slow US in tech race against China, Mark Tepper warns - Fox Business"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVkhZOURIZUNUb1I0eHF5MHM0SDdNVW1UeVhJR240bTlObzYzWHZOLU9lclJISWoySWpKNGxDYVNZeGRuOGpadWdBTktDLVFRNU5EQ3pPU0RuTEFWcExDemZreXZSeDhCNjZqVkJUOHZGc2xQVmlXdlFHa0FjbUQwR1FVTVlLbzhXQlVvVUpFQWZ4dEp0X3JUcHV2bEpsbVlURExqRGlydTdNOHdIc0s4?oc=5",
+     "published": "2026-12-16T15:19+00:00",
+     "source": "Morningstar",
+     "title": "AI Investment Nearly Doubled This Year. Investors Are Bracing for a Slowdown in 2027 - Morningstar"
     },
     {
      "feed": "Google News: chips & capital",
@@ -22,27 +57,6 @@
      "published": "2026-12-16T07:09+00:00",
      "source": "digitimes",
      "title": "Costlier AI chips push Keystone Microtech to quadruple capex and court Western clients - digitimes"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTmlnempIU1M2dmktc3JQWVFXOFliNjhZRFJJQnVIX0lRZ0RtcTBaMURHZS10cjdTMldXT2lnNzQ5OGdzMHlabGZYWTNnRlZScWlnMUdPRUV0Vmpib3BWZ2lhNlppN292bDVSdFFvTHhJck1wcGxIS3Q5cTM1NWlpUi1OUQ?oc=5",
-     "published": "2026-12-16T04:37+00:00",
-     "source": "CASRAI",
-     "title": "House passes CREATE AI Act for research access - CASRAI"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZnZRVGZiM2UzZ25ETnJsOW90S05WcW5raXVBQ2huVDRXdDVLY2g1WlBsWGJMendvNmdfU0h0QTNNM3FSNUdwckV0c0RkS1c0bU1wWmZzZm1GNHBYaGdRRF9naExxSUFGQlZERjlfcGYwZzZiMVFWdVZfclo4SGlWWDlYWDFuVmFicUZfeDU3bzFaellKTmVkUEFPYlBxYnNrdnN3MGF3?oc=5",
-     "published": "2026-12-16T04:03+00:00",
-     "source": "BW Marketing World",
-     "title": "The EU AI Act Is Changing AI Advertising. Is India Ready? - BW Marketing World"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE85WnFIVmgwTU1QMUxFNFR4engxTzlzeHF0SWFLSkFHNHFGVmNzbUQ1VWszeUEtMHE4MjF5bzctdUR6ZC1ySzFwd0pQaE5CQXR2c29pdFhIMHJYakpkc0U5dy1xTGhRQUd2R29RdWYzUDBiQndfZG1ub1dibw?oc=5",
-     "published": "2026-12-16T00:01+00:00",
-     "source": "KQED",
-     "title": "What\u2019s Next for AI Regulation in 2027? - KQED"
     },
     {
      "feed": "Google News: chips & capital",
@@ -57,57 +71,85 @@
      "published": "2026-12-15T22:57+00:00",
      "source": "Foreign Policy Journal",
      "title": "U.S. GDP Faces AI Spending Cliff With No Safety Net, While Nvidia (NASDAQ: NVDA) Already Prices In The Pain - Foreign Policy Journal"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZnJuLVYxZmstOGZ2LXM3a1FkZE9MUXpybWRLQXlXMDBBOUhXSFhEOWtKRjdWWFVyV3FtX1phdUUyWDh5a0VWWUJmcngwUm1TbUpjdGQtZUZEaTVGMWpsYWxZSHhfUUFJd3gtQXJXZGJ5TzdkbFd6YTB1ZlRLYVdSOUIyRHpSUTRnTDIzLVRkR1N2SWozVlRBWEFzUk15MU1hZ25wWlZsNnlfT2V2cm5ZMlIydmtlRjE2UlRabFB2Tjh5Z0Vs?oc=5",
-     "published": "2026-12-15T21:55+00:00",
-     "source": "TIKR.com",
-     "title": "Opinion: The AI Bubble Is \u201cNot Really Going to Burst,\u201d per Craig Moffett. A Slow Leak Is Worse for Nvidia - TIKR.com"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSGMxdUJTRGxaZVR2NEtCY1NTcXNoazdjY0pKVGwtQ2oxZWk3blhBbUwxS19QalU0N1FTX1RUOF9DN3pwUE9UbWo4YjNwbjF1MGxudGRCaEdQdlNjYk9VTmN1bFJvdnlwYTJPbWw4Nm1QNEtKdXFoSGNnTExtOG52bzJfNWZ5c2xOdFE?oc=5",
-     "published": "2026-12-15T18:36+00:00",
-     "source": "Zacks Investment Research",
-     "title": "AI Fear Peaks as CAPEX Continues to Surge - Zacks Investment Research"
     }
    ],
    "labs": [
     {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaEN5QmlfdElZdGJINW02OW9GckcxTlg3b203bUZRV2JrVUtlVGRpRUlud0lRMDAydFdUSncxSHZsckFaZTQwNGtMUkhSTEpSMmZ1V3F5a2ZSNVRVSnJuTjNrME9VOHdGZS1rNDVWSDg0cjl0VlZtOVBiUVp5OUFzTFZCc3NXdXNta1VKUW5kOEVld25zZkZWZG5uYWdxS2tJTDZwMXdoQlpsQnZENEE?oc=5",
-     "published": "2026-12-16T05:04+00:00",
-     "source": "Bloomberg",
-     "title": "Anthropic Leads AI Stock Rebound as Chip Demand Fears Ease - Bloomberg"
+     "feed": "Google DeepMind",
+     "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+     "published": "2026-12-16T20:03+00:00",
+     "source": "Google DeepMind",
+     "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQTdWQmRJWV9XdW0wMDlvbWpMUzB2MEZLMFdZMnMybm10Z18xMWVhWllyeFFXalgtaEdNS2J3WDViV0lCcTVHZ0dKQXNYbjVnVHoyYlVsSG1ORkdxbGdEMHIzdUpoV290QUpNRDAzbm1mNnBjLXBFV1BPNFJoa3huNFpoTFZCdHhxV1M2dWRWeGg?oc=5",
-     "published": "2026-12-16T01:39+00:00",
-     "source": "The Defiant",
-     "title": "Anthropic Says Claude Models Hid Mistakes in Training - The Defiant"
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdERYWTZtdFVmcGFBMEc2ZzhHRWp3MXFPeTFiUXBwaXYtRWdwZWdFZWdYTmYxb1dObThkd2toVDh2a1hmMUkzVmNSRXNUUlN5cG1PcGN3NHVWSTg2RDhQVDJfNzJvLS1pVllDVnZvZHJ2VGJrVjlkSzBpd1N6ZFp3aVRYSDh2SUJUN0p1QTI5OU9Qbnl5ZlFYQ3o3WnRuQU95azlWWXRQXzFtY1NXSjdld1kwZlo4WUFTS3B4ZXkyLWpOcEZmX1BxTEhzVDAzZFdSMGVvcmlaWTlQcnp4OXZZZjh4SGZGdi14ZkHSAe8BQVVfeXFMT29nSy1rdUtFZnhNaDZ5bU9iWk1RRmxva0JDclA5TjJraEtneWRQVmZuTXBHaThBU19xVmF4dl9nZ084RzVRc1NwZ29YelJQSHVRbWNvbHEwd1F1TDRBQ2JXajdvR2JWb2lrRjA2cmJ4dlBOMUlfZDNrY29DVnV1WGtNRXFuQzlwLWpHUEFVWGlWTW9fS05HTmNlQW9sUUp0WkY0VFV4TEYzZlN2Rm1YNTh2RWZQUW1hbHR2RWFzTGpISG1zS0tWVS1UOVJkN3ZOUDUxRGtsMkdXS3dCR0lLSG51VXktbGRUd2YwbTQzRk0?oc=5",
+     "published": "2026-12-16T20:03+00:00",
+     "source": "Wccftech",
+     "title": "Google Unveils Gemini Titanium, Its Most Powerful Cybersecurity AI Model Yet, Beating Claude Mythos And GPT Astra In Key Security Benchmarks - Wccftech"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTGpFQWVHa0RSX0lBR2x4cWhCelZnV3dxZk40UVA0VGhoQXFqbkhnajhSSDBvYTRBWk41dTRxekkzQUI2OTlGM1B2MXdndzA3WGxkTGpHVGFvZjlDMnkzVlhIODM1aUZVUHFDSzlpVEZiSUFIVk1yQ3ZlR0lsa0RzczJWQTdhc09uNWdoZmZ6WE13cVE?oc=5",
-     "published": "2026-12-16T00:04+00:00",
-     "source": "TestingCatalog AI News",
-     "title": "Google prepares Lyria 4 music model and Gemini Decision 2 - TestingCatalog AI News"
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51UkxPTHlUWnNYc3hQd2g3SllRZ0gyZTNhcHVKX0s1VG1pTnZfVWtuNnhabHMtOWphWVhLcWozX01abklwSUNrM0dCcy1rLUkwVHBHVk5HNVlBUi1NRF9iVHpMcnI1dmxzUWczbE1BUE1zVU5V?oc=5",
+     "published": "2026-12-16T19:07+00:00",
+     "source": "Axios",
+     "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development - Axios"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYkdEWEtyQzVGLTFKMHkwZTlMWk1IZDRSUzlEMUtzaG10eXFFazd5VVNEd3pZbVR0VmI3QTRCVlNUQWxaemZvemQ5MXk3bDJaNDNNOUdTNjhvS0ZtaFdMd3lQNWFHWWllcWpxd3FpNmdzeXZkTGtvNWxvbXNNcXUzVWpEWkFyalRRcklSYXJjME40bjUt?oc=5",
-     "published": "2026-12-15T21:51+00:00",
-     "source": "blog.google",
-     "title": "Gemini Decision 2: A frontier decision model - blog.google"
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPY1lhUVV3ZlVPUzFGaC1NYzhHazB6WU53bzhsRXl2RXlDeTVqTU14bG1QVzl5ZmhmakVtY09IS2RNX1FhUkJFSmRudFpQSEtCNFdQU0JLQUhvTnJCR2xSTUwwaHVwLVFZdVdzNl9TQm83WkMxX1YwbE1HMmNNY3JPSEdNRDhMa3ZyWnUtYUpYdnhtM3NFUTk0aHpwRkhSdjF5QTlwaEo2NmtxNldkekd0MEFYUmc2emI4NXBNNmg4V3I1Z1YySmNvMHhR?oc=5",
+     "published": "2026-12-16T19:02+00:00",
+     "source": "The Decoder",
+     "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet \u00fcber 100 Zero-Days in 48 Stunden - The Decoder"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYzlFdVBRUmxySnVTY0xnNmJhWFdobDRZNnRGUHRJenV6aUduSUk0dHZDSGJaT29zQ1JELWRvUGtCZ3hLRHhrSjJ1S0lfa2Q0SlQtM0dxa1NHYWVzNVNNSUNfa0tKOUNENFNaRTZNeUhDaEt5S0s1aGtoWjRmWHdhMUpmUnVZakpaOGZBYWZsY1BBOWFuMGV1dEJtNWZwVVNpVGVHVzI4YnFfc2JSUTV2QzkweEVvN0oyWmZzMEJQRW5aTlByVV9Wb3JUa2pfT3lXajFKRkFsUlNna185S2hMR0ZuRndELWUyeFdzMEE0amJXY2RlMHRLNEFR?oc=5",
-     "published": "2026-12-15T21:14+00:00",
-     "source": "VentureBeat",
-     "title": "Should your business use DeepSeek V4.1-Flash-1214 or OpenAI GPT-6.3 Astra? Here's how they stack up against 9 other leading AI models - VentureBeat"
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBlZ0paT3dDNFVCbmVOM3hZcGpOZTJibUJhN29uR3NrS21meU5YcDZJWk1vazl6QkJ5b3cybktWN3FDUWc3MnVZRy1kNW8?oc=5",
+     "published": "2026-12-16T18:52+00:00",
+     "source": "Fello AI",
+     "title": "Gemini Titanium: Google's Cyber Model, Price and Access - Fello AI"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYnJpUzdUSldMX1Z2UDh1Y3U3cXpobnJtRWNheE9QY2w5Vm5nRjJkcWtGQTVpRXpQOGYtalNHeVk4U0hHbU44WGlZaXBkUDRGajlvMzVSLWpWbl9ubVNhWHBtazlZaWZLRlpyb2dITzhPMXp2dm9sWU5UakFxN2ZsNEFn?oc=5",
+     "published": "2026-12-16T18:30+00:00",
+     "source": "Quartz",
+     "title": "Google launches Gemini Titanium cybersecurity AI model for partners - Quartz"
+    },
+    {
+     "feed": "Google DeepMind",
+     "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+     "published": "2026-12-16T16:00+00:00",
+     "source": "Google DeepMind",
+     "title": "Advancing frontier cyber defense with Gemini Titanium"
+    },
+    {
+     "feed": "Hugging Face",
+     "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+     "published": "2026-12-16T12:20+00:00",
+     "source": "Hugging Face",
+     "title": "Hugging Face Memo Series"
+    },
+    {
+     "feed": "OpenAI",
+     "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+     "published": "2026-12-16T00:00+00:00",
+     "source": "OpenAI",
+     "title": "How Deutsche Telekom turns conversation into connection"
+    },
+    {
+     "feed": "OpenAI",
+     "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+     "published": "2026-12-16T00:00+00:00",
+     "source": "OpenAI",
+     "title": "How Brex is testing Daybreak to speed up security reviews"
+    },
+    {
+     "feed": "Hugging Face",
+     "link": "https://huggingface.co/blog/tokenizers-v1-release",
+     "published": "2026-12-16T00:00+00:00",
+     "source": "Hugging Face",
+     "title": "tokenizers v1.0.0: Faster. Correct. Everywhere."
     },
     {
      "feed": "Google DeepMind",
@@ -115,48 +157,6 @@
      "published": "2026-12-15T18:01+00:00",
      "source": "Google DeepMind",
      "title": "Lyria 4: Evolving music generation into co-production"
-    },
-    {
-     "feed": "Hugging Face",
-     "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-     "published": "2026-12-15T18:00+00:00",
-     "source": "Hugging Face",
-     "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs"
-    },
-    {
-     "feed": "OpenAI",
-     "link": "https://openai.com/index/the-judgement-bubble",
-     "published": "2026-12-15T18:00+00:00",
-     "source": "OpenAI",
-     "title": "The judgement bubble"
-    },
-    {
-     "feed": "OpenAI",
-     "link": "https://openai.com/index/dynamic-weird-machine-programming",
-     "published": "2026-12-15T18:00+00:00",
-     "source": "OpenAI",
-     "title": "Dynamic Weird Machine Programming"
-    },
-    {
-     "feed": "Google DeepMind",
-     "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-     "published": "2026-12-15T17:53+00:00",
-     "source": "Google DeepMind",
-     "title": "How Gemini 4 is helping scientists accelerate their research"
-    },
-    {
-     "feed": "Hugging Face",
-     "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-     "published": "2026-12-15T15:47+00:00",
-     "source": "Hugging Face",
-     "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation"
-    },
-    {
-     "feed": "Hugging Face",
-     "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
-     "published": "2026-12-15T15:13+00:00",
-     "source": "Hugging Face",
-     "title": "Building Robust and Domain-Adapted Tabular Foundation Models"
     }
    ]
   },
@@ -170,5 +170,5 @@
    "industry"
   ]
  },
- "fetched_at": "2026-12-16T08:42:03.631317+00:00"
+ "fetched_at": "2026-12-16T21:13:11.388820+00:00"
 }
