@@ -2,7 +2,7 @@
  "data": {
   "series": {
    "ARC-AGI-1": {
-    "generated_at": "2026-12-15T15:45:46.142Z",
+    "generated_at": "2026-12-17T17:18:23.959Z",
     "points": [
      {
       "date": "2023-11-03",
@@ -732,33 +732,33 @@
      },
      {
       "date": "2026-03-04",
+      "model": "GPT-5.4 Pro (XHigh)",
+      "org": "OpenAI",
+      "value": 0.945
+     },
+     {
+      "date": "2026-03-05",
       "model": "GPT-5.4 (Low)",
       "org": "OpenAI",
       "value": 0.6817
      },
      {
-      "date": "2026-03-04",
+      "date": "2026-03-05",
       "model": "GPT-5.4 (Medium)",
       "org": "OpenAI",
       "value": 0.8617
      },
      {
-      "date": "2026-03-04",
+      "date": "2026-03-05",
       "model": "GPT-5.4 (High)",
       "org": "OpenAI",
       "value": 0.9267
      },
      {
-      "date": "2026-03-04",
+      "date": "2026-03-05",
       "model": "GPT-5.4 (XHigh)",
       "org": "OpenAI",
       "value": 0.9367
-     },
-     {
-      "date": "2026-03-04",
-      "model": "GPT-5.4 Pro (XHigh)",
-      "org": "OpenAI",
-      "value": 0.945
      },
      {
       "date": "2026-03-09",
@@ -1967,6 +1967,12 @@
       "value": 0.845
      },
      {
+      "date": "2026-12-01",
+      "model": "Amazon Ergo 1.0",
+      "org": "Amazon",
+      "value": 0.87
+     },
+     {
       "date": "2026-12-11",
       "model": "GPT-6.3 Astra (Max)",
       "org": "OpenAI",
@@ -2014,7 +2020,7 @@
     "unit": "fraction solved"
    },
    "ARC-AGI-2": {
-    "generated_at": "2026-12-15T15:45:46.143Z",
+    "generated_at": "2026-12-17T17:18:23.960Z",
     "points": [
      {
       "date": "2023-11-03",
@@ -2762,33 +2768,33 @@
      },
      {
       "date": "2026-03-04",
+      "model": "GPT-5.4 Pro (XHigh)",
+      "org": "OpenAI",
+      "value": 0.8333
+     },
+     {
+      "date": "2026-03-05",
       "model": "GPT-5.4 (Low)",
       "org": "OpenAI",
       "value": 0.2917
      },
      {
-      "date": "2026-03-04",
+      "date": "2026-03-05",
       "model": "GPT-5.4 (Medium)",
       "org": "OpenAI",
       "value": 0.5542
      },
      {
-      "date": "2026-03-04",
+      "date": "2026-03-05",
       "model": "GPT-5.4 (High)",
       "org": "OpenAI",
       "value": 0.675
      },
      {
-      "date": "2026-03-04",
+      "date": "2026-03-05",
       "model": "GPT-5.4 (XHigh)",
       "org": "OpenAI",
       "value": 0.7395
-     },
-     {
-      "date": "2026-03-04",
-      "model": "GPT-5.4 Pro (XHigh)",
-      "org": "OpenAI",
-      "value": 0.8333
      },
      {
       "date": "2026-03-09",
@@ -3985,10 +3991,10 @@
       "value": 0.4930555555555555
      },
      {
-      "date": "2026-12-04",
-      "model": "Yi-Chia Chen @ Fields Model",
-      "org": "ARC Prize 2026",
-      "value": 0.9125
+      "date": "2026-12-01",
+      "model": "Amazon Ergo 1.0",
+      "org": "Amazon",
+      "value": 0.5541666666666667
      },
      {
       "date": "2026-12-11",
@@ -4032,5 +4038,5 @@
   },
   "source_url": "https://arcprize.org/leaderboard"
  },
- "fetched_at": "2026-12-16T21:13:05.612043+00:00"
+ "fetched_at": "2026-12-17T22:14:08.244708+00:00"
 }
