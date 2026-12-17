@@ -3,46 +3,53 @@
   "columns": {
    "industry": [
     {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORnQtY2JXb3dIOE5kV1ZMRlNkR2laYlNmRGwxTlhFOV9EaU1STVoxamtSU0ZHTlR5TWxKMEhMa2oxQzduMGQ4U21VaFBvcXM2bmh4ZVVRUkZDbjRBMWUzT2RZMm12d2tvR0N6ZUVUcHpSTWRYUTRYSkNZb281R3ZoWkNzWkhDQmNRdFFscHpjSm0yc1FpUFJGc0ttcldubG9Vb2NBLW1aOEd5WDk0enA4Rl9mVjJsZGc5eGkwSDYzTEE0alVh?oc=5",
+     "published": "2026-12-17T03:32+00:00",
+     "source": "Big News Network.com",
+     "title": "AI bubble, hyperscaler credit risks top market concerns; 56% expect capex cuts: BofA - Big News Network.com"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVlVFNS1wd1RSRUR2UnRRd3BRYTRUU1IycW9vX0hDeWRKNGREOEp1Z0JrTmEySnlJUWVvblItU3hLdm1nQm9KcGJPQjlGbk1iT0d4ZVo3VVNmeVJTQkR2enFtcl9SUFZ4ckVWYmNRRVNzWkc4MnJTMWpqeVdNVlpxc09zdGZpWnQwZElydlV0Z3E2NGJZT3huVDdPVjlTQdIBowFBVV95cUxPcVd4VnN6RUktbjlZVmllaW96YS03TFpSdy15VWdBS2RfXzZLc3pUaDQ5dVRWNDdVTnJnbFp0SGVJdUpGa3hkOHo1eXRxd29RbDB2b0R6VDE2d1pQbHhDaHdRTThkT2lPSG9ZWVlHMkVDYnhGTnFqNFkzdmF6aWFIYkFSeEttelBuZGtxNzJzNnlaMXFsTzFHNWVfTnljMTc2bGVB?oc=5",
+     "published": "2026-12-17T00:24+00:00",
+     "source": "KSN.com",
+     "title": "Lack of consistent AI policy creates uncertainty at Wichita State - KSN.com"
+    },
+    {
      "feed": "Google News: policy",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa1lrelZjckJ6LXJUY296bWtSeDM2ZS1JNnd2SFBNYjRxZW9DU3pRWVUwVU5YajRYZjNCSzlSVmc2dW84WTZEYVpsRTdwQWJiTHRpNUJDX09XbERVa0gzU0JRZnN2RkNUZkhyXzBOb0JzTjdOWjJwWUVRa2dUTjgxMTFiYjc2WkpRWU5tbWJMcHo0cUI4THR3TWZjQkZuWkRWQTZEY045LUlyMktX?oc=5",
-     "published": "2026-12-16T20:33+00:00",
+     "published": "2026-12-16T23:54+00:00",
      "source": "The Washington Post",
      "title": "AI & Tech Brief: AI regulation on the horizon - The Washington Post"
     },
     {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVFhxSDlMeS1EbVk4R0ZFMk5qb3hvUEdGNHU2X2czd09nMm05Ynk1dGhrN1JzdXZEdV9BRFBEUUNxeFNxLWN0X19rMVZ5MFdDaXBhV04tTFAxT19IUXFSeWdERzhlS0VHNzd3b2xpd3c4OXhDMFpXV2hvQTVpeC1rN1JZS0xVNTBQTjVhWWlPa1RhRHZuMGcxTm56d2ZNVXc?oc=5",
+     "published": "2026-12-16T23:51+00:00",
+     "source": "The Free Press",
+     "title": "Tyler Cowen: The \u2018Big AI Policy Mistake\u2019 Is Closer Than Ever - The Free Press"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORW51aTNMT0M5SjlSTk1mMEY0SjJSNVlUNW9GSi1xYmFPY19VY0ZQYjVYLUc1cEJqQ2xoeWxFX1UyalFlalNnMHhqZnluNG1LX0pJd1lIREV2MExOY1pTbVpRY1gxYjJpTHp1NEZDbGJKYmZfeldGSl9tbU1SZ2hSSVFpRG1EeW5Ea3QzSVNfX1ZjSU0yWjVva1hDZXRlSDNhU080NjlqVW8?oc=5",
+     "published": "2026-12-16T22:30+00:00",
+     "source": "Android Central",
+     "title": "Google backtracks on its controversial AI policy for schools - Android Central"
+    },
+    {
      "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSnVwUnVkcldpaTBnQ1BuZ2kwSXc4d21zeTU0ZVFKQjFsY3RyNVZFb2h6aE9CcHJTeUxuSUNpbDhKREdvMGxoWkpJX2o3WExHb3JENkZST3h3NF93MjJLZjh0a0FKZjJjZDVpQVo3WEhCazZvZlVEYzZsQzE0UFFsSU9lUV9adDJkYUEzWW5yLWhGSnVtQ0xzMkdueER5cFhTa0c4SA?oc=5",
-     "published": "2026-12-16T19:20+00:00",
-     "source": "24/7 Wall St.",
-     "title": "56% of Fund Managers Now Expect Big Tech to Cut AI Spending - 24/7 Wall St."
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaEpPZzJXdWZGekJuTVJaclVjbm9oaUJZZ1U2aVJzenZyVU4yM081TzdQZUoxTXhydldqV0l4ZzItZzBCR3lkZm1hcFEtTFo1bmVvbnphdnAybUpKTDFRYlpuZUpNNjNjb0UzaUUwMmJtTjQ4X1lpeGotbzZtdjRkYzNvZGluN2ZSWWU4dXBySnZ0Umt2d0FDY0JKdUZLVjdZdXE4VHdDSWIwNmF5ZnFVUnV6YUZtXzA1dmxLMzVTTlYteTZQalhpZUdiN1BCX2prVTQ3SEthZW05RUpSajBYOFMyUQ?oc=5",
+     "published": "2026-12-16T22:28+00:00",
+     "source": "TradingKey",
+     "title": "AI Debt Risks Mount: Why Borrowing by Meta, Alphabet, Microsoft and Oracle Worries Investors - TradingKey"
     },
     {
      "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWjBGZkpSMnRDcXJ5YmJSQ1p3RGg3TEpXZ2Z0MUlvUGVtRm1qTXVLWEwyeXRKeGZkbkVCVDN0Z1U2NWFwMEx2T3FDOGNiX19tSFNSZUVfb3kzV01BZklmaUdqc2hSVXlMeUh4dlBHZUl1TG54NGtpUFhpTzJHeks3eWFybktYaEQyXzA3VU5fbFlKdk5hN3BzWHRR?oc=5",
-     "published": "2026-12-16T18:05+00:00",
-     "source": "Benton Institute for Broadband & Society",
-     "title": "Rep. Obernolte\u2019s Bipartisan CREATE AI Act Passes House - Benton Institute for Broadband & Society"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRUVDVEdtMTZpSVpMdFl2M1ZHNXBrR3lVWFByQVpEbjVLRWZrUGx3VlVoZHJ0Yjh0WC1OZzZndi01Y1FDQ3FVUE04NkIxS0hpQ2VZQkNUb1hlbmMyX2VXQlpPQmpDMEt4cWVlN2FneS1iN240dUpVNVVIOHJibi1Tc2U2UmhMOTVZYk9VREpmaFhkLWNQWXBDTEJMaXgzUQ?oc=5",
-     "published": "2026-12-16T16:49+00:00",
-     "source": "WSJ",
-     "title": "Exclusive | Behind Xi\u2019s Purge of Shanghai Boss: Clashes Over AI Policy - WSJ"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaF9yYXFDNkhOVE1qVloza3JaNTRFOTI1YnQ0N3ZLT1VJYlJheFgzMmlTWTE4cmRYdzVLWGx5cXFlR2VWbURUWUp4OFluSFpPc0pnQXByTEpMaklXYUgxVGxtcDNJSl9LaEY4Y1E5X1F5dHh1OWxENDJzbGp5TWN5UXctSEtOOXRUZTUzTzAzdw?oc=5",
-     "published": "2026-12-16T16:35+00:00",
-     "source": "shattered.io",
-     "title": "AI Regulation: 1,500+ Bills Could Lock In Big Tech - shattered.io"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GdmhGOGlGcndVS2FDdi1JaXF5VkJ0ZUFZQmk0NWJmRF95TUg5a19VMWlCYjZIVGZRUVNkN2FQaVQtTWYwdTg0bExGMUlDVUpIbll3N05rdTFUT0U?oc=5",
-     "published": "2026-12-16T16:11+00:00",
-     "source": "Fox Business",
-     "title": "AI regulation could slow US in tech race against China, Mark Tepper warns - Fox Business"
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNTBEMTQ1ZUlwdlJCaklTQzJsWlgzN3BRSjdROUhLTThoeHpvWUl2bkhsYk5saEZyQkxTLXBqVm9FNENPREprQ0M2dldpZmZ5TGR5bENYQWh6NDhxNUJPa1VFekdGeTlJQnNscm1LanJpc2t3b1RQSjZYVXhSNXkzTVlPR0tpVjRtTjRjN0s0M1FXbGU4XzA5UFJvd2dHek4tVHZTQThBOTkxWjlXSE1HQTFR?oc=5",
+     "published": "2026-12-16T21:21+00:00",
+     "source": "WRGB",
+     "title": "SUNY trustees approve new AI policy focusing on transparency, regulation of use - WRGB"
     },
     {
      "feed": "Google News: chips & capital",
@@ -64,57 +71,50 @@
      "published": "2026-12-15T23:23+00:00",
      "source": "Howl.Link",
      "title": "$200B in AI Chips Stranded as Data Center Financing Stalls \u2014 Chip Dispatch - Howl.Link"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPajJRbFE0RGZzV2h1MnFIM1pudzZCVmVTVlV2dUNHMk5XOFVoTGc0VTltZFprRkRxMUFHUDZUTTlTQmpUU1hTUkJweDJRTko3aVE4SjlIcHhjbWZvVDJDMmxzTmJNSEo5R0F5N3prMTJWQXhkZ2hEUUdweEE3V1Z0VFZYdVVCX2NQdzJlRW1PTWx0NDVaUlhFT003bnFaV2VfZ2JteEJPamlyWXI1NTNneTdyTUNUeWxoaFFYNGQtQ3BsQzBtWWlsOEJpeDZNQnluc2hOd1A2WTlRaWhuZzNtS1RLYzE4QQ?oc=5",
-     "published": "2026-12-15T22:57+00:00",
-     "source": "Foreign Policy Journal",
-     "title": "U.S. GDP Faces AI Spending Cliff With No Safety Net, While Nvidia (NASDAQ: NVDA) Already Prices In The Pain - Foreign Policy Journal"
     }
    ],
    "labs": [
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdk9XOURvbi1IbWNrSWtnU1ZZNU55bjRTOFRnWEN5ZTBNNjdOV3p3VnJQSzRwejJvYnQ2amluTUM4ZDBadTVocG5YX01kc3M4bXhWalhwWVgyVTFyMFFkLXZEYkxJc0lsYU5DQV9JNU9pUmpQT3pMYW9ZdnpXbXZhVUtiNDcweXV5amVBUmVyOEJhRkZiSXZtT0hFRDktd1pCNjI0?oc=5",
+     "published": "2026-12-17T05:46+00:00",
+     "source": "OrcaRouter",
+     "title": "Google Debuts Gemini Titanium, a Restricted Cyber Model Routed Through Wiz - OrcaRouter"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeXhhQjFKVUQ0dGtPcklQWndwLWV6TTRTVTFGbUU2X1lBU1NEd05yRzZTSE9iNC02T3JMUy1XYkdhTXZ5Y0N1UmQwX0F0VmFGc2h1UU1ia2ZMeWp6QTFObFAwU0FsSVFoTEIyMFBkZ2w2QjBjMEtTTG5tMzJ6aGVNSmdaeWt0ajA1S3Jjamo1M2YyZzBmV0xEd0ZyVHhsUjg3Q1JqR3lPMmxGUmMwNkt4ejdOZU56MzQ2U3M3SXk5NFljUWhqRjMw?oc=5",
+     "published": "2026-12-17T03:11+00:00",
+     "source": "Security Boulevard",
+     "title": "Google Debuts Gemini Titanium, a Restricted Cybersecurity AI Model Distributed Through Wiz - Security Boulevard"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcFFraFZUTHFTM21PeHhKa1lUbFdKb2NfZzAxcE5zbmVxcjY3UkNFS0wtdV9fWGczUEZuRFZ6aEVpN2dITWJfNzk5c3hMTW5Jc2dDLWc4cVd0aXpja3RVUU5wOHRsMjFEeC1MclNhSHVQYlczamVEMHdtdDZZdXhoWHdubEZ5dy1vZEYxYXZwTjdLNHhBaGl1MDZFU1FvWlJLR1d2dmZzZmczd1Fram5kZ0JXcTI0MTBVUkZna2luTFcxVTk4TVRsVkJxV3BpU29ESXBxeVRYd1hETGQ0Q1hRV3ZrLUViT3hRMmc?oc=5",
+     "published": "2026-12-17T02:20+00:00",
+     "source": "NewsCord",
+     "title": "Google Launches Gemini Titanium Cybersecurity Model With Restricted Partner Access: 10 outlets compared - NewsCord"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82RUtkY1ZiYkc1aUhsXzJJSWJnTEtmWm9yYXhjdUlRV0U3ZUZjVHQ0MWpNekstT1JfcXZYcllXQktwamg4X3BaVk51bGlONU1qSU56S3RES2pvNjA?oc=5",
+     "published": "2026-12-17T01:19+00:00",
+     "source": "BBC",
+     "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI - BBC"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMzlfSTNYcDhUN3NqY2VidU1pNXpkTjJhR2I5eUdLSFRONXRnWGVfV0ZqckFLenpiaWxDSHlVRDdOOWUxS0RpcGJSRGF3MnEzZWxIT2hTQlNPRW1CX2hPWHlxTldUbnVUM2k3TmZNR1dPYndTbUxXM2dXc2FoOENtNmVXTEJ6MUZrd2RMYS1B?oc=5",
+     "published": "2026-12-17T00:54+00:00",
+     "source": "Tech in Asia",
+     "title": "Google unveils Gemini Titanium AI model for cybersecurity - Tech in Asia"
+    },
     {
      "feed": "Google DeepMind",
      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
      "published": "2026-12-16T20:03+00:00",
      "source": "Google DeepMind",
      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdERYWTZtdFVmcGFBMEc2ZzhHRWp3MXFPeTFiUXBwaXYtRWdwZWdFZWdYTmYxb1dObThkd2toVDh2a1hmMUkzVmNSRXNUUlN5cG1PcGN3NHVWSTg2RDhQVDJfNzJvLS1pVllDVnZvZHJ2VGJrVjlkSzBpd1N6ZFp3aVRYSDh2SUJUN0p1QTI5OU9Qbnl5ZlFYQ3o3WnRuQU95azlWWXRQXzFtY1NXSjdld1kwZlo4WUFTS3B4ZXkyLWpOcEZmX1BxTEhzVDAzZFdSMGVvcmlaWTlQcnp4OXZZZjh4SGZGdi14ZkHSAe8BQVVfeXFMT29nSy1rdUtFZnhNaDZ5bU9iWk1RRmxva0JDclA5TjJraEtneWRQVmZuTXBHaThBU19xVmF4dl9nZ084RzVRc1NwZ29YelJQSHVRbWNvbHEwd1F1TDRBQ2JXajdvR2JWb2lrRjA2cmJ4dlBOMUlfZDNrY29DVnV1WGtNRXFuQzlwLWpHUEFVWGlWTW9fS05HTmNlQW9sUUp0WkY0VFV4TEYzZlN2Rm1YNTh2RWZQUW1hbHR2RWFzTGpISG1zS0tWVS1UOVJkN3ZOUDUxRGtsMkdXS3dCR0lLSG51VXktbGRUd2YwbTQzRk0?oc=5",
-     "published": "2026-12-16T20:03+00:00",
-     "source": "Wccftech",
-     "title": "Google Unveils Gemini Titanium, Its Most Powerful Cybersecurity AI Model Yet, Beating Claude Mythos And GPT Astra In Key Security Benchmarks - Wccftech"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51UkxPTHlUWnNYc3hQd2g3SllRZ0gyZTNhcHVKX0s1VG1pTnZfVWtuNnhabHMtOWphWVhLcWozX01abklwSUNrM0dCcy1rLUkwVHBHVk5HNVlBUi1NRF9iVHpMcnI1dmxzUWczbE1BUE1zVU5V?oc=5",
-     "published": "2026-12-16T19:07+00:00",
-     "source": "Axios",
-     "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development - Axios"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPY1lhUVV3ZlVPUzFGaC1NYzhHazB6WU53bzhsRXl2RXlDeTVqTU14bG1QVzl5ZmhmakVtY09IS2RNX1FhUkJFSmRudFpQSEtCNFdQU0JLQUhvTnJCR2xSTUwwaHVwLVFZdVdzNl9TQm83WkMxX1YwbE1HMmNNY3JPSEdNRDhMa3ZyWnUtYUpYdnhtM3NFUTk0aHpwRkhSdjF5QTlwaEo2NmtxNldkekd0MEFYUmc2emI4NXBNNmg4V3I1Z1YySmNvMHhR?oc=5",
-     "published": "2026-12-16T19:02+00:00",
-     "source": "The Decoder",
-     "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet \u00fcber 100 Zero-Days in 48 Stunden - The Decoder"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBlZ0paT3dDNFVCbmVOM3hZcGpOZTJibUJhN29uR3NrS21meU5YcDZJWk1vazl6QkJ5b3cybktWN3FDUWc3MnVZRy1kNW8?oc=5",
-     "published": "2026-12-16T18:52+00:00",
-     "source": "Fello AI",
-     "title": "Gemini Titanium: Google's Cyber Model, Price and Access - Fello AI"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYnJpUzdUSldMX1Z2UDh1Y3U3cXpobnJtRWNheE9QY2w5Vm5nRjJkcWtGQTVpRXpQOGYtalNHeVk4U0hHbU44WGlZaXBkUDRGajlvMzVSLWpWbl9ubVNhWHBtazlZaWZLRlpyb2dITzhPMXp2dm9sWU5UakFxN2ZsNEFn?oc=5",
-     "published": "2026-12-16T18:30+00:00",
-     "source": "Quartz",
-     "title": "Google launches Gemini Titanium cybersecurity AI model for partners - Quartz"
     },
     {
      "feed": "Google DeepMind",
@@ -170,5 +170,5 @@
    "industry"
   ]
  },
- "fetched_at": "2026-12-16T21:13:11.388820+00:00"
+ "fetched_at": "2026-12-17T06:04:51.946992+00:00"
 }
