@@ -3,11 +3,32 @@
   "columns": {
    "industry": [
     {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWkw2cVhER0pOYnR3Y3A1LTlSMEwtb3I4UGxtZDl3V0dTa1UzWFIwcXpiOG9FSFN0TE45SWZlQi1oYlRSWUYzNTNjSEJSOUgxZ3c0MWJxSzBCOVJzMkZsX09lU29vVzY4STI1RF94Mjd6Tlp0TVR1WHI4eG5pdEJrbFM3Ti1aUXhrTlY1SHQxdG81OWZIYUQzeEg3MUUxeTdIVjRRMElDWDl4UGp3WjFFTXkxMldPbEsxZ2FYUzRBdWtIOFlzQV9XdTQyS1N0WldVcUE?oc=5",
+     "published": "2026-12-17T13:03+00:00",
+     "source": "StorageNewsletter",
+     "title": "CData Launches Connect AI Policy Engine to Govern AI Access Across Enterprise Data Systems - StorageNewsletter"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNSDh6LWhZbXFBYWFyZkZpUjlZRzhJQnlRMXNzN3A5VWlCTTZaanlhbmZ3Xy1qZXJRbXRncFpiMnVId3BUc3ZFSnBjMmdhQ3FlV0R4Q01XZzBJdlZ2MkFkNGNka0E0ZEpGWHJwbFF0a1B2Vm40Q3VESGI3NzhKdmRtdE5PLUhYenVWWGpTUGY2X3l1aTM3ay1HTjlKbWZlSE9SRlFHQWlHX1c0cU56cUZzcnN4LUlyTUNhSUs2cjlXbDQtcmZaOG9rY0p3U2NabWN1aXZCai1GWHRxb0x1LWhYSG13TUxJZHQySkVXc2lwUzVtMzdVanBHT2w5eHZLODB1bzd2bHhlZjFraHJtZUZhMkpWdjE?oc=5",
+     "published": "2026-12-17T12:00+00:00",
+     "source": "WBIR",
+     "title": "Vanderbilt Poll finds economic anxiety rising amid bipartisan agreement on AI regulation, grocery tax elimination - WBIR"
+    },
+    {
      "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORnQtY2JXb3dIOE5kV1ZMRlNkR2laYlNmRGwxTlhFOV9EaU1STVoxamtSU0ZHTlR5TWxKMEhMa2oxQzduMGQ4U21VaFBvcXM2bmh4ZVVRUkZDbjRBMWUzT2RZMm12d2tvR0N6ZUVUcHpSTWRYUTRYSkNZb281R3ZoWkNzWkhDQmNRdFFscHpjSm0yc1FpUFJGc0ttcldubG9Vb2NBLW1aOEd5WDk0enA4Rl9mVjJsZGc5eGkwSDYzTEE0alVh?oc=5",
-     "published": "2026-12-17T03:32+00:00",
-     "source": "Big News Network.com",
-     "title": "AI bubble, hyperscaler credit risks top market concerns; 56% expect capex cuts: BofA - Big News Network.com"
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41TU45dzZmRF91cm9lQzEyQ2dGb3lqZmxFckpzdndHWGhhWm51eDJmXy1Ra0pNc1ZLYjk3V2tzdkpEa1JjNDFuVVR3WHg1NXI0ajZXc041dnJUczliNXlwMkpNc1lQNGNVQlg5STdSOGVDWG9pM1E?oc=5",
+     "published": "2026-12-17T09:39+00:00",
+     "source": "BigGo Finance",
+     "title": "Morningstar Warns AI Capex Growth to Decelerate Sharply in 2027, Nvidia and Micron in the Crosshairs - BigGo Finance"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPYmhtQXlZRGV5WVdmZ3BYSUMtOXhtdVRuNlRXRDd6a0x5X1FNbnp0VjdNLXVscU5oUGw4WFBGOGl5WTlxcXF3ZXFzOXpzQ1QyS1NSVGhvSHp1S2hhdmpnd3VwZFhrUWhGVF9aSVctWjBOa3V1NUJUWG9hWGZZbFNqS2RmNmFzTFdpY3U1RkpEMVFoSVVSbE1QTDNPcmVxT3lyMHVlMDJHUzEzVjMtRE0tOG1KenljTmVsZkNZOTlvSEVGZHNwaHNuRHFVWXJXcy1IMV85ZU1JNGlGaDhaRVEtUGxwbFVPNTdT?oc=5",
+     "published": "2026-12-17T08:57+00:00",
+     "source": "TradingView",
+     "title": "AMZN, GOOGL, NVDA, MU In Focus: AI Capex Growth To Slow Substantially Next Year, Morningstar Says - TradingView"
     },
     {
      "feed": "Google News: policy",
@@ -31,11 +52,11 @@
      "title": "Tyler Cowen: The \u2018Big AI Policy Mistake\u2019 Is Closer Than Ever - The Free Press"
     },
     {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORW51aTNMT0M5SjlSTk1mMEY0SjJSNVlUNW9GSi1xYmFPY19VY0ZQYjVYLUc1cEJqQ2xoeWxFX1UyalFlalNnMHhqZnluNG1LX0pJd1lIREV2MExOY1pTbVpRY1gxYjJpTHp1NEZDbGJKYmZfeldGSl9tbU1SZ2hSSVFpRG1EeW5Ea3QzSVNfX1ZjSU0yWjVva1hDZXRlSDNhU080NjlqVW8?oc=5",
-     "published": "2026-12-16T22:30+00:00",
-     "source": "Android Central",
-     "title": "Google backtracks on its controversial AI policy for schools - Android Central"
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYVF1Wk1ISDl0bHVaWW9CWWVYdk5PSmNuTGF5MGZsM21Hc0hIZnJWaXJhcUt1Q3duM2x1MERmelBGTWplN2Y1cThHZ2tqci1SNUU3Z19QVVRnRU5rejZfUks2LU5oVGszRXRTWlhEY1ZOSFRtMFRaLVlSWE45dHpuMGt0eE43YVpRNmw0T3NSM2ZVa1EwUDZIQ210eDlUb0N0YkZCZ1gtV3Z2OGZIajhDNXdWVU9mZ0VnUzMybmhRbDVzdw?oc=5",
+     "published": "2026-12-16T23:02+00:00",
+     "source": "www.indiagazette.com",
+     "title": "AI bubble, hyperscaler credit risks top market concerns; 56% expect capex cuts: BofA - www.indiagazette.com"
     },
     {
      "feed": "Google News: chips & capital",
@@ -45,69 +66,55 @@
      "title": "AI Debt Risks Mount: Why Borrowing by Meta, Alphabet, Microsoft and Oracle Worries Investors - TradingKey"
     },
     {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNTBEMTQ1ZUlwdlJCaklTQzJsWlgzN3BRSjdROUhLTThoeHpvWUl2bkhsYk5saEZyQkxTLXBqVm9FNENPREprQ0M2dldpZmZ5TGR5bENYQWh6NDhxNUJPa1VFekdGeTlJQnNscm1LanJpc2t3b1RQSjZYVXhSNXkzTVlPR0tpVjRtTjRjN0s0M1FXbGU4XzA5UFJvd2dHek4tVHZTQThBOTkxWjlXSE1HQTFR?oc=5",
-     "published": "2026-12-16T21:21+00:00",
-     "source": "WRGB",
-     "title": "SUNY trustees approve new AI policy focusing on transparency, regulation of use - WRGB"
-    },
-    {
      "feed": "Google News: chips & capital",
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVkhZOURIZUNUb1I0eHF5MHM0SDdNVW1UeVhJR240bTlObzYzWHZOLU9lclJISWoySWpKNGxDYVNZeGRuOGpadWdBTktDLVFRNU5EQ3pPU0RuTEFWcExDemZreXZSeDhCNjZqVkJUOHZGc2xQVmlXdlFHa0FjbUQwR1FVTVlLbzhXQlVvVUpFQWZ4dEp0X3JUcHV2bEpsbVlURExqRGlydTdNOHdIc0s4?oc=5",
      "published": "2026-12-16T15:19+00:00",
      "source": "Morningstar",
      "title": "AI Investment Nearly Doubled This Year. Investors Are Bracing for a Slowdown in 2027 - Morningstar"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONGFBU2lHb2I5cFVXOV9yLXBvY2pBd3ozLWNVT1hxcVhxVWJFZTk4RVVLajZYU0hmc0ZZTXp4cjJLRFByVm5aVnMxSWZBUENrdGpLM2hibk1oWkozazF4bGNScVV4Y1E5R2w4c0N4WWdKckhuRFRMWmJ2aWROang0YVU5OUpNcGlnTDU1RzF2akoycDhSbEhUZGF2TGs4MVN3TUNZVG1nX3RmQQ?oc=5",
-     "published": "2026-12-16T07:09+00:00",
-     "source": "digitimes",
-     "title": "Costlier AI chips push Keystone Microtech to quadruple capex and court Western clients - digitimes"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB4bE01XzJSbDh6X1NWUzBYc2RQOWJqa0Z3QkNDUWdMVkQyaDVxMUI0azJLMkV6SG0xcUU4?oc=5",
-     "published": "2026-12-15T23:23+00:00",
-     "source": "Howl.Link",
-     "title": "$200B in AI Chips Stranded as Data Center Financing Stalls \u2014 Chip Dispatch - Howl.Link"
     }
    ],
    "labs": [
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdk9XOURvbi1IbWNrSWtnU1ZZNU55bjRTOFRnWEN5ZTBNNjdOV3p3VnJQSzRwejJvYnQ2amluTUM4ZDBadTVocG5YX01kc3M4bXhWalhwWVgyVTFyMFFkLXZEYkxJc0lsYU5DQV9JNU9pUmpQT3pMYW9ZdnpXbXZhVUtiNDcweXV5amVBUmVyOEJhRkZiSXZtT0hFRDktd1pCNjI0?oc=5",
-     "published": "2026-12-17T05:46+00:00",
-     "source": "OrcaRouter",
-     "title": "Google Debuts Gemini Titanium, a Restricted Cyber Model Routed Through Wiz - OrcaRouter"
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUDFqbzNfcldUSG52UzlfMkpJOGk3dzRtRkF3VmQwUkZ3N0tJanVrRDI0MEZQWEtiTUJmQmJJa0tMNm8zRjN4dlRhbXN5dVdlbWZtdFFjTTh4TGVKaDFmRThBMWZNM2VtNmFMb0VCcGVpMC1LRm43bkZseGYtNF85Qg?oc=5",
+     "published": "2026-12-17T12:30+00:00",
+     "source": "Infosecurity Magazine",
+     "title": "Google Unveils Gemini Titanium AI Model for Advanced Cybersecurity Operations - Infosecurity Magazine"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeXhhQjFKVUQ0dGtPcklQWndwLWV6TTRTVTFGbUU2X1lBU1NEd05yRzZTSE9iNC02T3JMUy1XYkdhTXZ5Y0N1UmQwX0F0VmFGc2h1UU1ia2ZMeWp6QTFObFAwU0FsSVFoTEIyMFBkZ2w2QjBjMEtTTG5tMzJ6aGVNSmdaeWt0ajA1S3Jjamo1M2YyZzBmV0xEd0ZyVHhsUjg3Q1JqR3lPMmxGUmMwNkt4ejdOZU56MzQ2U3M3SXk5NFljUWhqRjMw?oc=5",
-     "published": "2026-12-17T03:11+00:00",
-     "source": "Security Boulevard",
-     "title": "Google Debuts Gemini Titanium, a Restricted Cybersecurity AI Model Distributed Through Wiz - Security Boulevard"
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS3BBNXllUkRTaXZKTXo3eFFvN1ZTX2oxZHN6VHVmaFRrTXBEMElkWU94NG02YlpFSzcxMVpoeUZBeFVRekhpbVI4RmF1cFFwUDJKRzc4bndLZU4ydnNuOG5pX1ZhWmIyam5hV3dWR2dRWXV5dGRKVmRDTXQxRjJqaUZTRFF5OFVBTC1rNk5kSHZGZlR6QndxdEZBT1M3Zk1O?oc=5",
+     "published": "2026-12-17T11:09+00:00",
+     "source": "T\u00fcrkiye Today",
+     "title": "Google unveils Gemini Titanium cybersecurity AI model - T\u00fcrkiye Today"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcFFraFZUTHFTM21PeHhKa1lUbFdKb2NfZzAxcE5zbmVxcjY3UkNFS0wtdV9fWGczUEZuRFZ6aEVpN2dITWJfNzk5c3hMTW5Jc2dDLWc4cVd0aXpja3RVUU5wOHRsMjFEeC1MclNhSHVQYlczamVEMHdtdDZZdXhoWHdubEZ5dy1vZEYxYXZwTjdLNHhBaGl1MDZFU1FvWlJLR1d2dmZzZmczd1Fram5kZ0JXcTI0MTBVUkZna2luTFcxVTk4TVRsVkJxV3BpU29ESXBxeVRYd1hETGQ0Q1hRV3ZrLUViT3hRMmc?oc=5",
-     "published": "2026-12-17T02:20+00:00",
-     "source": "NewsCord",
-     "title": "Google Launches Gemini Titanium Cybersecurity Model With Restricted Partner Access: 10 outlets compared - NewsCord"
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYkQxemdWMHlFME1kcUNlYkg4VUd6bHEzUTVQYko5VjZYejBzdWtocER6ZzlBcXo3WEh3Z1dxWFB1VmNpTmlWNklHTzRUamdZRFZONkZ5VHpMMzdSYWFHdUx4SHB2eFJKUG9CUEFjSTByUGk0eUkxa0Q5UEtxOUtiLTloelBKSDg?oc=5",
+     "published": "2026-12-17T11:00+00:00",
+     "source": "National Review",
+     "title": "Anthropic\u2019s AI Regulatory Agenda Threatens Competition and Speech - National Review"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82RUtkY1ZiYkc1aUhsXzJJSWJnTEtmWm9yYXhjdUlRV0U3ZUZjVHQ0MWpNekstT1JfcXZYcllXQktwamg4X3BaVk51bGlONU1qSU56S3RES2pvNjA?oc=5",
-     "published": "2026-12-17T01:19+00:00",
-     "source": "BBC",
-     "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI - BBC"
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWHRnV3czWGl1eTQ4WTRLWktYaFdqZmJRdm9jemVsLW5EZlFCQ1VGNHFmTmxMc1hkbU5YOHVEazZYb08xbVRCQUxLRnlXb2E2MWFqb3pDbHZuRlNJY3dZNnlYeEctQlZrMVhGX2F5NjdybnZRSTlmRXY4bDdQX1FOMS1OdnRsYlRmNEp1Z1oxV3VERS1KN1lLSHlhc1BrS0duVE96dUVkdnlWRTUzdXp3d0NNZWh0d3Jpd01lbU03T0xHUlluVlhUejREOWVIeEZIWEE?oc=5",
+     "published": "2026-12-17T10:52+00:00",
+     "source": "Anadolu Ajans\u0131",
+     "title": "OpenAI says AI model has proved decades-old math conjecture carrying $1 million prize - Anadolu Ajans\u0131"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMzlfSTNYcDhUN3NqY2VidU1pNXpkTjJhR2I5eUdLSFRONXRnWGVfV0ZqckFLenpiaWxDSHlVRDdOOWUxS0RpcGJSRGF3MnEzZWxIT2hTQlNPRW1CX2hPWHlxTldUbnVUM2k3TmZNR1dPYndTbUxXM2dXc2FoOENtNmVXTEJ6MUZrd2RMYS1B?oc=5",
-     "published": "2026-12-17T00:54+00:00",
-     "source": "Tech in Asia",
-     "title": "Google unveils Gemini Titanium AI model for cybersecurity - Tech in Asia"
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNnUtSmVicXY3ZDNLdnQ1SHN5LTBJcjNrYzZienNnbzF1MEtOc0pxYmk1alFlR2kyRmVPdzctRDBLLThVOW1ZTHFSSkxSYmJYUkhtRUxXb3E4c09HZ3VCbnBHVEhSSS1CSVJmZ1BNNHNtVGdjUGtpcE5ZeTVUbHFTRFNuaGJzWUtSRFcycUJYZEVtQnNJWG5RWGludW85QQ?oc=5",
+     "published": "2026-12-17T09:03+00:00",
+     "source": "Technology Org",
+     "title": "Google Launches Gemini Titanium, a Cybersecurity Model for Vetted Partners Only - Technology Org"
+    },
+    {
+     "feed": "OpenAI",
+     "link": "https://openai.com/business/customer-stories/perfectted",
+     "published": "2026-12-17T00:00+00:00",
+     "source": "OpenAI",
+     "title": "PerfectTed is making AI everyone\u2019s advantage"
     },
     {
      "feed": "Google DeepMind",
@@ -150,13 +157,6 @@
      "published": "2026-12-16T00:00+00:00",
      "source": "Hugging Face",
      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere."
-    },
-    {
-     "feed": "Google DeepMind",
-     "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-     "published": "2026-12-15T18:01+00:00",
-     "source": "Google DeepMind",
-     "title": "Lyria 4: Evolving music generation into co-production"
     }
    ]
   },
@@ -170,5 +170,5 @@
    "industry"
   ]
  },
- "fetched_at": "2026-12-17T06:04:51.946992+00:00"
+ "fetched_at": "2026-12-17T13:24:49.900066+00:00"
 }
