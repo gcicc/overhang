@@ -843,6 +843,12 @@
       "model": "gpt-6.3-astra_max",
       "org": "OpenAI",
       "value": 0.9438596491228071
+     },
+     {
+      "date": "2026-12-17",
+      "model": "mistral-5-0-flash_max",
+      "org": "Mistral AI,Nvidia",
+      "value": 0.8210526315789474
      }
     ]
    },
@@ -2978,6 +2984,12 @@
       "model": "gpt-6.3-astra_max",
       "org": "OpenAI",
       "value": 0.9652777777777778
+     },
+     {
+      "date": "2026-12-17",
+      "model": "mistral-5-0-flash_max",
+      "org": "Mistral AI,Nvidia",
+      "value": 0.9362373737373737
      }
     ]
    },
@@ -3492,5 +3504,5 @@
   },
   "source_url": "https://epoch.ai/benchmarks"
  },
- "fetched_at": "2026-12-17T22:14:08.367633+00:00"
+ "fetched_at": "2026-12-19T05:25:52.014619+00:00"
 }
