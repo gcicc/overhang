@@ -4,6 +4,34 @@
    "industry": [
     {
      "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPbTVRTHgxR19vcGpocXd1eHNxcGpjcUFPdS10bnA2OUxIV21YWXhBUzlXcjBUT3NCRnVpUlZxcGJRVzJhVjFwaFVibU1oRUZNWktPbzhySGd4elBIVmV3WEdjSDVXYUd2TXpCWHNzd0ZsZUZ5WXBTaVZsbkN6bkhLRXJibEtYVDh3UG5XQjhMTGktQk1SN0d2a0ZIS25XV1Fqa2Y5ZUhIc0dGTmxQSkVKVzlENmRQeUx3b3k3NEh4VEJudVE2UFZNek5BX3V2OFRyNlBpaXR0d2JScF9aMGEzYTdtNVhMQ2EwLVcxSjRrYkJUdmVxODNYZHFGZkxUaXNLQTBPaFN3c1pJai1jR0ZDZTR1S0VUNmhOVU9LRzZ0cVdYN0RX?oc=5",
+     "published": "2026-12-19T07:48+00:00",
+     "source": "Benzinga",
+     "title": "Kevin O\u2019Leary Warns Excessive AI Regulation Could Hand China an Edge Over US, Defends Sale of Older AI Ch - Benzinga"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxObERWTDR6Y1BsYkVpYUJTUjRqR1lCaS1DTjNzdkp0blZ4cWpkXzh5MmlJZkxDdG1XQXlaWmlyTmRzSDNMYk0zUk5hYVFRZnZDS0xIMVVSUDJRTEZtRG9rdkhObUt0U3hvM0dEalAxb1hza09kZ1dCODcxaHNZd20tcDNYYXVqN2x5NHJhbnlabEhXamNJc0xQeHVsLTRKcGF0SXR3d1picXN2MHRxb0JNLVNVamcxaVlaa2JzNW45Z3BjRVI4MTZhMjVxeHhTTWlac0V4S2diTmtLcmpuRVJUam1aQkxNMFRYeHpSRkQzelEzZGNOT21GR2NSWTU5dzJMcjJ6dE5ZUk45WlN1UWhnWENMVXNqUVQ3SUVMVGpVbHJlVDhKT1NxaEJMNTZXLUU?oc=5",
+     "published": "2026-12-19T07:48+00:00",
+     "source": "TradingView",
+     "title": "Kevin O\u2019Leary Warns Excessive AI Regulation Could Hand China an Edge Over US, Defends Sale of Older AI Chips to Beijing: \u2018I\u2019m Afraid of America Losing...\u2019 - TradingView"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lUnNuQ0kyenIxX1dHYXdYaVJjM19hdUEza0JBemxNanpNSVVUTXJiOTBMT3ROWjlpblpxaEhSV1FzaWlPdXVVR1JTM1RGbVZnUU1ibF9QSVFkUW1RVUZZN2RXX0RyQ1gxMVYtZ3ctb21QUEE1?oc=5",
+     "published": "2026-12-19T07:43+00:00",
+     "source": "Startup Fortune",
+     "title": "AI spending hyperscaler capex 2026 - Startup Fortune"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPYkhMTC1zSjNVYkMySEpLTmlmYm83a2E4YzZvem1DMjI3MFIzTUhwSDNJX1VLbzh3eTZXem52T1BVVmYzOVpNdG9LNXpBcTRsWGlhbUQ0LXBqUUptYVdpQzVHWGxKc3YtOThrbjZuU2xCa0t0c0Z6OTJ4bVV6Umg0S0J1a0JrOXVTbTNNYkZ1cmhfTl9EMWt4anc3THNaZVM1dHBIUS1vanNyTWFjTmVFZFBTaV91bkozVG1kZDgtX2wwUldkUHFXV2VZWC1VZUxOMERGSFUyREhOSDBWMENOUVNrMUZVbmpNOHhUYkZjZnAyeDg?oc=5",
+     "published": "2026-12-18T23:26+00:00",
+     "source": "TIKR.com",
+     "title": "\u201cI\u2019m Taking the Under\u201d on $1.6 Trillion of AI Capex, Says Marathon\u2019s CEO. Nvidia Has the Most to Lose - TIKR.com"
+    },
+    {
+     "feed": "Google News: policy",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVkZXeUh4dl9BdU82NzFmVk9GblRWNms1UDktYi11emh2X1RfUlpMTXdLS0dzQnJyMjhER3Z2TUE1YS1aQ1JJdjBvNlQ1UE5MM3F3T2s3SmxoeTFCSVEtdFhfdTQ5dTZkQi0yZFM1RnZJbGMyT0VNMnRhMnRfTmFuM2RWQnBRQ2hydHZyajBYeXhLdVRLM1ZjTjFHb0NMVmpHUF9kODdJOA?oc=5",
      "published": "2026-12-18T22:04+00:00",
      "source": "BetaKit",
@@ -25,27 +53,6 @@
     },
     {
      "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa3JjUlZnM0k0aDVPNzdCcXU4eHJYbzl1Y0JtUlhsZDRrNzVIUHFfSGtDS3hmeWlqQzhzdDRPMXdfWDRXTnctN0NNaVRJVmJHR3BBb2JRSW1vS1QxTTVURXJYY3ZtUXNtdXRfakE2T2pEcWpMRzRUM0ltcFBPbV9sZGQzamV0S3g2V3c?oc=5",
-     "published": "2026-12-18T21:12+00:00",
-     "source": "Yahoo Finance",
-     "title": "\u201cI\u2019m Taking the Under\u201d on $1.6 Trillion of AI Capex, Says Marathon\u2019s CEO. Nvidia Has the Most to Lose - Yahoo Finance"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTl91SUUtNkJmem94NFdMQUt1QzRjN3lTREw4Yl9EcTZaNk5mSGJlbUw1Q1ptbnhGT1NGYnptZFl6TjIwVVcwcm95WXROZTB2MnEyYW9zOHZmUlhrQmVudnk5SHJsRWVXeWVhcUpVZklocnR2NlUwZjZkSEZ6bTlTQXhxVXk4UTZRc1JWUzl4aUR3S1JuSFZ6eXE0MA?oc=5",
-     "published": "2026-12-18T20:58+00:00",
-     "source": "Marin Independent Journal",
-     "title": "California Voice: Careless AI regulation could hurt state, nation - Marin Independent Journal"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xdmhobWtYUkhfUWllVnpER1FOQXR2Sm0yQklJbzM2TVpwYm5VOUIzSm5ZNkVOVUIxdjRRcGJ5WUtweE5BMlNpMVR2U3FFUEl6N2NPclBJcTI4a2Nmam1TVGk0c2xWcThWR0dCT3FuNTRxMjV2N2I5NQ?oc=5",
-     "published": "2026-12-18T17:42+00:00",
-     "source": "Legis1",
-     "title": "House Judiciary Panel Weighs Federal Artificial Intelligence Rules - Legis1"
-    },
-    {
-     "feed": "Google News: chips & capital",
      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjJZX3JrTEFRT056VEpsb2VmaklPZkhfWVhRcU55d1ZpcHRNbG16LUQ4WDZUZ0RMTi0zNEVQOGtwNG5DUUc0cUVRQ1cyRnZPZzVqb1VuYmRIS1FIZkNPbjdXLXh3S2RnYW1vOGdhTVJ4U09KcTlpSkxXdGg3Q2U4dkx2YmxHemhMVGZVbTVFZHZOMUNCd0laRkFWczAwSW9FVjNxczhOcmF3anJXVDVuTFVxeFlEUGwtRHNpUm1lT1g?oc=5",
      "published": "2026-12-18T12:47+00:00",
      "source": "24/7 Wall St.",
@@ -60,20 +67,34 @@
     },
     {
      "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBNQTBtSkQtRllMMjRsRExvNkxLel9JaWswVW5NS0pqN0FQWURVeEU3SUtMLWxySV9qdlVaVkxoT2pscTZYenptSHF4NnJ3UXdYWFZ6T1pfbTg?oc=5",
-     "published": "2026-12-18T10:10+00:00",
-     "source": "Webull",
-     "title": "3 AI Infrastructure Stocks Retail Investors Are Watching Beyond Nvidia - Webull"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTERGdEstVUc3WkpXOTBMSTFNVUFRMTJwZ0kxcFVOOG5MYjdQSDdvY2ZYMkdFeUNtemhuWmt4VXJ3c0NueVJpWkFQbFAwWm9xSUZwYzNQbGdjSG1CdWV4WFpCcDBxZmZ3cDk1SmdRbG45SHpjRmd3VXJQenRpcGxsMjcySFhKdkJrLXNQendmbWVpQQ?oc=5",
-     "published": "2026-12-17T15:36+00:00",
-     "source": "Yahoo Finance",
-     "title": "If the AI Boom Holds, 2028 Capex Gets \u201cRevised to 2 Trillion,\u201d per Sonu Varghese. Nvidia Needs That Case - Yahoo Finance"
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVHd2WmdxS19oSm1CNkl0S2dqLUM2RXpyREllNVUyckNQYWJkUVdBVFZwaXpoWlhxeTdDajAyZVNTZzFvVmdlekEwU2ZHdUxwNy1fOWNvRWpJQTd1VEw5LVNnWDlnSnZ6ZHlyUGVmMjN6R0RicFo4d09VekVhQnRXbzc2d0FfVmUySEU1MUpSUGtCd3d0TjltMzhGX1ZIcHJJZ1VKTGZUOVJ4cHR5cmdZbW00dEpEb3hPRkRVZXJONjdOV2M?oc=5",
+     "published": "2026-12-18T06:57+00:00",
+     "source": "scanx.trade",
+     "title": "Super Micro Computer Q4 Results: Stock surges 8% on Microsoft AI capex - scanx.trade"
     }
    ],
    "labs": [
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5",
+     "published": "2026-12-19T08:08+00:00",
+     "source": "OpenAI",
+     "title": "Introducing GPT-Live-1.2 with full-duplex video - OpenAI"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVFVHUGdQbTQ0M214TmNzU0FFekYwVlk1M2ctOWZURWVHQ1ZfYV9KcFQ4M3lhLW9pR3BpQ3BsMU03Um80UXJVNFpiVWFYUjdfM1R2NXJ0aUdDYldkLUVXLV9OMnR6TWREd0JOWXBPVTdtNTNlQi1zamhtOUFlUnBpTlAtUjJwQzZPblRfY1UtaDdlWnlmZHh4dWh4MlpNOHZXLXFWdA?oc=5",
+     "published": "2026-12-19T07:52+00:00",
+     "source": "Vocal",
+     "title": "This Small Gemini Model Just Challenged My Idea of What a Powerful AI Should Be - Vocal"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
+     "published": "2026-12-19T05:19+00:00",
+     "source": "Reuters",
+     "title": "Anthropic expands Claude safeguards on AI research - Reuters"
+    },
     {
      "feed": "Google News: labs",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
@@ -83,31 +104,10 @@
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWEtbjFmWHVmNDJvNXk4N0xNd2JZbFJjaUdOa0hkSGEwYWgwTHdLQnE1U3cyaUhHeDJpWlRVX0htMHdlM01iRTZzLThrWHVGX25EVTZnTm85WnB6VFhVSGtLTEtna1owQ2hWTm1lZTRsemhNVVFvc25pWmNoZHlUby1jVDk3aVFtNGlnSTJrcWNrd3l1aUFiR3J4cnlzUTNE?oc=5",
-     "published": "2026-12-19T00:17+00:00",
-     "source": "SiliconANGLE",
-     "title": "Foundation Friday: Google, OpenAI and Meta release new AI models - SiliconANGLE"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUcUxiVlhqSDZiRFUxb3RGdmdYajdFMUxrYjJ0QWg5b0RLWlQ4SDY4V1dXeVZFVndVNnVYdjJNemxWWGxZalFRSUpNN1VHWWUybVptZmwyQUEtTUk5QTJiVFRVbDM?oc=5",
-     "published": "2026-12-18T22:28+00:00",
-     "source": "OpenAI",
-     "title": "From better models to faster inference with Etched - OpenAI"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTV9MLXpCUzBpd05NczBQYTA4X1ZIRW8tT2FaY0JTVkZIUTZ0N2F0RzNfNThBT1VXWk1Ub3F5QWg4TUNMUklqVlFJU3dfZUJuT3MwVUFSYTNGODBXcWREQ2xBcTl4X1FkcFQtOGhtUG5MWEpqMndlOWhxazhSRFVaNHRiV0h0eDBSLXY1emNn?oc=5",
-     "published": "2026-12-18T22:10+00:00",
-     "source": "Gizmodo",
-     "title": "OpenAI\u2019s Latest Model Sees the World Around You, Screams - Gizmodo"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNzNOdlVBZE54NmpIU29JVU9vV3llTUxwcWxHV05QTlNxZEhrU3RzS1hlNFZIVVRqZk1OZjlDY0pqQnZnT1BLRzRNR01vSVRUVm5GWGxmbU9nSjc0WnFuOFAxXzlBLVlERFhrQkRscXR0ZFViZ25MbTMtYUhNTHpVTlJETGhyOU93UGtYVnRxTE4weEhUSHBCd0JHdkhpQUlGLTFsaFZMUl9ZeFRIU0xvalBB?oc=5",
-     "published": "2026-12-18T20:48+00:00",
-     "source": "TechCrunch",
-     "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration. - TechCrunch"
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBGMVYwMFV6SEpXUUdiNGRhZ0liQkp1dVJBdUpBUFAzaHVlRGxKOGppa0MyazVVWnlIbS0yTGgzZkxpLUlLWWN2SVc1a1UzdGdlN2lj?oc=5",
+     "published": "2026-12-19T01:10+00:00",
+     "source": "36Kr",
+     "title": "Gemini Helium Launched: Meet Google's Newest AI Model Just Released - 36Kr"
     },
     {
      "feed": "OpenAI",
@@ -122,13 +122,6 @@
      "published": "2026-12-18T08:00+00:00",
      "source": "OpenAI",
      "title": "How we built Intelligent UI in ChatGPT"
-    },
-    {
-     "feed": "OpenAI",
-     "link": "https://openai.com/index/introducing-gpt-live-1-2",
-     "published": "2026-12-18T08:00+00:00",
-     "source": "OpenAI",
-     "title": "Introducing GPT-Live-1.2 with full-duplex video"
     },
     {
      "feed": "Hugging Face",
@@ -152,6 +145,13 @@
      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens"
     },
     {
+     "feed": "OpenAI",
+     "link": "https://openai.com/index/market-beyond-your-means",
+     "published": "2026-12-18T00:00+00:00",
+     "source": "OpenAI",
+     "title": "Market beyond your means"
+    },
+    {
      "feed": "Hugging Face",
      "link": "https://huggingface.co/blog/qwen4-harness-adapters",
      "published": "2026-12-18T00:00+00:00",
@@ -170,5 +170,5 @@
    "industry"
   ]
  },
- "fetched_at": "2026-12-19T05:25:56.419702+00:00"
+ "fetched_at": "2026-12-19T12:28:27.326127+00:00"
 }
