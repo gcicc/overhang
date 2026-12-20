@@ -12,7 +12,7 @@
     {
      "feed": "Google News: chips & capital",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRnNkNUhOWkd4WjhiUG5XY0xOMlBjSTJ6eHNZSHNiUzdfS2Y4eGlCa1FUNlVtV21EaFFYWEdjcjM0QkpMRnNIOWowQ3M5YXJaWkFmd1FmR1RuTkJEUU1CVzBmeUcxQy10a19OVEJuNC1nQ2dVam9VMzFwZlQ2TzJ2cVFOb0lCQXRIZkJTOGJMaHYzSEtwa3ZUSmRGUlYzN2NzYjdBYjFKTFhWQXN2ajFmVVRGbnk2elNYWXdieU9iUU00M0k?oc=5",
-     "published": "2026-12-19T17:03+00:00",
+     "published": "2026-12-19T17:04+00:00",
      "source": "TIKR.com",
      "title": "AI Capex Is \u201cAbout Half of S&P Earnings Growth in 2026,\u201d per Goldman. Any Capex Cut Hits the Whole Index - TIKR.com"
     },
@@ -76,10 +76,17 @@
    "labs": [
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTXFhMGVjZ0V1ajVQQTBBYUtEU09zS2FjRUpZUm5YYzN1T1RiQm4wVHpydzBEckVuM0ZRRk9SUmM4cEs3VXJnaVRzUGxsVnQzalJKblJrMzcwM21FekxzWXM2cEJmdUtOUVFaMUtHcnJIQ3BFSVlwY1Z4VVB4YWNaODlDaWUzcndkbENfYw?oc=5",
-     "published": "2026-12-19T16:30+00:00",
-     "source": "Engadget",
-     "title": "Google Released Gemini Decision 2 \u2014 Here's What's New And Better Than Before - Engadget"
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPckVVblU0czI0WHZ1TDlibXZuTTF2cEVUWm03RlhfTWpKc0t0Xy1nZWVEWjc4d0JYNzItQnV2eWN5dlpydGthNjZPQzdqV003QUNSUmd5RGNPdVZfVzZ1RjFvVGJZYk91TS05U1QtVTMtbWpVTi1GeFEtY1NQWm92SWhBdmM2SUJxcHJadjB4T3htZl9UTlRKdWVvSjNiNVk2V1lUTWlTMndubS1EYmt3?oc=5",
+     "published": "2026-12-20T03:37+00:00",
+     "source": "Startup Fortune",
+     "title": "OpenAI says its model proved the BSD rank conjecture, and no one has checked it yet - Startup Fortune"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU25qRGVRVTF4UnVEQ3FiR1h4U2NiUmxLNkRyTkdjZ3I1SWhhb3NCTHk2UGQ4WDBSR1VUb28yc3c2VkwxUUhZWGwzTERrb3N1RmpXODhkSi1fanpMQnhPX25LeXI5czhKM3A3MkEyRHBJamNneHY4SUtvZEpGMUlOU3hFbDdOVlFsZEV3X2JycHdOeUpYTzh3a2dtZHhIa1hHb1BLNjVtaWZIaENJZlhsZjZn?oc=5",
+     "published": "2026-12-19T20:05+00:00",
+     "source": "TechCrunch",
+     "title": "Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors? - TechCrunch"
     },
     {
      "feed": "Google News: labs",
@@ -94,13 +101,6 @@
      "published": "2026-12-19T14:24+00:00",
      "source": "Interconnects AI",
      "title": "Anthropic\u2019s guardrails against open science will rapidly increase AI risk - Interconnects AI"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdEF1cmQ2cFlxSlQ4QWdoLUlwNlNtY3MxTzBqSTVCVm4zSlZkQnhCckh5RVJYWDkzVEZwZGtfeUNqcldaODlZN2xUTnlaUDd5aFA0MlN5MXBILWVVVGQ0ODZPQ1c5SzNvOTY1NEE4R2I3dUdSb0FMRnhIUlJEdEVWZmplcU9yTEljTHRPdnNVMW1hUmpJMk5aZk9lekhBdGZjZlhMMEJ2RU5sOUdQN0gxRV9ac1Y?oc=5",
-     "published": "2026-12-19T12:04+00:00",
-     "source": "The Decoder",
-     "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs - The Decoder"
     },
     {
      "feed": "Google News: labs",
@@ -170,5 +170,5 @@
    "industry"
   ]
  },
- "fetched_at": "2026-12-19T21:27:53.913253+00:00"
+ "fetched_at": "2026-12-20T05:16:31.733803+00:00"
 }
