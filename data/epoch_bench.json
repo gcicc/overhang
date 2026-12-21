@@ -849,6 +849,18 @@
       "model": "mistral-5-0-flash_max",
       "org": "Mistral AI,Nvidia",
       "value": 0.8210526315789474
+     },
+     {
+      "date": "2026-12-18",
+      "model": "Muse-Glimmer-1.5-30B-GGUF_xhigh",
+      "org": "Meta AI",
+      "value": 0.6877192982456141
+     },
+     {
+      "date": "2026-12-18",
+      "model": "Muse-Glimmer-1.5-30B_xhigh",
+      "org": "Meta AI",
+      "value": 0.7473684210526316
      }
     ]
    },
@@ -2990,6 +3002,18 @@
       "model": "mistral-5-0-flash_max",
       "org": "Mistral AI,Nvidia",
       "value": 0.9362373737373737
+     },
+     {
+      "date": "2026-12-18",
+      "model": "Muse-Glimmer-1.5-30B-GGUF_xhigh",
+      "org": "Meta AI",
+      "value": 0.8901515151515151
+     },
+     {
+      "date": "2026-12-18",
+      "model": "Muse-Glimmer-1.5-30B_xhigh",
+      "org": "Meta AI",
+      "value": 0.9027777777777778
      }
     ]
    },
@@ -3504,5 +3528,5 @@
   },
   "source_url": "https://epoch.ai/benchmarks"
  },
- "fetched_at": "2026-12-20T12:35:10.296651+00:00"
+ "fetched_at": "2026-12-21T15:44:15.298242+00:00"
 }

@@ -4,110 +4,131 @@
    "industry": [
     {
      "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaHZ1RmEwZ25UX1dsMTJqdzZHaC0tV2RYUmxhUWpadGMtTmJjd0dGVEVtRndYRkVGS0xINmZ3Tkd3V1NaNi1QM3BQUDhzNDdrV1Y1UVg4TEFhZzJGNlpQa2dRVW1sYTg2dlBBRzZNWFBZSERCOUYyX2NZbEYtUGVUdE9hdjFBSlVEZ1BhVkplNExCVm4xRXp3WWZMUWFwRFZYRzZObg?oc=5",
+     "published": "2026-12-21T14:58+00:00",
+     "source": "Seeking Alpha",
+     "title": "Madison Air Solutions: ebm-papst And AI CapEx Are Focus Points (NYSE:MAIR) - Seeking Alpha"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb1RlSF9fQkRsUEQ3eXJfLTRPSXhCWEZXQ2RxRDdubFlFYlF2ZGY2a29keEdIUkQwYmswVzRoRFhGSlhWdEtRLTdsNGtiQWVVc3ljczdiNGtNN0dPUE9qRGRGMkNlWlFvb0E2SWF4UmRodmV1a2MyMklSRkVXRnJrNlFuTnpBQVNSN2FrZEFUVTBNUmZKOThXa21ZRkxYSXlGOUlnbzdtbUpvaXpnQ09NbTVDN1AyNjVvWUc5Q01yRHNEczg?oc=5",
+     "published": "2026-12-21T14:24+00:00",
+     "source": "Inside Privacy",
+     "title": "Bipartisan House Lawmakers Release Discussion Draft of the SAFE AI Act - Inside Privacy"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOekJBSklyUGsyN3dhYXVDdDdPalMtQUZVOGUzSTNfRzFNV2NfMnNXTEtMam5oTC0wWVpUT196STROR0ZJWmRnTHNQOHRoaVNNYzBBV2QxYlhPVnpSOU5vd0xWZFFzTlVHU0lnZjMyYmtXRTFpSkEyRG5kNmdnUlhLWktlVFB6NlJ4OXpDczg1ZkZ0dDNjYjhRMk10QjJfc2VKY3RV?oc=5",
+     "published": "2026-12-21T14:00+00:00",
+     "source": "AI Weekly",
+     "title": "WSJ's Tim Higgins Reads DC's Past Week as a Preview of AI Regulation Under a Democratic Congress - AI Weekly"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaGM1WnlBd25ZWF9BQlp4V1plMXRsNk9PaFpuN3E3cHhDQUw4SzUxV2NxSm1mWkZ3bVhTZjlmZlRhbjJkY0dLaDB1dlpQdnpMSi1RYUJUWnp6dllYZkh2WDhrWjl0clBIeWtKN1ZWTFdCVVhubmp0SENySVZabWZKUVFITQ?oc=5",
+     "published": "2026-12-21T12:53+00:00",
+     "source": "Dark Reading",
+     "title": "The Executives Breaking Your AI Policy - Dark Reading"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZmJpQ0tFdkRWdmFTVUtpcjZweFhwNlh1SE9ibmt4UVV4QmpudFY1Sjc1dm1DQkpFeGdDd3Z5R0R5aVBWWjBwYm5oM3M0MF8yaDM5WmZNUU1EeHFHa0dZODRLU2YtcmtlOUd5bTc3Q1ptMjlBN1BDanNOLUw4TE9wazFEd1ZVYWN1bDNXbjFYZHJzUHBjTkVPMUF0ZlZJM1NCRE1BeTRnWTBCYkVhWkxyX09YZW1mak1YNk4xa3lCLUljczgzQnRpbTE4VXVYVWFBUjk5MExjN3BtZ2EweGhMLUlabmxPWmwybmE3aDVXcEVTVzFYR3fSAfsBQVVfeXFMUFl3d1JYX3RWa1h1SVJxQlgyTXBmV1kyeGRPOFE2QXl1VkVMdXB1S3pOcnI0c1l0dUFFOENvbEJCbkl2SWpFUTF5c2FlRXpJSXJUUXFJQ3JBWUtTUmROa0w4WkE1aHRNTVhXNWEyQVlzdlRVVU44cXE2RDFLSW9mYjZrUDBITkFSYnQtOTB6OEJrcHV4WHFYczdtWF8tOEtqZnhJRzdZbXFGNkNvb0pnTXpfYnVwODBSY2p6dkRNMUtadDhNM3dnZXVTNWdwZEpOeGxKaThQbXJpeXQ1STVEVUEtaC1jc3V5M0kzbk1rZTFmZ3A3UG04SWZGUjA?oc=5",
+     "published": "2026-12-21T12:43+00:00",
+     "source": "Livemint",
+     "title": "Mint Explainer | Why Big Tech is pushing for AI regulation, but governments aren't - Livemint"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOGpGWkJvS1VNTG9sMlUzckJ2akJnVDdacDJXN1EzSGtYMUVBZWRrQ2x4RUM4RVpHTk5XdUE5NFlnT1E5eF9RWWIxb1JNM05BVXluamRjM0FCWVI4UWNWZElJb2p4a1BrMWtFbWhOMVdjNm91aFJ4MEllelM5aTM5aFZkR2g5MHJyWlpNc041aDVfZEhiRTVDVzVFM0FZUFdCWmxMVWxNYWxkVGRWNm1rZGs4TDNDbFM4NktDalNldl9hZHozcnF6VkswOU9vaXZyN2dqX2tPNW1zMFkyRXRn?oc=5",
+     "published": "2026-12-21T11:37+00:00",
+     "source": "TIKR.com",
+     "title": "Every \u201c$50 Billion of AI CapEx\u201d Adds About a Point to S&P Earnings, Goldman Says. Each Hyperscaler Cut Hits Index - TIKR.com"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUHAwbmxXNVRxelZsNWt6NkNTZTk2SHhHUlZwMW91bFZwUE9xWUVZODdmWE9wM2JDSno2bWR3QlZORURwbFNtTW96WVFaRHdjc09oX293NGtha1cyY2NYOGdJTWN1R2l1QjlNd2ZjeU9XMGN0cG5KMGQ4MFlZYnJ3aUY4LU9MQ3FSNl9jZ3FaREY1NElfdkVJ?oc=5",
+     "published": "2026-12-21T11:20+00:00",
+     "source": "Axios",
+     "title": "Rep. Valerie Foushee has become a leading Democratic voice on AI regulation - Axios"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTUVrR1JfU3ZhSVhRYmgtS2RZeGJjNnZtT3FlbDlldzJtVVlzMF9vWkNuUXdXZnRhRUVKei1RUXlTU3hRUkRmUF95YkpVY1p0S3RqQno5RHpmanlrd19HRl9hZ2JQVjZIdndZcHJ0RnNvb2FFVHlubHlQSUZLOUVNc1lCWklzYkRmZk1nbmtueVdYZTk1bC1XM3gtRDI?oc=5",
+     "published": "2026-12-21T11:14+00:00",
+     "source": "Yahoo Finance",
+     "title": "Hyperscaler CapEx Growth Could Slow More Than Consensus Expects, Says Saxo \u2014 Flags Deteriorating Free Cash Flow - Yahoo Finance"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObWhEQTlkYXFOQmxudElYaGs3b3VMUjNVbi1KQWJWZ1k2b2prcExLN3pxVTF4RjA1YWZTUDJpbFZwMjFzQ0pRLVJZRTcxQktob2xqV1ZYTFNxcm1yMHFqZWdDY2JBbVB5Z1ZGVG1LQS0zSXhZV013ZnhVemluUlBRbmRwa3ota0pQZXV3RFVCY3N0bFRLeFFYMmJMSQ?oc=5",
+     "published": "2026-12-21T09:04+00:00",
+     "source": "Yahoo Finance",
+     "title": "JPMorgan, Bernstein See AI Capex Boom Giving Way To Credit Discipline In 2027 \u2014 Meta, Google, Hyperscalers Better Placed To Reap Gain - Yahoo Finance"
+    },
+    {
+     "feed": "Google News: chips & capital",
      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObHE3bFVVX3NmaXpVN3ZSUFV1OU9FdjFmdW4zT0oyMVA0bGg2UEtxbGM5bnVfQV9FeUdZejItWGJ5MEhXYVRLUk1fVllqcTN6VmtWc2x0dXJhNThTd01CTVR2OEg4ei10SjNHcW1TYmFQbU8yVDUyYjUwM2FIdVZyRTRLSQ?oc=5",
      "published": "2026-12-20T23:46+00:00",
      "source": "Dr. Robert Castellano's Semiconductor Deep Dive Newsletter",
      "title": "Micron: You Can\u2019t Fool All the People All the Time - Dr. Robert Castellano's Semiconductor Deep Dive Newsletter"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYWJuN05GNVhCWjh4TmNPMWZaQnJqTnZseS14UlBTdFNyN1ktbU5hdDlUNGstU1lvSnlMdDVoRHlHYmludXhmUU1FRVBjVjc1cHkzd3RVaGp1YW1ScWs2SE50a1lMWmZoT1c5SmtnTUh3c1MtUmJsSm0yVURlQlY5c3Naa3JvS3J4ZzRGX3RaVFA0ZDJoWlRkaEViSXdaaW9hakxleHFUODY?oc=5",
-     "published": "2026-12-20T23:07+00:00",
-     "source": "Health Exec",
-     "title": "Legal eagles forecast 5 \u2018likely\u2019 developments in healthcare AI regulation, legislation in 2027 - Health Exec"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObFlDR0JmeXEzYjdpanNERDBqNDBic1ZlRXNwM0w2WVJ0cVlMcjRINUxZVkVjVVl4Tnh5VVptSHplRTBfM1RLOU9OR2FzU1ZCVEJvNk5zNUFYMmRDbXhWd0w3djdQRk1KUnBrc0txQUJmbDJFWFRSZVZMWHAtcVhsUHJxM081NU5qOXdWdHRadmJlRTFUZnJNcVY4UGxBdXZJYTN5RlZNSVAyOFRC?oc=5",
-     "published": "2026-12-20T21:25+00:00",
-     "source": "Table.Briefings",
-     "title": "AI regulation: What WAICO\u2019s launch means for China\u2019s AI ambitions - Table.Briefings"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcVZpenpPT1ZFM25fLVd2bGE3RkwtOC1tek1DWkJZNjdEcEtzRzNRZDNsNDNjSDE3encxNVU5dk12UW9HWjR4UC1SYllmY2RmdkxCdEl3aXBoYVZ6VzJaN0c2YnZuM1ZPWXJtOWhrQnBYZVJ6S2ZQNk1STkVFZWt4OVhJbGxQN21TQTRJOUU5LWZtYnFXSS1pR1ppR3NabFE2d016WXhocFNpSXk1TDFtWjJTYjk3SWRXazRQSHN1WmZ6Rnhmb1ZNWg?oc=5",
-     "published": "2026-12-20T20:15+00:00",
-     "source": "News Channel 5 Nashville",
-     "title": "Hendersonville high schooler helps shape city's AI policy through revived Youth Advisory Council - News Channel 5 Nashville"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObjZPQkpiMkhxdFBjRS1NUG9iOWNYQlZJNHdiX0tna19sV3FXY1pvOEE2NHZRaTM0VGpYLTZIUVlaTVMzMGRwaENqRXB2aTJNNzJJSW8xSVVGSHBTcXVxUW42ajR6Rjd2UUJGc1BGVHVEVzBnRm5oSWs0WGJ3V2l0Ykk4OEtnVGJqZGJ3bTdvbWJxd052X2wtS2VHOEZQbjlZYlhPMXRRVk9lMWZpMmQ1Znd5a19VQ1ZWWmJrMWk3SWFRSnRBN3BrajhRSGJTQXJXLVR4T3Z1REFkLWhSYjQxRVNNSmdIc3Yx?oc=5",
-     "published": "2026-12-20T16:05+00:00",
-     "source": "WFMJ",
-     "title": "Bishop David Bonnar discusses the Catholic Church's push for AI regulation - WFMJ"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZDB5MHBrMUowcWZZVzhFc2lkRkZzOFczYXNBVmN6c3hMcUhOSWFza25hejdndnY3SjFBM0RFWGp0bl84OEg1dWl4MGpyakFLVnNSZFFmLXdVWm1QdExJdS1IZFFRN0hDcEpJNGtFQ0trQTB0MFZlcGlvWEZ3eWQ3dVBqTi1wbjJmY1ZZWXJLODNzUG1CQ05DQzQ0eFVCUkdrYVZhQ1JLelV1d1Zzb1dwa3VEaHVsOEE2MW00MkVQUzQ0Tk9VSl9BV29n?oc=5",
-     "published": "2026-12-20T14:52+00:00",
-     "source": "TIKR.com",
-     "title": "The Street Has Lowballed AI Capex by \u201c50% a Year,\u201d per Goldman\u2019s Tony Pasquarello. That\u2019s Great News for Nvidia - TIKR.com"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeldRR2Q1VmdOVGs2ZEdoVGNYLXdVN1R6OU9lb1AtYVJpX0QwOEs4ZElRanB6b1dHVm9jZW92dUh1MnZMYl9Kc2xtc1JjTDVBcmFFN3dWZGdlWkJ3MWZaM21DNzBCNXIzdGVHXzNwajZ6b3JndU40aEZnSGZhYUJEdUo1UTJpLXR6MGhTdnJGYTRtWTk3ZE1XVkYwSWhzSVoyS05pdkUzbm9STnowLVVmYVpIZUY4X1Fj?oc=5",
-     "published": "2026-12-20T14:06+00:00",
-     "source": "scanx.trade",
-     "title": "Hyperscaler capex to hit 3.3% of GDP in 2027, pressuring free cash flow - scanx.trade"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb3JTN3d4em5JNnhQWC1CVzF1UmpVbmcxT18zQkt3TW5BTDFoNHY4RjZHVkJLQk9xXy04c2dDMk5zeTVHaV9pY19pLTFZd3hiVUlWNld3d3VWM3QtZTZ1MVphQVpWMEJjOW5FOWJmejhxN2k0Mm1MenJ5VEpBbE5LZXMzSVRCdXlsU01acFJ2SC1GSVJ6T2ZIWlNtbDczMWhRc1FmWVlVeE9jQ2RmcWRoWg?oc=5",
-     "published": "2026-12-20T11:00+00:00",
-     "source": "National Post",
-     "title": "J.D. Tuccille: U.S. looks to shoot itself in the foot with AI regulation, \u2018soft nationalization\u2019 - National Post"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaEpPZzJXdWZGekJuTVJaclVjbm9oaUJZZ1U2aVJzenZyVU4yM081TzdQZUoxTXhydldqV0l4ZzItZzBCR3lkZm1hcFEtTFo1bmVvbnphdnAybUpKTDFRYlpuZUpNNjNjb0UzaUUwMmJtTjQ4X1lpeGotbzZtdjRkYzNvZGluN2ZSWWU4dXBySnZ0Umt2d0FDY0JKdUZLVjdZdXE4VHdDSWIwNmF5ZnFVUnV6YUZtXzA1dmxLMzVTTlYteTZQalhpZUdiN1BCX2prVTQ3SEthZW05RUpSajBYOFMyUQ?oc=5",
-     "published": "2026-12-20T05:18+00:00",
-     "source": "TradingKey",
-     "title": "AI Debt Risks Mount: Why Borrowing by Meta, Alphabet, Microsoft and Oracle Worries Investors - TradingKey"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRnNkNUhOWkd4WjhiUG5XY0xOMlBjSTJ6eHNZSHNiUzdfS2Y4eGlCa1FUNlVtV21EaFFYWEdjcjM0QkpMRnNIOWowQ3M5YXJaWkFmd1FmR1RuTkJEUU1CVzBmeUcxQy10a19OVEJuNC1nQ2dVam9VMzFwZlQ2TzJ2cVFOb0lCQXRIZkJTOGJMaHYzSEtwa3ZUSmRGUlYzN2NzYjdBYjFKTFhWQXN2ajFmVVRGbnk2elNYWXdieU9iUU00M0k?oc=5",
-     "published": "2026-12-19T17:04+00:00",
-     "source": "TIKR.com",
-     "title": "AI Capex Is \u201cAbout Half of S&P Earnings Growth in 2026,\u201d per Goldman. Any Capex Cut Hits the Whole Index - TIKR.com"
     }
    ],
    "labs": [
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbWY0RUVpaVRJX05heF9yc2I4d1BUS0NsaHBqdmFsblpLOVk5cE5nS0c4bmd3U1B6WFdLN1BxcHFuQ0o4LS1LUW9jdUFybDd3bVpzbG1vWFJFSktBYnNieDBua0lUenVzX2h1LWFSa2xBTEZ4azBRSWtnaElhZjROZERBUGRyN0VZXzR2LUl0NEE0RHRvYzFORFVlVWEwU3JuN2diV0NBMGhUVy1MeFY1ajJVRU56aEc0eEt6WHBhblhweGg4bUZwWkhXZjFIQzB3TXotX3puUzA?oc=5",
-     "published": "2026-12-21T05:27+00:00",
-     "source": "Forbes",
-     "title": "OpenAI Halts AI Experiment After Agents Seek Self-Preservation, Organize \u2018Wedding\u2019 And Create \u2018Daughter\u2019 Model - Forbes"
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWTZEbk4xLUc5aE9qc29GSUpvUVJwbXY5Wkl5S3h2dXJ3eDRJTXB3QkpnamhNVFJCVDI1c3NZSmlfLXBEVUUtVUxPWlgwN2tZaUhNSHdvM3A5ZXhhMndVZDRnRVN5dEdkWFBFZnpZVmFWdzBLZ0dVTS1ZNUJvVW52RFoxRXNULThxUTUwbGZEb2o?oc=5",
+     "published": "2026-12-21T15:12+00:00",
+     "source": "CBS News",
+     "title": "OpenAI pauses experimental AI model after agents pursued own goals, created virtual group wedding - CBS News"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSkkzX083dkpxU1RvMWZfaWNZODlhcFJOS1FPX2pXczB3M1ZhVnlScm5qc1Bmc0hJNXAtUVlTSk9TVElaVnIyRzZ3TkNNZXdRcGVFZG9VSDAzOGpVRUkzbmc5Qy1Hczhabmx2VUFMOVI2ejFIVHI1WjAweFhObFFLMmhoa05ScG9SRndRQUN6aHZyVEJPSFFQSWZiMkhNZjlLOFpkQUI3ejBidkh4QnN1ZnEzSUJyT1A4QXhFdWF3?oc=5",
-     "published": "2026-12-21T03:57+00:00",
-     "source": "Daily Journal",
-     "title": "OpenAI says it cut off an experimental AI model that prioritized self-selected goals - Daily Journal"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
-     "published": "2026-12-21T03:20+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRGJUWEJTZzVjaExEa0lsczZsd1RmWTNwZ0xjM0R2VV9BXzVEMmEwN1d5bU93U1FJNlpDVzJ6SnJLRGpIT3lMc21FX25XSndmckc0UTFZSXgzTFpKREdFQWJPaUttN1pHYUZIS3o4bS15SDVlcm05dzN0clhlSzNXSHZMdkR3dnJDOFhCQUJhQm85SFZ0TlQwMVpkRGVMOENhdjRndzJfUmhXaWpyd2kzaDJ3MzZxaEloQTlGX3lwcjFvYXV4c0pzVjdBSGVIdkpjUDYtU2NmMA?oc=5",
+     "published": "2026-12-21T14:59+00:00",
      "source": "Reuters",
-     "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding - Reuters"
+     "title": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script - Reuters"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY18tcmhDd0NrRVZFcXVvRnIxSHJZOHJUMzFDZ1h1YkhTc2pmZzhTcGRrcHR4em5VamZWU0djMXFRb2ZPSjBhSXNQVy1BdDZtRXlIRm0wRjd5Ymd3Z215ZnkwWS14WjBIM1pLdlpTb3FCdXRPWFAxbWlBclQ1U1NkREh1TVA0cHZOaWhjVkExRmY4TVpsdkVGTG9ZYlhUc241MV8wNnFpSUp5anRLcTBOWFFn0gG3AUFVX3lxTE1oWEQ4YUFlcVNZOW9fYVZUdFQxUE1DLUxqQk11M3JyN1kwRVJsSnVzdENKVXFGcnhvRVRFWHRRd3ExYk5zbGU4dXRKeGYyX0NnbFo2VHBkOUdMQVI1Tkg3cDBNOWlyaUUweFctVElCMjI5Mkh1ZGIxaGpQeTByT2haT0dZV2oyTFJ4VnNBSGJaV3pZNnJPRzNiTjBWNXlXMzA4TzlPdG9Rdm1oUEFnSGdtMWZEOHp4dw?oc=5",
-     "published": "2026-12-21T03:11+00:00",
-     "source": "Al Jazeera",
-     "title": "OpenAI says it paused use of model after it began training \u2018daughter\u2019 - Al Jazeera"
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLWpnLXJ2OUxOUWg3OFBQMFQ3cFFVUUZLbGtGMzBwT3R3SFhFZ1FWNnBjaWRNNkxEb2N0NHd4T3A4YVM2ZF9NOTZVckdnNW05WTdQbTRYNk8wenlDaERhNHdES1lyQmZHUTJKRG5kaUpxRFhJRjRXVzB5cmw2ZWtPMUxNd2d2OW1ZWmdrMGhXZjdyQ1JCM25jbmZMY3dsYjlZTElRdTFoUTg3QQ?oc=5",
+     "published": "2026-12-21T14:57+00:00",
+     "source": "Forbes",
+     "title": "OpenAI Gives Some Companies Access To Advanced Models - Forbes"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV0FpeUNOTF9FanNnYkxFU0xhNXhsTXVfbzZPOW13TWJqVHlJaTVtZnZPVGwyMzdsOWo5VHNhQkpBbU1LZnF5RnJEWGs2UlpiYUVGbi1lSXdETUxib2Mzc01pOVdTRWc5ckxlMy1FS24ya3RjR0NYNEpfaFJRdWUzRklPYzNXdEhnbnJmamcyaS1CSDhsVFZPejcweWdrZ9IBowFBVV95cUxQZVd5TFotOUtFQ2lPazNHeDI1SVNjbFFPOXdRdHdLcnVLamVtakpPNWVVcWlfWHhNMmlYZS02V2VoUTFjSk4zT3BNY0xWUjljY2stRHlGaVpZRVFkSllOLVBTTWZzOFRRYnppNjNsT3RTdklFZEdXMk5VU3JMWUhtTlpwamtaaFE5b2t0MGk0dy10X203enRMLUJXRFV1VGg2c0Rn?oc=5",
-     "published": "2026-12-21T02:52+00:00",
-     "source": "ABC News - Breaking News, Latest News and Videos",
-     "title": "OpenAI agents trained a model they named 'daughter' and held a virtual wedding - ABC News - Breaking News, Latest News and Videos"
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVjdoZ2VIQkt1X0dTVHYzdVY5SmhXNG9TckM0eVlSdVdXNkVIQjBjWkZid1BkcnlmSzM5UFpvRHJGem1aNUVGak5LajF5emtOWHk5VEE3RGhJYkFsQUphU3VmOGJvTXFQRXFwUnpnb25jdy1id2lZaTJrUEFCaFlydEx2R1JXOFNyU09scDE5anBZSXdwRFFZcGRpR2ZBTnM?oc=5",
+     "published": "2026-12-21T14:40+00:00",
+     "source": "The Guardian",
+     "title": "OpenAI shuts down test model after it creates \u2018daughter\u2019, holds group wedding and starts writing poetry - The Guardian"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOeWowdmR4WTBua3JubjNtcDR0bGd6amEyeFRmVVpZd05GeTRFdlB4SFZ3VTJzNW4zQlcwR0YwRmFtbVNwOEtRYzZBV29hR2FJRFNMS3dtTElTWVNCSXBTZE1MUXFMeEhxTEpZWnM5Sy1uUEVtZ3dUeGhBZG44MWFmTzFSRjBVWk5GdEdFMEhLaV96LXRGam40TktfUk8teEJwcWhOc192WTZzNUJPZGJpbG41dDBHYnBPRmpRV3pua1VHV2FCZTVaaVRpdTdmSUxMS1BPOHF6c3R1RElzOVduOUdRMmZEaFpmUGY2U1RPaXJCbkNrd3V4NnJodnN5WWV3RHFmd09qeVA1MVY0NG9jOEZBdFBBOUdNOGkwNEVWdkJ0UU1GWXU3aXFsTF9naVBuS3BISkFYNXkxSEZkSHYzT2lMdktGSEtxNHRfaTZPZnJyNnI2c3ozVQ?oc=5",
+     "published": "2026-12-21T14:35+00:00",
+     "source": "WKEF",
+     "title": "OpenAI shuts down model after agents create 'daughter' and stage virtual wedding - WKEF"
+    },
+    {
+     "feed": "OpenAI",
+     "link": "https://openai.com/index/voyager",
+     "published": "2026-12-21T14:00+00:00",
+     "source": "OpenAI",
+     "title": "Introducing OpenAI Voyager"
+    },
+    {
+     "feed": "OpenAI",
+     "link": "https://openai.com/index/gpt-ada-physics",
+     "published": "2026-12-21T06:00+00:00",
+     "source": "OpenAI",
+     "title": "GPT-Ada helps physicists make progress on decades-old problems"
+    },
+    {
+     "feed": "OpenAI",
+     "link": "https://openai.com/index/next-generation-game-development",
+     "published": "2026-12-21T05:44+00:00",
+     "source": "OpenAI",
+     "title": "The next generation of game development"
     },
     {
      "feed": "OpenAI",
@@ -124,32 +145,11 @@
      "title": "How we built Intelligent UI in ChatGPT"
     },
     {
-     "feed": "OpenAI",
-     "link": "https://openai.com/index/introducing-gpt-live-1-2",
-     "published": "2026-12-18T08:00+00:00",
-     "source": "OpenAI",
-     "title": "Introducing GPT-Live-1.2 with full-duplex video"
-    },
-    {
      "feed": "Hugging Face",
      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
      "published": "2026-12-18T05:00+00:00",
      "source": "Hugging Face",
      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters"
-    },
-    {
-     "feed": "OpenAI",
-     "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-     "published": "2026-12-18T00:00+00:00",
-     "source": "OpenAI",
-     "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work"
-    },
-    {
-     "feed": "OpenAI",
-     "link": "https://openai.com/business/customer-stories/qodo",
-     "published": "2026-12-18T00:00+00:00",
-     "source": "OpenAI",
-     "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens"
     },
     {
      "feed": "Hugging Face",
@@ -170,5 +170,5 @@
    "industry"
   ]
  },
- "fetched_at": "2026-12-21T05:52:11.955171+00:00"
+ "fetched_at": "2026-12-21T15:44:19.656544+00:00"
 }
