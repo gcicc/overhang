@@ -1,6 +1,6 @@
 {
  "data": {
-  "checked_at": "2026-12-13T21:57:20+00:00",
+  "checked_at": "2026-12-21T05:53:43+00:00",
   "results": {
    "cu01": {
     "detail": "",
@@ -88,7 +88,7 @@
    },
    "cu22": {
     "detail": "",
-    "status": "verbatim"
+    "status": "not_found"
    },
    "cu23": {
     "detail": "",
@@ -96,7 +96,7 @@
    },
    "cu24": {
     "detail": "",
-    "status": "verbatim"
+    "status": "not_found"
    },
    "def01": {
     "detail": "",
@@ -227,8 +227,8 @@
     "status": "verbatim"
    },
    "h06": {
-    "detail": "ConnectTimeout",
-    "status": "fetch_failed"
+    "detail": "",
+    "status": "verbatim"
    },
    "h07": {
     "detail": "",
@@ -304,11 +304,11 @@
    },
    "up02": {
     "detail": "",
-    "status": "verbatim"
+    "status": "not_found"
    },
    "up03": {
     "detail": "",
-    "status": "verbatim"
+    "status": "not_found"
    },
    "up04": {
     "detail": "",
@@ -328,5 +328,5 @@
    }
   }
  },
- "fetched_at": "2026-12-13T21:57:20.812685+00:00"
+ "fetched_at": "2026-12-21T05:53:43.100454+00:00"
 }

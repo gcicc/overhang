@@ -3836,12 +3836,26 @@
     "org": "Thinking Machines",
     "sector": "industry",
     "value": 2.13418e+23
+   },
+   {
+    "date": "2026-12-17",
+    "model": "Mistral 5 Nano Preview",
+    "org": "Mistral AI,Nvidia",
+    "sector": "industry",
+    "value": 8.44e+23
+   },
+   {
+    "date": "2026-12-17",
+    "model": "Mistral 5 Flash Preview",
+    "org": "Mistral AI,Nvidia",
+    "sector": "industry",
+    "value": 4.34e+24
    }
   ],
-  "rows_total": 1104,
-  "rows_without_compute": 556,
+  "rows_total": 1119,
+  "rows_without_compute": 569,
   "source_url": "https://epoch.ai/data/notable-ai-models",
   "unit": "FLOP"
  },
- "fetched_at": "2026-12-13T21:54:48.329681+00:00"
+ "fetched_at": "2026-12-21T05:52:09.283390+00:00"
 }

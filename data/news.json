@@ -3,6 +3,34 @@
   "columns": {
    "industry": [
     {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObHE3bFVVX3NmaXpVN3ZSUFV1OU9FdjFmdW4zT0oyMVA0bGg2UEtxbGM5bnVfQV9FeUdZejItWGJ5MEhXYVRLUk1fVllqcTN6VmtWc2x0dXJhNThTd01CTVR2OEg4ei10SjNHcW1TYmFQbU8yVDUyYjUwM2FIdVZyRTRLSQ?oc=5",
+     "published": "2026-12-20T23:46+00:00",
+     "source": "Dr. Robert Castellano's Semiconductor Deep Dive Newsletter",
+     "title": "Micron: You Can\u2019t Fool All the People All the Time - Dr. Robert Castellano's Semiconductor Deep Dive Newsletter"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYWJuN05GNVhCWjh4TmNPMWZaQnJqTnZseS14UlBTdFNyN1ktbU5hdDlUNGstU1lvSnlMdDVoRHlHYmludXhmUU1FRVBjVjc1cHkzd3RVaGp1YW1ScWs2SE50a1lMWmZoT1c5SmtnTUh3c1MtUmJsSm0yVURlQlY5c3Naa3JvS3J4ZzRGX3RaVFA0ZDJoWlRkaEViSXdaaW9hakxleHFUODY?oc=5",
+     "published": "2026-12-20T23:07+00:00",
+     "source": "Health Exec",
+     "title": "Legal eagles forecast 5 \u2018likely\u2019 developments in healthcare AI regulation, legislation in 2027 - Health Exec"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObFlDR0JmeXEzYjdpanNERDBqNDBic1ZlRXNwM0w2WVJ0cVlMcjRINUxZVkVjVVl4Tnh5VVptSHplRTBfM1RLOU9OR2FzU1ZCVEJvNk5zNUFYMmRDbXhWd0w3djdQRk1KUnBrc0txQUJmbDJFWFRSZVZMWHAtcVhsUHJxM081NU5qOXdWdHRadmJlRTFUZnJNcVY4UGxBdXZJYTN5RlZNSVAyOFRC?oc=5",
+     "published": "2026-12-20T21:25+00:00",
+     "source": "Table.Briefings",
+     "title": "AI regulation: What WAICO\u2019s launch means for China\u2019s AI ambitions - Table.Briefings"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcVZpenpPT1ZFM25fLVd2bGE3RkwtOC1tek1DWkJZNjdEcEtzRzNRZDNsNDNjSDE3encxNVU5dk12UW9HWjR4UC1SYllmY2RmdkxCdEl3aXBoYVZ6VzJaN0c2YnZuM1ZPWXJtOWhrQnBYZVJ6S2ZQNk1STkVFZWt4OVhJbGxQN21TQTRJOUU5LWZtYnFXSS1pR1ppR3NabFE2d016WXhocFNpSXk1TDFtWjJTYjk3SWRXazRQSHN1WmZ6Rnhmb1ZNWg?oc=5",
+     "published": "2026-12-20T20:15+00:00",
+     "source": "News Channel 5 Nashville",
+     "title": "Hendersonville high schooler helps shape city's AI policy through revived Youth Advisory Council - News Channel 5 Nashville"
+    },
+    {
      "feed": "Google News: policy",
      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObjZPQkpiMkhxdFBjRS1NUG9iOWNYQlZJNHdiX0tna19sV3FXY1pvOEE2NHZRaTM0VGpYLTZIUVlaTVMzMGRwaENqRXB2aTJNNzJJSW8xSVVGSHBTcXVxUW42ajR6Rjd2UUJGc1BGVHVEVzBnRm5oSWs0WGJ3V2l0Ykk4OEtnVGJqZGJ3bTdvbWJxd052X2wtS2VHOEZQbjlZYlhPMXRRVk9lMWZpMmQ1Znd5a19VQ1ZWWmJrMWk3SWFRSnRBN3BrajhRSGJTQXJXLVR4T3Z1REFkLWhSYjQxRVNNSmdIc3Yx?oc=5",
      "published": "2026-12-20T16:05+00:00",
@@ -39,75 +67,47 @@
     },
     {
      "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMDV2VFpvS205NzRlQ0t5Snd2Y3lMenFicUNwQlYyRF9HYWpyZ2Z4N3QxX2tVZWk5OEVIZnN0M2tYU0U4LWxMSkZsdThlWlZRYTE2NDVYQm9XRVhma2lSYjluaHpEWi1XRmdaVDhxQ3F6aXp1ZHJVc2Vta25lTW9uNkxYVmNqMFZkVUM3bU1pNm9ZSHVrRWd0R1VaUWhaa29lWHVUOXdmLV9wZ1JWNWl4a2doZjVYN1pteUZpLTl0RTU?oc=5",
-     "published": "2026-12-19T19:22+00:00",
-     "source": "TradingKey",
-     "title": "Google Stock Forecast: TPU Growth Strengthens Alphabet\u2019s Challenge to Nvidia - TradingKey"
-    },
-    {
-     "feed": "Google News: chips & capital",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRnNkNUhOWkd4WjhiUG5XY0xOMlBjSTJ6eHNZSHNiUzdfS2Y4eGlCa1FUNlVtV21EaFFYWEdjcjM0QkpMRnNIOWowQ3M5YXJaWkFmd1FmR1RuTkJEUU1CVzBmeUcxQy10a19OVEJuNC1nQ2dVam9VMzFwZlQ2TzJ2cVFOb0lCQXRIZkJTOGJMaHYzSEtwa3ZUSmRGUlYzN2NzYjdBYjFKTFhWQXN2ajFmVVRGbnk2elNYWXdieU9iUU00M0k?oc=5",
      "published": "2026-12-19T17:04+00:00",
      "source": "TIKR.com",
      "title": "AI Capex Is \u201cAbout Half of S&P Earnings Growth in 2026,\u201d per Goldman. Any Capex Cut Hits the Whole Index - TIKR.com"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TdGVFY2l3Yml4MHU1d1VmMlN0UXZKX0Y1R2xxQWZuMXpCaDBiUTB4SzdHWmRyWU5LdEJOU3hoRlp3WjNSQWRsLVlhUEFXckhPblRRNWVqY1NkQXA3YlpDTUFjY21qaXlVdzVrYUhHUmJGRTNBa2Nz?oc=5",
-     "published": "2026-12-19T15:00+00:00",
-     "source": "WSJ",
-     "title": "We\u2019re Finally Seeing a Desire for National AI Regulation - WSJ"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPbTVRTHgxR19vcGpocXd1eHNxcGpjcUFPdS10bnA2OUxIV21YWXhBUzlXcjBUT3NCRnVpUlZxcGJRVzJhVjFwaFVibU1oRUZNWktPbzhySGd4elBIVmV3WEdjSDVXYUd2TXpCWHNzd0ZsZUZ5WXBTaVZsbkN6bkhLRXJibEtYVDh3UG5XQjhMTGktQk1SN0d2a0ZIS25XV1Fqa2Y5ZUhIc0dGTmxQSkVKVzlENmRQeUx3b3k3NEh4VEJudVE2UFZNek5BX3V2OFRyNlBpaXR0d2JScF9aMGEzYTdtNVhMQ2EwLVcxSjRrYkJUdmVxODNYZHFGZkxUaXNLQTBPaFN3c1pJai1jR0ZDZTR1S0VUNmhOVU9LRzZ0cVdYN0RX?oc=5",
-     "published": "2026-12-19T07:48+00:00",
-     "source": "Benzinga",
-     "title": "Kevin O\u2019Leary Warns Excessive AI Regulation Could Hand China an Edge Over US, Defends Sale of Older AI Ch - Benzinga"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxObERWTDR6Y1BsYkVpYUJTUjRqR1lCaS1DTjNzdkp0blZ4cWpkXzh5MmlJZkxDdG1XQXlaWmlyTmRzSDNMYk0zUk5hYVFRZnZDS0xIMVVSUDJRTEZtRG9rdkhObUt0U3hvM0dEalAxb1hza09kZ1dCODcxaHNZd20tcDNYYXVqN2x5NHJhbnlabEhXamNJc0xQeHVsLTRKcGF0SXR3d1picXN2MHRxb0JNLVNVamcxaVlaa2JzNW45Z3BjRVI4MTZhMjVxeHhTTWlac0V4S2diTmtLcmpuRVJUam1aQkxNMFRYeHpSRkQzelEzZGNOT21GR2NSWTU5dzJMcjJ6dE5ZUk45WlN1UWhnWENMVXNqUVQ3SUVMVGpVbHJlVDhKT1NxaEJMNTZXLUU?oc=5",
-     "published": "2026-12-19T07:48+00:00",
-     "source": "TradingView",
-     "title": "Kevin O\u2019Leary Warns Excessive AI Regulation Could Hand China an Edge Over US, Defends Sale of Older AI Chips to Beijing: \u2018I\u2019m Afraid of America Losing...\u2019 - TradingView"
     }
    ],
    "labs": [
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FLWxFX1paa0gxRnU5RGNtT1hvMUJhc29sdnItU3k0OUNuZFNVUElZVWNZV0lobWhQQW0yY1Rwc2h2Z2JKV212d21ac2lrTHE0c0ZiUk1rQXVXTVhRNmlvdEhZaFphWGPSAWxBVV95cUxNOEJIWXg3RkR5TkVQREkxc3BQWFliTzEwVFpUZ1lMZkEzdlBVWks1UkkyY1R5TUJGcUFKejJIUlBMUlpwRXhNRTR4QVBTTmJTSWdVa2JMdTc3d01SbHI0Wk8xM1BfMnVlcUowRXM?oc=5",
-     "published": "2026-12-20T18:14+00:00",
-     "source": "CNBC",
-     "title": "Anthropic to block Claude from being used to pretrain new AI models - CNBC"
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbWY0RUVpaVRJX05heF9yc2I4d1BUS0NsaHBqdmFsblpLOVk5cE5nS0c4bmd3U1B6WFdLN1BxcHFuQ0o4LS1LUW9jdUFybDd3bVpzbG1vWFJFSktBYnNieDBua0lUenVzX2h1LWFSa2xBTEZ4azBRSWtnaElhZjROZERBUGRyN0VZXzR2LUl0NEE0RHRvYzFORFVlVWEwU3JuN2diV0NBMGhUVy1MeFY1ajJVRU56aEc0eEt6WHBhblhweGg4bUZwWkhXZjFIQzB3TXotX3puUzA?oc=5",
+     "published": "2026-12-21T05:27+00:00",
+     "source": "Forbes",
+     "title": "OpenAI Halts AI Experiment After Agents Seek Self-Preservation, Organize \u2018Wedding\u2019 And Create \u2018Daughter\u2019 Model - Forbes"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPckVVblU0czI0WHZ1TDlibXZuTTF2cEVUWm03RlhfTWpKc0t0Xy1nZWVEWjc4d0JYNzItQnV2eWN5dlpydGthNjZPQzdqV003QUNSUmd5RGNPdVZfVzZ1RjFvVGJZYk91TS05U1QtVTMtbWpVTi1GeFEtY1NQWm92SWhBdmM2SUJxcHJadjB4T3htZl9UTlRKdWVvSjNiNVk2V1lUTWlTMndubS1EYmt3?oc=5",
-     "published": "2026-12-20T03:37+00:00",
-     "source": "Startup Fortune",
-     "title": "OpenAI says its model proved the BSD rank conjecture, and no one has checked it yet - Startup Fortune"
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSkkzX083dkpxU1RvMWZfaWNZODlhcFJOS1FPX2pXczB3M1ZhVnlScm5qc1Bmc0hJNXAtUVlTSk9TVElaVnIyRzZ3TkNNZXdRcGVFZG9VSDAzOGpVRUkzbmc5Qy1Hczhabmx2VUFMOVI2ejFIVHI1WjAweFhObFFLMmhoa05ScG9SRndRQUN6aHZyVEJPSFFQSWZiMkhNZjlLOFpkQUI3ejBidkh4QnN1ZnEzSUJyT1A4QXhFdWF3?oc=5",
+     "published": "2026-12-21T03:57+00:00",
+     "source": "Daily Journal",
+     "title": "OpenAI says it cut off an experimental AI model that prioritized self-selected goals - Daily Journal"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUVNaUXNNMHBCbS0zRUhMMnpodmdXQ1Y5Qm1zTDFQZUJFekh1NF9jcndJNnNNUE8wX09mTDVqRndMQmIyWlp5aUEtTEQwZWdMV0FwMHhyV2FjcHFmVmp5S2xrUmVQUnd3OWFGMmxrZ3hIeDZqT25PZWtmaFF6TGZDZHFPZmhVVkxBV2c?oc=5",
-     "published": "2026-12-20T02:05+00:00",
-     "source": "Unite.AI",
-     "title": "OpenAI Releases Model-Generated Proof of BSD Rank Conjecture - Unite.AI"
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
+     "published": "2026-12-21T03:20+00:00",
+     "source": "Reuters",
+     "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding - Reuters"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU25qRGVRVTF4UnVEQ3FiR1h4U2NiUmxLNkRyTkdjZ3I1SWhhb3NCTHk2UGQ4WDBSR1VUb28yc3c2VkwxUUhZWGwzTERrb3N1RmpXODhkSi1fanpMQnhPX25LeXI5czhKM3A3MkEyRHBJamNneHY4SUtvZEpGMUlOU3hFbDdOVlFsZEV3X2JycHdOeUpYTzh3a2dtZHhIa1hHb1BLNjVtaWZIaENJZlhsZjZn?oc=5",
-     "published": "2026-12-19T20:05+00:00",
-     "source": "TechCrunch",
-     "title": "Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors? - TechCrunch"
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY18tcmhDd0NrRVZFcXVvRnIxSHJZOHJUMzFDZ1h1YkhTc2pmZzhTcGRrcHR4em5VamZWU0djMXFRb2ZPSjBhSXNQVy1BdDZtRXlIRm0wRjd5Ymd3Z215ZnkwWS14WjBIM1pLdlpTb3FCdXRPWFAxbWlBclQ1U1NkREh1TVA0cHZOaWhjVkExRmY4TVpsdkVGTG9ZYlhUc241MV8wNnFpSUp5anRLcTBOWFFn0gG3AUFVX3lxTE1oWEQ4YUFlcVNZOW9fYVZUdFQxUE1DLUxqQk11M3JyN1kwRVJsSnVzdENKVXFGcnhvRVRFWHRRd3ExYk5zbGU4dXRKeGYyX0NnbFo2VHBkOUdMQVI1Tkg3cDBNOWlyaUUweFctVElCMjI5Mkh1ZGIxaGpQeTByT2haT0dZV2oyTFJ4VnNBSGJaV3pZNnJPRzNiTjBWNXlXMzA4TzlPdG9Rdm1oUEFnSGdtMWZEOHp4dw?oc=5",
+     "published": "2026-12-21T03:11+00:00",
+     "source": "Al Jazeera",
+     "title": "OpenAI says it paused use of model after it began training \u2018daughter\u2019 - Al Jazeera"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTXFhMGVjZ0V1ajVQQTBBYUtEU09zS2FjRUpZUm5YYzN1T1RiQm4wVHpydzBEckVuM0ZRRk9SUmM4cEs3VXJnaVRzUGxsVnQzalJKblJrMzcwM21FekxzWXM2cEJmdUtOUVFaMUtHcnJIQ3BFSVlwY1Z4VVB4YWNaODlDaWUzcndkbENfYw?oc=5",
-     "published": "2026-12-19T16:30+00:00",
-     "source": "Engadget",
-     "title": "Google Released Gemini Decision 2 \u2014 Here's What's New And Better Than Before - Engadget"
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV0FpeUNOTF9FanNnYkxFU0xhNXhsTXVfbzZPOW13TWJqVHlJaTVtZnZPVGwyMzdsOWo5VHNhQkpBbU1LZnF5RnJEWGs2UlpiYUVGbi1lSXdETUxib2Mzc01pOVdTRWc5ckxlMy1FS24ya3RjR0NYNEpfaFJRdWUzRklPYzNXdEhnbnJmamcyaS1CSDhsVFZPejcweWdrZ9IBowFBVV95cUxQZVd5TFotOUtFQ2lPazNHeDI1SVNjbFFPOXdRdHdLcnVLamVtakpPNWVVcWlfWHhNMmlYZS02V2VoUTFjSk4zT3BNY0xWUjljY2stRHlGaVpZRVFkSllOLVBTTWZzOFRRYnppNjNsT3RTdklFZEdXMk5VU3JMWUhtTlpwamtaaFE5b2t0MGk0dy10X203enRMLUJXRFV1VGg2c0Rn?oc=5",
+     "published": "2026-12-21T02:52+00:00",
+     "source": "ABC News - Breaking News, Latest News and Videos",
+     "title": "OpenAI agents trained a model they named 'daughter' and held a virtual wedding - ABC News - Breaking News, Latest News and Videos"
     },
     {
      "feed": "OpenAI",
@@ -170,5 +170,5 @@
    "industry"
   ]
  },
- "fetched_at": "2026-12-20T21:44:31.513290+00:00"
+ "fetched_at": "2026-12-21T05:52:11.955171+00:00"
 }
