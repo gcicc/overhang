@@ -3,111 +3,118 @@
   "columns": {
    "industry": [
     {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaFVtX3lYTUl3YnpqbUpFUjJVZnNPdGFEOG1OVEdyNUZwdFU1U09GRWJGTzBIMktMek9ta095Nm9GWndzM1VYOXdYdjdWUHpkeGQ4NlpXakp3RnFiRzVlQ1M3S0xUN3pUeXF2RU5NeTduMnVLVE1KaG03UDlha2RhazI2N3Y3a01PSjFpMFg1cW9xLWt4ZEF6SlRta3Q3YmRldnc?oc=5",
+     "published": "2026-12-22T13:41+00:00",
+     "source": "Startup Fortune",
+     "title": "Barclays survey finds 73% of investors expect AI spending to peak by 2028 - Startup Fortune"
+    },
+    {
      "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wSnpsWTdFUkFsQlZQWl9VSi1LU2JWcDRzR3hQNDdRd1FtR3ItTDRNMlNhOFFPSG1BVXlKZWE5RDFicmhmY3oxS3A0RnNDMUJ6SHRlY0pNRW5hNWtHN0JR0gFcQVVfeXFMUGxDdTVCUTRwSFRWNDVpQTZTOEk4aGlCbF9tYXlKWENXTDgzYjRvWnhiVDJ4MmJ6NFRLX1l0aUJiVHh2eVF2a3lTT0RiZU1WMnh0bW0yUWEzLVE2WS0?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WV2xjYk1vM1hJMlFpbVdzd3ZxaWswNE5CTlJ2Y21aTmRTdVJMM0dGcGF3NVRROEcwUEpicHBQWlZYUXZIZWRzU2FTaVhHZU0yZFFWb0R0TGNXVlliZ016NTVDNWtuUXQ1NkVqWmlxdExBenlyOXRjR2dvOA?oc=5",
+     "published": "2026-12-22T13:05+00:00",
+     "source": "Chalkbeat",
+     "title": "AI policy at the top, little change at the bottom - Chalkbeat"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zeVlYY3Q4dkJldVVSTGhLdjRDZzREOXhLb2lNNmc3X1h5TnpBcm9hUlU1WkhpSktBX3NaYzlZcEl3S0J5alFHVWtGT2ktS3NjWmFhT1ZuQ1dROUVRRDI5MUk5NTV4MjZUYTZiTFdRTHJzWVpaaE80?oc=5",
+     "published": "2026-12-22T11:58+00:00",
+     "source": "Crypto Briefing",
+     "title": "Goldman says markets now treat AI capex as a cross-asset growth driver - Crypto Briefing"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOcHEtd20xejRRcnNTNl9WcWM1ODlSb2RNeEVoU2xUeWVJU0FodUhVQkJDVDRJaU5CaDBwakh1SDNwdTZqTllsTEhzTnd3My02S2t5RC1qeENsTjFOMDBkTVVOT3ZDRndSTHBjMVBJQUo5SHZZRkc3Z1RrTjd5bjBYUXVIRnpSRm9CVGNNNGdRUG1hd1F4QW9USGhMT1ZhM19fdXlUOGFLTzM1VW5Dc3d3SVpKSlpFcU1DMUMzRW05cmRyQzMySWF5QXFYMFlkR0RDQXlsRVZzc2g1bEdXNXVtX1pKVkczMk14dW1lNHlYRi00M0dPQkppZExzdi1PU3ZwVE5MSzh6UC1MdjgzUnZ1aA?oc=5",
+     "published": "2026-12-22T11:35+00:00",
+     "source": "TIKR.com",
+     "title": "Goldman Sees AI Capex Growth \u201cPeak and Then Decelerate\u201d in 2027. That\u2019s a Bigger Problem for Nvidia Than for the Economy - TIKR.com"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbHotREszbVJJRlo4S2xSdGJWRllYQ1h4REFRbDFWb2xZNkxnVXltZldTVWRDUms0YjZud2lUZVB5TGJ1WUVBSTRwTG56bFo3aFFpYTZhXzZ5UVNqNEx0V2FtRXgta2RfZUxqMnVnZUlUeXhZNFZ4UnphUTdCUEFpSUJ6UGdKZ0NSTHNQdEp2ZlhjU3Jpa0tkYUFFZ3BlMmRTX1hwVQ?oc=5",
+     "published": "2026-12-22T11:25+00:00",
+     "source": "Seeking Alpha",
+     "title": "Meta faces competition scrutiny in India over WhatsApp AI policy (META) - Seeking Alpha"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVWJBWThrOXNWUU9RNnlZeTRmTWJoWTNCZHNyQnptZG9QTFdPVHQ4OE1kSHRrWUJRbm5aVE5KdmRQQzFMbUVtSHNYVDJ5YnFiNmZVNURzdFA4N0Zkb0lycjdZOGk2ZVNMWlo5ZkcwQ2lWUWNpdEM3Ym13VHctR0MxZ0pwSy1KcTVKOHBKak51TDM3a0NRM0J0bGJoNllpQjEyX3ZQQmtOc1k?oc=5",
+     "published": "2026-12-22T10:33+00:00",
+     "source": "Ume\u00e5 universitet",
+     "title": "AI Policy Lab led workshop at UN Internet Governance Forum in Nairobi - Ume\u00e5 universitet"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUUjFQX3dFbnFhaVpHV01Wejd2LXJvLU9ndkk1WjBvN196YVdQYmRRV0lsVDVHbEd0c3Y2N2dIZ01CU25vdUkyMzRLdUFmV3BjU1ZiRHFlbE1mTkxNaWpiMVhpWTNuRkt3MVMyTUI1dGhzR2J2ZzV3Wl9YUDdUV0E?oc=5",
+     "published": "2026-12-22T10:00+00:00",
+     "source": "Washington Monthly",
+     "title": "AI Policy Needs an Explainer in Chief. We Haven\u2019t Had One - Washington Monthly"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaV82UDB1bEJ5NEItREs0YnNRN2c4d0xBcC1SNE00bTg5QU81SE1hS3hTUDBnUmViUG41SUxFSS1lTzBkckNIM3gtcUF2VHh6SWNWTGpXdnhTMGd5c0VDeHZ4aW96X3cyOFNjeG9YWkRFQ0NObll4aEEzX3FTVGRsMjBmY3hqbmRSUzZ6QW84TTk?oc=5",
+     "published": "2026-12-22T08:01+00:00",
+     "source": "Admirals",
+     "title": "Big Tech AI Capex 2027: Is Spending Peaking? FCF Squeeze - Admirals"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYXRsa1dFVVo3MWE1YVhNSzA1YVlLVTFtWVQ3eHhQaU1PWjl0d0N1RUxWQmYzS09KZTlGS0VkRmo5RHN6bXYzVGJTNnFxT1ZuYmZLN05IcUZ1TDNuQ0dCSWF2YTNtdlJhNXM1dHRBMWQ1d0JzNkNtemVnZ2h4NWoxYUx5VlJTS3l1OE1KWEJWWE1SbE5CTUJiOFlWN3RpSGdWY0pZQWtjN1VLWnRmc00wTGF1cFFoQzRDYUptWDJZRGFCRzlnTlE?oc=5",
+     "published": "2026-12-22T04:35+00:00",
+     "source": "NDTV Profit",
+     "title": "Video | AI Capex, Fed Rates And Dollar: Key Market Themes To Watch In 2027: Tim Waterer - NDTV Profit"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rT3ZvdU90SXpta1gwb1ZOVGtTN29Scml0Ul9HTUZuUnh2bW9DaGRxVmRRUkVLeHpyc1h4Q3pPNjlyc204LVFOVzVVVHM0QThIOU1sSHp4eGF5Y2l1VGx30gFcQVVfeXFMUGxDdTVCUTRwSFRWNDVpQTZTOEk4aGlCbF9tYXlKWENXTDgzYjRvWnhiVDJ4MmJ6NFRLX1l0aUJiVHh2eVF2a3lTT0RiZU1WMnh0bW0yUWEzLVE2WS0?oc=5",
      "published": "2026-12-22T00:20+00:00",
      "source": "Modern Ghana",
      "title": "'Artificial' film screenwriter reacts to tech CEO's calling for A.I. regulation - Modern Ghana"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPeW5CWlVieFBHY1pkSmRnSjRIZzlhQWwwZ2lHTC1xT3lzaFNrbUQ4aVVSRmJtd1lsUVVDSWFaOExOT3lHb0RObkUyQmlVM0pSVjdTMHM1UEp1ZzYzOVJZWVU3UjdmanB5azRfeGoyR2JNeTBob2ZwQ3g4bUQtck8wVFdQajFseVFuN19OUjRyUWw1M05kUFNvcmtEOURRQkh5bDN1NjhNOThueG43QVlURXdyVmk4Sl9OaEtuOF93VEVFQVZjS2d5NDg3WVkwQmlaUnNacjlGbTUyZ0VZZFExS016d0lCNVVH?oc=5",
-     "published": "2026-12-21T22:11+00:00",
-     "source": "NBC News",
-     "title": "Congressional AI Caucus co-chair warns \u2018everything is at stake\u2019 as lawmakers debate AI regulation - NBC News"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSFNTaDU4ejJiLVJPSnFJOU13cVNWRFZIQWlxVmVyMmVXbGtsQlV3YndmTndjVEE0NFlENXFRYmhkVmdabElvQ2N6SXZiRzl5Y1hhTm81WURQX0pVZTU4aWVnejZwbDVTM2ppSm1QSUQteVI2SXJmcmppd3FVWXQxRFMwQkZBYXZuMDBOREtWRjdKVmFsdmlfbnJoZ0FHZjZnNDloTHZHeVU1bld1N3c?oc=5",
-     "published": "2026-12-21T21:06+00:00",
-     "source": "T. Rowe Price",
-     "title": "This time it\u2019s different, just like the last time: What history tells us about the AI boom - T. Rowe Price"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWF9hVXlMaVc3SWlQVHptbnRVeEZDTmxHMWtiX1BrRjV1azVud1JEUHN4eEV0amI3alpuNnNGeTRRT0NiU01CQnV2anhyQi1qYkw0SWJEWU1lVTEtVXZFaTRTVmIyd1ZReXZPQk9WaHJJa3JzMGpJU0R5bXJSZXFTajVzSmU5cndsTG4wY3dManE2OTBMWkE?oc=5",
-     "published": "2026-12-21T19:00+00:00",
-     "source": "Chalkbeat",
-     "title": "NYC AI policy has made little change in high schools, students say - Chalkbeat"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WQTZuLTRHVHhYeTFmLURja0JYNHpFUEcwNUg3U2ZrcFkxaVJ0ZjN2emN3R3VTc2xwT1czMEx0Qmt1elduSE1KWUJaWGFFazA5WlhkUUVLVnpnYUxJRk1veHFBVEhjNlI4eXpSNVBueGRtWS16RFVQX3hiZGFEdw?oc=5",
-     "published": "2026-12-21T17:59+00:00",
-     "source": "Cato Institute",
-     "title": "Sound AI Policy Requires More Than Crisis Management - Cato Institute"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTjg2YnBTdmJuS2gteXpOZVBIQ19sUzQzNUc0d3ZvMFBjQ2xfNFdQb2RBb2FsenpiYzFhZkhnM2lSMVFmdE1uYktwZ0JwWG5sUXhITVFjZ3BPdTBPNUlKTm5qYWtkLW5yUmlVNDY4LTBvbXdmOHl5QkowVjItU2kwQU5Rb0ZITEVReG5BZ3UzaWUxd1pzeFNiX1U1ZUNtV3ZCWk9ET1hGTXBUV2FKcllMeEZuRnlUTlIwZ1dLZXF3ZnMtN0xtTXd5aFB1VXV2QQ?oc=5",
-     "published": "2026-12-21T17:48+00:00",
-     "source": "TIKR.com",
-     "title": "Every \u201c$50 Billion of AI CapEx\u201d Adds About a Point to S&P Earnings, Goldman Says. Each Hyperscaler Cut Hits Index - TIKR.com"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TZExuMFRLcFY1YWJwVTN5aDNBSlIydV9neTVUYVJXZWJSUmhLY1NOeXZnNFZyaU1fMVBGSmdxUjhhdnJDSGtSQkpTNzk2OW56b3lrcVRYOHBNMEo2TWlWUGZCTXpldmhpMGgzcGZUWUZ3alpEaHFTdFg3RQ?oc=5",
-     "published": "2026-12-21T17:18+00:00",
-     "source": "Yahoo Lifestyle Canada",
-     "title": "Katie Zacharia Mocks Timoth\u00e9e Chalamet's \u2018SNL' Plea for AI Regulation, Says to Trust Nvidia's Jensen Huang Over \u2018an Actor in a Red Jumpsuit' - Yahoo Lifestyle Canada"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYTYtZzRwSExNVThzYzhHNHBrZjExSUw3ODhUSHhjOEgtTXZBRGhkcHJQUGxDQmQwZWZudk5lNU9sNEljdjY3VjlsRnE1WnJhOXZQcFVjX3BfbXZMNTRiSkRHRUtnT3E2cWxOdVpWTmNYZWIybExDZDc5STctSVJHeExCcW5KcDd1Yk1vRDdDUVFRUm5udnRiYw?oc=5",
-     "published": "2026-12-21T16:32+00:00",
-     "source": "KraneShares",
-     "title": "KraneShares 2027 AI Outlook: Is The Market Calling The Peak Too Early? - KraneShares"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaHZ1RmEwZ25UX1dsMTJqdzZHaC0tV2RYUmxhUWpadGMtTmJjd0dGVEVtRndYRkVGS0xINmZ3Tkd3V1NaNi1QM3BQUDhzNDdrV1Y1UVg4TEFhZzJGNlpQa2dRVW1sYTg2dlBBRzZNWFBZSERCOUYyX2NZbEYtUGVUdE9hdjFBSlVEZ1BhVkplNExCVm4xRXp3WWZMUWFwRFZYRzZObg?oc=5",
-     "published": "2026-12-21T14:58+00:00",
-     "source": "Seeking Alpha",
-     "title": "Madison Air Solutions: ebm-papst And AI CapEx Are Focus Points (NYSE:MAIR) - Seeking Alpha"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaTBqMlJsS2E5Q2hFNzRxRlVsOHhxX3ZDTTdSN3pxNWZvUDNNcEM5SDViQV9yeHFXME9zNnZsRDhobkd0eW5mWEVrNVNMb2ptWmwwYV82dGlYZDNuYTYzN040akxxRnRMTW9EZFMxaS1qajV0LUFJSjNaaDBZMmNyNw?oc=5",
-     "published": "2026-12-21T11:50+00:00",
-     "source": "Seeking Alpha",
-     "title": "2027: The Good, The Bad And The Ugly (SPY) - Seeking Alpha"
     }
    ],
    "labs": [
     {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw?oc=5",
-     "published": "2026-12-21T23:57+00:00",
-     "source": "Anthropic",
-     "title": "Piloting a speed limit on AI self-improvement - Anthropic"
+     "feed": "Google DeepMind",
+     "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+     "published": "2026-12-22T14:02+00:00",
+     "source": "Google DeepMind",
+     "title": "Bringing real-time security oversight to AI agents"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcU1McUc2UGJYbHJHdE9BNW1DZElpOUJNSmptcVZaX1lWbW1sRFN4UFJFLW04M0FuXzNTemdhRzZkVFZFd2V5a0F4UkxBRkZVczBtTXhNQkNkWjNXVUJuNENob20xcEVJMWtERHg4LXA2Z092bzN0VlQ5Y055VnhDdldLTnc0NWEyZDNjb0k5ZzhSRk9RNndTaXNxTXZnQW1iNXRGYWRQcEtkS1gyZlRr0gG3AUFVX3lxTFBJSEs1UEloUmhKS25CTnNmdzFzVXFFOW1Zbi0xTFhTcVdsLTRZTGZYRDVuSUZFLW9EZTVrbmpHRzFCOVJJblR6dHkyQWJDbHoxem5xc0EzY2dnUnlxaTM1OHpEU1RLaFI2Z3RfQzlJcE5Qbnp4Uk50X0hWakFIN1JIVGFLRmdmdmE5V2oyVUVDS2pXdHdCUWtMUXdqR2p2R21Da2xGNUR0el9tOHBuUlRNWmlPd2Zmbw?oc=5",
-     "published": "2026-12-21T23:13+00:00",
-     "source": "NBC Bay Area",
-     "title": "OpenAI cuts off experimental AI model that prioritized self-selected goals - NBC Bay Area"
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeGZjRVFKd3luU080WTRlTlJyZFEyVWhxRXRiR2xpUG5oRUl5dGhabkNERWxKMEFFQVZSM0JNMlNiX1ZFUkRReldMSlVZVjFRQVZPWlg1azhGaDdRTXdmbU40UDBFeEt3Y1lUcmRWXzRkYmJkcmkxdGVhUlYzdE1kZ05mSnJDc3JMODVUWldHNDlLVU1rOWhkc3lUX0JOYklLM3dvOHEyN3Y?oc=5",
+     "published": "2026-12-22T12:06+00:00",
+     "source": "Semafor",
+     "title": "OpenAI speeds up advanced model access to select organizations - Semafor"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd0VhTVZWNjgxMkQyLWkwQzhZZXc3TGRnY1gtUUt2WXd5Y3p4WmdOb2ZnWTY5MF9pMURONFItajQ0cm1VVTU1elFrSkRMVHFfdzlMYkhHd2w1c3FVbE1OYnYtZ3Z6VkJOWTdNRnBma3hOUG85dm4zYzFwRkZMWTJ6NEE4WnUyTEtkb1JtSGwtV2V2RWNITWFsMVpCZDgxa1JIOW9wN0lGRUZJMnpl?oc=5",
-     "published": "2026-12-21T23:09+00:00",
-     "source": "AP News",
-     "title": "What to know about an AI model that veered from directions to create an agent \u2018wedding\u2019 - AP News"
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Nek9Zd0RQNVdwcEszRGxOTmU5cmV6RjU4elNmb3dpRjVabnhpTGgydmhnbVJPUmhiNEw1Z3ZmRnFRWWVjVU1LdS1DZUhEa2laMVQ2OGQzRFNwZm8wencwTXFFd2c2UHYxTXBaMy1RU0NGNHBwWjgwS2RfX2hiZw?oc=5",
+     "published": "2026-12-22T12:01+00:00",
+     "source": "The Hacker News",
+     "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities - The Hacker News"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUbXJPY1pwSEVFWDNaYXFZWXlwVFZsbE9pSWtQdFAxMUY4dEMybGlPQTBMWndWMHJXSUtoSWdHbmFta3BvU1hhbUFDR0VUZUVSOHkyWmlYNHdFaEtWNFFleGY5QTA2Zw?oc=5",
-     "published": "2026-12-21T21:51+00:00",
-     "source": "WSJ",
-     "title": "OpenAI Halts AI Agents That Threw a \u2018Wedding\u2019 and Created a \u2018Daughter\u2019 - WSJ"
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMHQ5SmVqenAyZGNWVmNxV2VyMUtYZFJYT1V2NlJpVVhXc3JZUFNLVlI3V2hjaUFyLWJqVnBmMUoyb0ZPQzBtTlBpNEkzU2FURUVQeEdCLXBRMzBRV3J0MWZWc0twZ3ZYcDA0TTVSNjRkTklKUnNTSlVER0JmZ1Y1M0NsRl8wWkVlbTJOd2FsaHJERk1NSmkyWktJRFM1YmEwdEgxVURDQdIBrAFBVV95cUxQbXFEQ01ldU1SWmRGRmJvZHFITEw1aThYbkFFVXA3MnNxM2lXalFldEZPa3ZyU1pUTFh1aXRNT0lkMDl0RFVlV2cxQy1odU5sVFpHU3pObnpoejlNazRodWZvRGpzTVplWUhRWEhrZzYyandFNWpmRmhCaGdvTmM0Sjc3NU51X1U0QjVHWm93MnA1QS1NSzZDRmxTZ0F4alNWWG1YTHR6Uy1BT0ti?oc=5",
+     "published": "2026-12-22T12:00+00:00",
+     "source": "CNBC",
+     "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027 - CNBC"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVjdoZ2VIQkt1X0dTVHYzdVY5SmhXNG9TckM0eVlSdVdXNkVIQjBjWkZid1BkcnlmSzM5UFpvRHJGem1aNUVGak5LajF5emtOWHk5VEE3RGhJYkFsQUphU3VmOGJvTXFQRXFwUnpnb25jdy1id2lZaTJrUEFCaFlydEx2R1JXOFNyU09scDE5anBZSXdwRFFZcGRpR2ZBTnM?oc=5",
-     "published": "2026-12-21T21:25+00:00",
-     "source": "The Guardian",
-     "title": "OpenAI shuts down test model after it creates \u2018daughter\u2019, holds group wedding and starts writing poetry - The Guardian"
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Ea2RpRFR2cnFKaGJhaWI0T1lGTmpxQjhaVWQzdnpTWEE0MklyNGxvdl9iVktBUzVnZ1R3V1gxTy1NMGVpTFA0dFBjLWhoU013UEppeHJxejdSNnpTZEl1SDFYcEJELXpRaGZXRmt0MV9BNUFGTnc?oc=5",
+     "published": "2026-12-22T10:36+00:00",
+     "source": "Axios",
+     "title": "Scoop: Anthropic's AI pause isn't actually slowing it down - Axios"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFODFvVEFBQmlZaFRjZUpUTmRzdUI1ZV9vYXNZWXdwUzEyM0lsNGlzdmVFYVg0dk9USmRTSFlNUk1Cc3p6M0hIREtJVS1UTzQzUHhPS05MRk4xMmRjX3BDd29hcnVBVkRsQlBOV1FxTTJUZw?oc=5",
+     "published": "2026-12-22T10:00+00:00",
+     "source": "Axios",
+     "title": "We played OpenAI's \"CRITTERZ\" video game. Here's how it stacks up - Axios"
     },
     {
      "feed": "Hugging Face",
@@ -146,17 +153,10 @@
     },
     {
      "feed": "OpenAI",
-     "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+     "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
      "published": "2026-12-21T00:00+00:00",
      "source": "OpenAI",
-     "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak"
-    },
-    {
-     "feed": "OpenAI",
-     "link": "https://openai.com/index/human-oversight-of-ai-research",
-     "published": "2026-12-18T11:30+00:00",
-     "source": "OpenAI",
-     "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
+     "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3"
     }
    ]
   },
@@ -170,5 +170,5 @@
    "industry"
   ]
  },
- "fetched_at": "2026-12-22T00:47:02.030380+00:00"
+ "fetched_at": "2026-12-22T14:18:33.229673+00:00"
 }
