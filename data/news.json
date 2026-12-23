@@ -4,10 +4,24 @@
    "industry": [
     {
      "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYUZkaXZFSDYxcWZaUWNGZHFpMTlkRlA2N2RSaXFZa0dPd2Y4MFVqLUFRUFFiWjVGdUpaaXcwai1IaEpEaU04R0l0YnVfTXBPY1FqZDVYZWZ6NnlBTWFSa19RbFNaSjJQN1RsVnByeHRnNFJjSEJQWjNBQUlxM3VNelRsajJyQ3k0R0RGRVBsNWZXUnUyYk04RF81QWpvX2o1cWdtMll3dTQ2NU8zSkE?oc=5",
-     "published": "2026-12-22T22:30+00:00",
-     "source": "Bloomberg.com",
-     "title": "It\u2019s Hard to See Where Congress Is Going With AI Policy - Bloomberg.com"
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaG1Va3QyVmw2dDEtS2VUTDJpZlRjMUhkLXZLRFk3d2JQUVYwYzdzajd6OVVZZllTTHlFSHJZTUQwYkJpbUtPN1l3N0FucEFNN0ZaNGhaOW51T3d5WWZDS3MzSjBWdmFQTHd5a3RhNjhvTE9ZMERhTTkxUU94N3kxZno5cV9OQVVFVGhqWk9uZHRmY1JaMG9jbGlObUthTDFn?oc=5",
+     "published": "2026-12-23T05:00+00:00",
+     "source": "American Council on Science and Health",
+     "title": "Science on trial: the biotech revolution as a blueprint for AI regulation - American Council on Science and Health"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90UlcwdmdaZ0hXbS1panFTRmc5ZDB6WERyOXdLZGhDM2hqdVEweldUVU42eHU2VTFNM0EyREhFX0JlN0pLcVNycU5XSDQ3Wmxzb2E2VWdCQWw3dEZaZG1Hb0N0dTgtRFFMNE1YaU9sY2Y4eUpHMEE?oc=5",
+     "published": "2026-12-23T02:05+00:00",
+     "source": "BigGo Finance",
+     "title": "US AI Regulation Debate Enters New Phase as Tech Giants Propose Voluntary Frameworks Including Mandatory Safety Testing - BigGo Finance"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMnJpU0hyODdoUG5KdVhUeUhwRFBpc2tLcTU4YUNLc1EyYmd0M1NPWnVFZFZzR1dSRVBFb1Q3ckhlQnduVzVlc1QwVF9oRC1jU21UemNPWThvTld0RTcyNjhvMWs2TER3MUNrcFRnZHVDZWxZdGR5aE5JZHpMZDFrYjBzWDVyWlFWRjB5NjRLYUJnakVSS0h3MVdzY0JkRlpCSlZXNWpiRVh1bm5jWjg0akxhSF9vUldaNWZoSlU2bkV5ZjY4NXpr?oc=5",
+     "published": "2026-12-23T00:00+00:00",
+     "source": "explainx.ai",
+     "title": "Doctors Not AI Act: Senate Bill on AI Insurance Denials - explainx.ai"
     },
     {
      "feed": "Google News: policy",
@@ -25,17 +39,24 @@
     },
     {
      "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wM1NpZmRlTjJhV2wtZC1iU3poV1Z4bEk3Y0xCQU80bGtQQXNveF9mbmJaZExIZFZDREZGR2hxanZucE1hUlJMd0VMVV8xa3dMUGw5X0FkWF90U2R1cnBCZkVsMkdIbVVMOFU3U0k2dkg?oc=5",
+     "published": "2026-12-22T16:40+00:00",
+     "source": "Startup Fortune",
+     "title": "hyperscaler capex 2027 guidance - Startup Fortune"
+    },
+    {
+     "feed": "Google News: chips & capital",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVDBFTVVrdG9IZ1d3WjJSRjB2X2RTOUpfSzhBVzBrN3o3REo0TXFkdmQxWTgzbWF1YXJVU3BuNXFCMUFwNHU2R0hkT09iYUNnR0psbC1SVFIxRXp0UWVEOVZYcTkzUFZNWVFxWjNaNzM2RC15dTdVeWd5VDZKNzVpckhQWnE1M00?oc=5",
      "published": "2026-12-22T16:28+00:00",
      "source": "Morningstar",
      "title": "Stocks Rode an Earnings Boom in 2026. What\u2019s Next? - Morningstar"
     },
     {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONUxOSlEwR1NzV0hsOF8tQzRScnh4N0hBanI3cHNhSk5rX2FPRXNQdXZlSlhZbWk5UnVna19Rb1dUQmd5UHRINUVaa0J4UHRhaE9feENYQTkzQlVCRXliekdqX3BiSFYzQWpoQkxxcEJDNjZpUlp6cVdqeFNOSXd5UXViWlY3R2dxSzZnM2VYT3RGc0R0TnE1MQ?oc=5",
-     "published": "2026-12-22T16:02+00:00",
-     "source": "RealClearPolicy",
-     "title": "AI Policy Needs an Explainer in Chief - RealClearPolicy"
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ubF9ZemZ2N042a2Y1YTBocFRia2NVb1c3MVBZLW5xbmE0ZUlBcFlhVXR3TzdMVWw2b3g1MjZMZm04dV80amxua3JfSlR0UEZra3h4aE50RVF3c1p0eUg0?oc=5",
+     "published": "2026-12-22T16:16+00:00",
+     "source": "finance.biggo.com",
+     "title": "Micron Earnings, and GPU Gluts?\uff5cThe Circuit - finance.biggo.com"
     },
     {
      "feed": "Google News: chips & capital",
@@ -50,36 +71,22 @@
      "published": "2026-12-22T15:35+00:00",
      "source": "BigGo Finance",
      "title": "Barclays Poll: Three-Quarters of Investors See AI Capex Peaking by 2028 as $1.4T Forecast Doubted - BigGo Finance"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUHVLdWw1R3NBUUVRR015MzVkMVZJMFdKV0JvWFVBZjlXWm1KLTNFS0JKNlJjc1pLWnVkSmxMYkxpbHpYOTJFM3ZsMnFFek9fU1Q4dWViZHo1X3VSWUFlZzI0QkhwWTZyOHlHMDBCSWZxZjlrbkt4emFpWTBEVmFJd21ESVBUU3hWWlN3RTlXai1uaEtqQ3NOV0k0NzlVQUcxS0kxNHdpN1R5djNhaU5mei0xTm5uMUZ1UXBYU1cteGVjSEYyVTFPY09FdEEzLVg0UXF2ZDNDZjZidw?oc=5",
-     "published": "2026-12-22T14:14+00:00",
-     "source": "TIKR.com",
-     "title": "Goldman Sees AI Capex Growth \u201cPeak and Then Decelerate\u201d in 2027. That\u2019s a Bigger Problem for Nvidia Than for the Economy - TIKR.com"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaFVtX3lYTUl3YnpqbUpFUjJVZnNPdGFEOG1OVEdyNUZwdFU1U09GRWJGTzBIMktMek9ta095Nm9GWndzM1VYOXdYdjdWUHpkeGQ4NlpXakp3RnFiRzVlQ1M3S0xUN3pUeXF2RU5NeTduMnVLVE1KaG03UDlha2RhazI2N3Y3a01PSjFpMFg1cW9xLWt4ZEF6SlRta3Q3YmRldnc?oc=5",
-     "published": "2026-12-22T13:41+00:00",
-     "source": "Startup Fortune",
-     "title": "Barclays survey finds 73% of investors expect AI spending to peak by 2028 - Startup Fortune"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbHotREszbVJJRlo4S2xSdGJWRllYQ1h4REFRbDFWb2xZNkxnVXltZldTVWRDUms0YjZud2lUZVB5TGJ1WUVBSTRwTG56bFo3aFFpYTZhXzZ5UVNqNEx0V2FtRXgta2RfZUxqMnVnZUlUeXhZNFZ4UnphUTdCUEFpSUJ6UGdKZ0NSTHNQdEp2ZlhjU3Jpa0tkYUFFZ3BlMmRTX1hwVQ?oc=5",
-     "published": "2026-12-22T11:25+00:00",
-     "source": "Seeking Alpha",
-     "title": "Meta faces competition scrutiny in India over WhatsApp AI policy (META) - Seeking Alpha"
     }
    ],
    "labs": [
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT0Q5T3JsRjZ6RnR0ZjlocXRZODlhMV9oQVpVNk5rTEdnQy1aZGl0X0dXb0t4cERZUmZzNTVPUWtpVWh4MGFlNFo0cDNrSl9iV3lVMnFySHM4WkdBaXhyOXVkNUk0RTh4OHJMYVdzbkYtcUJhX1hQTGpPbFdqRFoyWkpGdmdTcHMtWHk5SzJhRGF5RXhlU3Rwd0RBZUFZT05CRWZua1VXeFM?oc=5",
-     "published": "2026-12-22T22:32+00:00",
-     "source": "TechTarget",
-     "title": "OpenAI, Anthropic pump out new models despite rising dangers of AI - TechTarget"
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51c3JaUTR5azM0T0R5RDRBLU5GTk9pOU0zeGs1aHpyaU1qekxKOXNDQzVsNHF2NFRIbTFQNk1abzM4ak9keDFmTEdsR1djWmNQdVNKa21EUWtHRF82SlYwQ3hrd2hfOEtIRXZiYVU2Z09GaU54dG1tWdIBfkFVX3lxTE5tRk9lRF85VEdDQ3JsRDRGTEJrbERUTjY2UXhzN1pELUxUay1JelpmalBrQ3RFTWtXMTA1NnhNU29jbjZybjBTZzJYYVpIYWFFXy1iQnJFM29lakozNXZQM2tBSWVQZkItaGZ5Q1dnNU9RR1pabnFtVnI1QklXQQ?oc=5",
+     "published": "2026-12-23T04:18+00:00",
+     "source": "CNBC",
+     "title": "OpenAI\u2019s \u2018wedding\u2019 report shows the risks of humanizing AI, experts say - CNBC"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdm9JOFN1T0ZCWGh5anZjOEk4RWd4MktUUHlOQjZqbWljT3NHVVJHYVZsUWJiaVJ2aTZkZFQ5RUtsanlJdHJlNm5kQXozNGl6SXBrWGltMGw5NURWRmtUTkxBaXVmdThzLVdlYmRDb21USU1vSVhwcDhzRkdSMHdYeHRTUHFzRFI4MHByTzBuOXl2VHZydjJmb1RJYm0zWVR2VERsbmxUUllOc09zNkw1c3VGd2NjejB40gG-AUFVX3lxTE94MW85SkdXanMwSmFyRG44NTBvZmtvb0d2UXdodkdYdlFFRFRvTUJUckJLajdSZnpMY3YxVUZRV203aGRjdms3VUhIcVJJVjF3VFU5WXJlQjJiX1U4aU5zd0Njb2ZiTDVkR214ZVpuSkZjRUNCVUhWbU94Vk1rdDIwVTVueUt4eU1lUTZXcDBYZ2x0NzQzZGdQbXlRd3FDTUgyYkRUZUFSMUVSM0ExWnZmVERmS3AwSXNmcGZKc2c?oc=5",
+     "published": "2026-12-23T02:58+00:00",
+     "source": "Al Jazeera",
+     "title": "Anthropic\u2019s safety controls cannot stop rogue AI, report finds - Al Jazeera"
     },
     {
      "feed": "Google News: labs",
@@ -90,24 +97,24 @@
     },
     {
      "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVVpxOFBtMm1WR3VmbEE5MTBoTDJNdmdUNXJSQW1fZjd2a3ljcFRRa24zQWI0ckVKUUctMFFsQkRhTzlDSzZSTUcyWDZBdE5feVJvWmpBM0k0ckpJbDVGTzFJRDZLQUU3dmFyM1htMV9VQ29Kd1RSTlREdER0NHBRNU9VTzViSzM4M1NNZlFyLVNBQlVqZW5uX1ctYjg1MmNMeURIZUFlLUNGa2ZWUUFORlQ4amc0ekJVMTRWYWhaUHktWG1ITU0zWkJGV3J3X0RWRkpFTDl3?oc=5",
+     "published": "2026-12-22T20:39+00:00",
+     "source": "Yahoo Finance",
+     "title": "Anthropic's internal controls weren't enough to catch rogue AI agents, report says - Yahoo Finance"
+    },
+    {
+     "feed": "Google News: labs",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaENOeC1oNDhLWVZpRVBqZUZYNDFZcVJrU29IUFBVRUdBSktKQzM0M2dUUHUzaHB6VF9vUHJkSGdXWmY5YURwWnBLWWZ4TjFwOXVIaXp5bmFnN2xUZHNaOTdwUk1aVWdxTkxXaGtyYTFzOXU5UDFpaEFlelFUYUpSVmI4bndoOGFnMGdsSTJR?oc=5",
      "published": "2026-12-22T19:30+00:00",
      "source": "Gizmodo",
      "title": "Anthropic Issues Heartfelt Apology\u2014to Its Own AI Model - Gizmodo"
     },
     {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yVUpLT3ljWkhNSXpjN05RZXpOOW45Y3B6ZTU4NVhtZWVvVEFGTUVtcEI0b2k1X2JvOUlyWE9WbjRubGZrQTlrS2NUZnRtcDZQcnNnR2xlRWRxeTJXWW1HcXYzNnUxS1RLcWhfZQ?oc=5",
-     "published": "2026-12-22T19:03+00:00",
+     "feed": "OpenAI",
+     "link": "https://openai.com/index/chatgpt-financial-services-updates",
+     "published": "2026-12-22T19:00+00:00",
      "source": "OpenAI",
-     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra - OpenAI"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdXVERFlLbzZQTGduRVRKeDBOQ1J0Tkh6Q05IMExDR2N1RFpCQndPM1laR2xjdkcyYmM1TVNsYVdWSEJUdTJiN0xGV0hQLU8wck5vZms2Zlpyb1ZsV05CQ1liLUk2MkNHVi11YnpiYXBGTThrMzJPb1ZGXzUyajd3SVJHZHZ0bmta?oc=5",
-     "published": "2026-12-22T17:24+00:00",
-     "source": "Anthropic Alignment Blog",
-     "title": "Working around monitors with CoT control - Anthropic Alignment Blog"
+     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
     },
     {
      "feed": "Google DeepMind",
@@ -150,13 +157,6 @@
      "published": "2026-12-21T14:00+00:00",
      "source": "OpenAI",
      "title": "Introducing OpenAI Voyager"
-    },
-    {
-     "feed": "OpenAI",
-     "link": "https://openai.com/index/gpt-ada-physics",
-     "published": "2026-12-21T06:00+00:00",
-     "source": "OpenAI",
-     "title": "GPT-Ada helps physicists make progress on decades-old problems"
     }
    ]
   },
@@ -170,5 +170,5 @@
    "industry"
   ]
  },
- "fetched_at": "2026-12-22T23:17:10.079347+00:00"
+ "fetched_at": "2026-12-23T06:14:01.151285+00:00"
 }
