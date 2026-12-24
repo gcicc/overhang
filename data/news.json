@@ -3,32 +3,53 @@
   "columns": {
    "industry": [
     {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbWZfN0QyTWVlUEs1dl9CcmZQNjU4V3RybnFzcXNqR0xpUTJYRFV1RGdCSlFwR2RJcVdOUXRZOTZNbmZWbWYtUmMxOVBlZkVwcGw0SDZsM01RUnZCU0RGVWtPSVFrLXREdmNrc2diZWg4WjJiUUtfMHlXdDZ2MnkwU09kSXpYeUp2ZlFtTHBPVkxtU2QyWEllVFliY2cyUkRfWjVZN19UOS1ETHRZWndWckU2bEp6NG5zc0E?oc=5",
+     "published": "2026-12-24T03:13+00:00",
+     "source": "New York Post",
+     "title": "OpenAI\u2019s Sam Altman calls for AI regulation, warns models are smarter than humans - New York Post"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ1hqcXAyaDBhelNjVENKYkhONUd0YTZGMnVnMFJHZGROVnB5U0FJMDgwOGJfaTdpM2VuTXRtb01wR3hkSHVrMFFYZm9zd1NWRGNTc1ZLQUtLeFVCbWYwc0szSWs0YjJIVWNjTktlajZCOFVFTEN4MVQxYUgyVE5wN3lTbnFBTTN3UlB5alVpaTdiNDRab0o4YlpsU0RzaFkzdFE?oc=5",
+     "published": "2026-12-24T01:44+00:00",
+     "source": "The Black Chronicle",
+     "title": "White House, Democrats to clash over AI policy in 120th Congress - The Black Chronicle"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE13QVdsZExQcnFBSjNNOFpzNDNaNEtpbW5iajkwNGJMRVFOT3RsUk9HcGhCMjluSy1qUG1CbGxaTlY0VWhic1FFazBtalQ5MHdHSGQwaDNyUGw4YUhXc2t4dVJuaDEtQmZ6c1JBTWZWaVJUdHFWZEE?oc=5",
+     "published": "2026-12-23T23:55+00:00",
+     "source": "BigGo Finance",
+     "title": "Sam Altman Proposes Five Principles for AI Regulation: A Federal Agency and a Cap on AI Intelligence - BigGo Finance"
+    },
+    {
      "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcmI1LU0zWWtpYWRQbG1ac1lrMjg3UmxDcHFqOVYxSFlTWVBpMFJUVXd2c29PVlE1cVl0Z1N3U3k0SHpCWU1KOTIwd1llNXBjMlZRUzIxcXY0em41SE1peXVRU010Zmw2Y1dzSTByRzhiMmRxN0RaMll5REcxSS1nRl9MNGhFQUpvWEVuNlZGZDJSRHg5WnhTUmpleE9iOFNsTjNKZ2xfc2tNMzdwUWxZYmwyZ2FkWDB0OHJSbkNWUDJocW01Um1VRHdDdEtORW1LSlE?oc=5",
-     "published": "2026-12-23T19:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOHNHQlVGMjk0bTBaeUk4dDI1ajd5b2R4SUM2MGZHc0pBdjAwNkRMczltcWw2U0dYQ1dmYksxMTVvRXZjM25hdkZkcUxSTEJNZWR4aW0zV3hyTldBSEVvWTlPS3ZvQ1VFeW9nR2FUOXdGNW12NnFYdGZwRkdrdlhrbDJ3SHFzMy1vZ19nNU8zb2xwaVZLdE9ETUtMWHNDengtb205TmVOWktOc0k0UkNWaTJLQkhtREVUOXlLMWFKSHpkUFBFc3ZPRmRKUmdQX1Bf?oc=5",
+     "published": "2026-12-23T23:06+00:00",
      "source": "TIKR.com",
      "title": "Opinion: 2028 AI Capex Reaches $2 Trillion or \u201cGoes Down to 1 Trillion,\u201d per Sonu Varghese. Nvidia Needs $2 Trillion - TIKR.com"
     },
     {
      "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObGZRQmZWY1JRMkRsb2ZFMVNlQXZpLVQ5NDJRdG9qLW9tbE13d25aRFEzckJfVk1RenJfNlRvNTNBRUxYS3pfeDNQOFZDdnZVSHgxSG1ZRDdpWmV1UFZMV0JXSVE5MjhaMzJyTXhfVEMtZmV2dlVYV1RsSm9ORkZOMjNGVDFjLTBTY0NfREFYWXdEV2pVV2RCcm51SHdsUjBjMW11RUVrZU0zU0oxRFY2N0130gG3AUFVX3lxTE5PbXcxZkpHTlNCVldOOVhJdndMbnloYXhzQjZkdnkwYnNXNENZbzVxVTg5UTdMZVJtYWR5OEl3TjQ3NFFlSW16bGxORlNlMEtZRUJ6N0cxYkV4LTE3QXZaRVRaLW04MHkwclM3d0NOaHFEUnRleGYtQk92XzJ0WnViTDJFeUI1OEwwSF9rOVpXVS1FR284MTdmdlRGRXVJNU43MU5pdjZxdTFiMF96WllPVUlxTlJRVQ?oc=5",
-     "published": "2026-12-23T18:25+00:00",
-     "source": "The National Law Review",
-     "title": "AI in Fintech, Consumer Financial Services, and Small Business Finance: Looking Ahead to 2027 - The National Law Review"
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd0lQREVZLS1nNlBXNnhYY0o3bW5nT2RnaW1mM1BITnNTWFQ4R2ZndlRhQTlIU0tQbEg3WEVNTHpha2p5eTQ0c09KTnFValZ3TXhvejgzS3NUVFRSblVwSng3T1kwSnN3cFNxNklDRXhpalBHNXR1SmliV3dDM0x3RlNsTTJwN3hWMWdmYjFvWXplMUhjOFpSMkpQS0w4YWNKVVE?oc=5",
+     "published": "2026-12-23T22:17+00:00",
+     "source": "INDIA New England News",
+     "title": "Ro Khanna Calls for AI Regulation and Taxation to Protect American Jobs - INDIA New England News"
     },
     {
      "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQk1CV1h0c2J5Wk1ON2pQOUdvOVVfZEZ2WWZhcU1SeE1uejJVcEhiSXl0UGhxUUN1OFdSMlBDVVM5VjJwckdxSEs1ZE1IYVBIcXN5NmZHM0kyX0hVOUQ1c0NacXJmNTRvTnZzNkI4aWZlWEVaVmxqZ3c1MnlhRmhTdXlsQ2MxOGF0OHBDY2p3Rl9mQkgwQk5tTXd5V2RUZjFaTzl4UQ?oc=5",
-     "published": "2026-12-23T18:17+00:00",
-     "source": "TheWrap",
-     "title": "Hillary Clinton Calls Trump's Lack of AI Regulation 'Maddening,' Says US Should Work With China - TheWrap"
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONUtSZU95a2p3a0tTbm5CbmxMME9ZSUd5ZjQ5aThfRkNiWG1GNlhEcXduYUgyX3k1RXZvakRYRVlMazdpa2FEVjJac0ZfQTZzXzJ1a0dKTENFd2RvNkM1UzFpU3Z3TzA0SEtTa3Y2LWZiYnV5MmN2d3cwNjJBSEk4cjhWZGx0QWx5dHdOVWFpZ2I2a2Ru?oc=5",
+     "published": "2026-12-23T22:07+00:00",
+     "source": "Business Reporter",
+     "title": "Technology - Why an AI policy document is not governance - Business Reporter"
     },
     {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT2w2YlZ5bmNLMUJWQXRyblJuelA5eDZSUjRYQnNOWEF1ek1ZN2txOFRxWUdLTmNkNWpZRFltRWhCWUZYcHJjV2V5ekFhaE9YMUo0dnJ6Q29nS28zTTNMRWsxbXZUWjhRbkZfV0FhX1B4V29IeDZHV1BiSXFTZzY2N1A2XzZiUGRtT3BTRlRvRzhEaHNJc19nLVRMaVl6MlFJMUptWk9XeVZEMl9QUFA4UHM0MkRsaFg5bmJBVEwxZVNnbTQ?oc=5",
-     "published": "2026-12-23T14:32+00:00",
-     "source": "CNBC",
-     "title": "Watch CNBC\u2019s full discussion with the \u2018Squawk on the Street\u2019 crew on AI regulation - CNBC"
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwNWprem5INmRqV0c5azhYTHhiTjNxd1kwSVJHb2FoZmRucXNSNjVSWXA4bzdoSzV3Y2JBdkZYVmxNZ2FXWmF5c3E3OGh6MjJCbGZBaWk0RUtuelZWdm9ZMEFWcDRyUU1KdmFEMHhHZFN5aV9IU3Vr?oc=5",
+     "published": "2026-12-23T15:25+00:00",
+     "source": "TKer by Sam Ro",
+     "title": "As 2026 comes to a close, the focus is shifting to \u2026 2028 \ud83d\uddd3\ufe0f - TKer by Sam Ro"
     },
     {
      "feed": "Google News: chips & capital",
@@ -38,11 +59,11 @@
      "title": "2027 Market Outlook: The Year To Build Your Hyperscaler Position (NYSEARCA:SPY) - Seeking Alpha"
     },
     {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPY3hBNTlRbVdBSkdsUE5uenVMWm9jQjBuSG5UN1JFY24wX2hnX2pvUVhBNU1MNV9kajBCMnhoT01JcXdKZ0lTVVlIbERpTHk0eDVfNFU3ZmJQdXVDb0pVUXFkMUZQMmlCOGExMHZsTklMR1BZeTBZZ1oyZldZaWZTVG5WQkVxRmxZWjlZT0VMeFJsNlc3MmkyTHR5c05GUjR2WHpmVkpoa2tRVmNPc0g5eHdjSmJXNGthRVNxLXZLcDdtMWpQN2U2Nm9vYUI?oc=5",
-     "published": "2026-12-23T13:10+00:00",
-     "source": "CNBC",
-     "title": "Rep. Sam Liccardo on future of AI regulation: 'We don't yet know how exactly to regulate this' - CNBC"
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOemk5RWJIVjZIelpkRm40SklBNU1lLUJPazlQWWxGQnp5RnU2RC01MXFReVFMSUY0TE5ZZFE4bmFFaHRXZ2hmanVDYk5uSk15Wlp1Z0VaSTVJekxXSmVvRE5GaEM5SVprX1piRll0SC0yaFlmdGxKNE5mTlVtTkd6cGJjYWhIYThXelhBaVZ6VzR0ZE9ET2VnVGg5WGxzMmMzLWhUWjdGbExmcnFSdTlPQjJzejJ3YTV4ZWxLQ2gzS2lxaC1FMzZEXzVR?oc=5",
+     "published": "2026-12-23T13:31+00:00",
+     "source": "TIKR.com",
+     "title": "Opinion: AI Capex of \u201c$1.4 Trillion Next Year\u201d Comes In Lower, per Dan Nathan. Memory\u2019s Slice Is About a Third - TIKR.com"
     },
     {
      "feed": "Google News: chips & capital",
@@ -50,43 +71,22 @@
      "published": "2026-12-23T12:11+00:00",
      "source": "TIKR.com",
      "title": "AI Investment Is Worth \u201cClose to a Percentage Point\u201d of US GDP Growth. Slowing It Hurts Nvidia and the Economy - TIKR.com"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1oNmo0T2Z5QmNPNThfcWMwdnVzUllJZUdNcGMtNC1hSmdjTmFEN3hMcnF6MG84YXNZbTZ1SmE1VWxtMkJaMTR2MlUtYlVCVS0taUM5YVNpQkZCaTRCTjhPMlgwelAzUzAxeGJfSW9kUzUyejBaTWlNMg?oc=5",
-     "published": "2026-12-23T12:00+00:00",
-     "source": "Digital Watch Observatory",
-     "title": "US: Emerging contest over AI regulation and oversight - Digital Watch Observatory"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUGZBNWZYREdmTk12OXpwSUJtZmhONWthQTFEclM1Qjc1b0p6UjFic1dnTnozZU05NzlIejVJU2pWaTc3dkgzWDhKS1lXOUo2SlRMYVMySGxCeEU0UjB3bzZ2SEVJNWpUREswdkh0N1R1VmxaeEdKbVpMUDRGLTFOZF9zMjRHYVQyQjh5eQ?oc=5",
-     "published": "2026-12-23T09:30+00:00",
-     "source": "AI Weekly",
-     "title": "MiniMax, Alibaba, Tencent Pivot 2027 Chip Spend From Nvidia - AI Weekly"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wM1NpZmRlTjJhV2wtZC1iU3poV1Z4bEk3Y0xCQU80bGtQQXNveF9mbmJaZExIZFZDREZGR2hxanZucE1hUlJMd0VMVV8xa3dMUGw5X0FkWF90U2R1cnBCZkVsMkdIbVVMOFU3U0k2dkg?oc=5",
-     "published": "2026-12-22T16:40+00:00",
-     "source": "Startup Fortune",
-     "title": "hyperscaler capex 2027 guidance - Startup Fortune"
     }
    ],
    "labs": [
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5",
+     "published": "2026-12-24T05:08+00:00",
+     "source": "Reuters",
+     "title": "OpenAI to resume internal use of AI model whose agents planned wedding - Reuters"
+    },
     {
      "feed": "Google News: labs",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUnB1NTUzUEpkMkVydjQ0aXcxc2hiQW1jOG8wWDF4TDFZeTRoNUFmYmFSZnhQSWpkd2JZa0Nxdk5aaDRmYkxwN1QzNUh1SXhacG1vOS0zdVVKQjB6QUd6b0xULVRpeFRyYURjVGUtaVFQT2lOdW41YS1NbmFWb2k1LTdlV2ZzSWJkZVV0a2tndkF4dDI4SUl2M2pXVzFSeThRTGU4M19QSGhYNE5HU1FaWldlT1JfWU1O?oc=5",
      "published": "2026-12-23T16:30+00:00",
      "source": "Scientific American",
      "title": "Why scientists are pushing back against Anthropic\u2019s Claude AI restrictions - Scientific American"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sOFVIcFFGaG1ERjBnX3RFbkM0bEJ3VnFCQnZrbHZOUmFwZzZQWjFmb1hhVFYxTFFnMEcwbGZVQUxYTFZ3bEl2RTAzZmF3U285bWZzSnRvek9RT1dmY3BUb2pjcjN5Y0RESEJ3cUcwZG13MTJNdHZiRHd3?oc=5",
-     "published": "2026-12-23T16:23+00:00",
-     "source": "WJCL",
-     "title": "Anthropic\u2019s internal AI agents capable of going rogue without being caught, study finds - WJCL"
     },
     {
      "feed": "Google News: labs",
@@ -115,6 +115,13 @@
      "published": "2026-12-23T00:00+00:00",
      "source": "OpenAI",
      "title": "Animating worlds"
+    },
+    {
+     "feed": "OpenAI",
+     "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+     "published": "2026-12-23T00:00+00:00",
+     "source": "OpenAI",
+     "title": "A Sonnet for Another Machine"
     },
     {
      "feed": "OpenAI",
@@ -150,13 +157,6 @@
      "published": "2026-12-21T18:12+00:00",
      "source": "Hugging Face",
      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
-    },
-    {
-     "feed": "Hugging Face",
-     "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-     "published": "2026-12-21T17:08+00:00",
-     "source": "Hugging Face",
-     "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
     }
    ]
   },
@@ -170,5 +170,5 @@
    "industry"
   ]
  },
- "fetched_at": "2026-12-23T23:12:00.701710+00:00"
+ "fetched_at": "2026-12-24T06:20:56.938759+00:00"
 }
