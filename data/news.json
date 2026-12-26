@@ -3,11 +3,53 @@
   "columns": {
    "industry": [
     {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSU5LSjBKYzJNT2xVM2FpX204cm0yNUpNd0hmYnZiM1lieDBZeDF6Z1NPN2JxS2dUWjNlUWhSQTIydHBKU090dmVhemNQZHBoOVM2enlla3dfbVgtM0FhQ29Xd19lTWhxYkJsb0NkZE4zQ0NnampLenhoa3BqU1JHSlNUOF9rU2pOa3Y0cmsxbw?oc=5",
+     "published": "2026-12-26T03:00+00:00",
+     "source": "Bryan College Station Eagle",
+     "title": "AI regulation help - Bryan College Station Eagle"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zcFF4Skxfb0J2TWpQQUR3QURLdkY4Y0ZKQ3RRcUJHTzdJdGdBUVJDY1JveFF4cnM5VGwyaGtRdmhCdG0zU3NuZDFaRm9Ua2RCd2JFOTZfSDdOSnFVNnpjaWtuMnNfYTI3elBLc0YyZ2d1NW8?oc=5",
+     "published": "2026-12-26T01:47+00:00",
+     "source": "Startup Fortune",
+     "title": "EU AI Act high-risk deadline 2027 - Startup Fortune"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbVgzZTh0bzlGYVE3X2ZNMzNHMjhzd1lTVTY4TFpIX3ZkWXpKZGRpeUZaU0VZVGp4Y2Rzd1VOSC1KV1JGZlJBNGpnWHpDNmFjRVRrNlF6QVdxb2lmUll6eEQ1Sm1XMWtxMzRSeFVpdngyN0p5YzJ6VV9YSjhncHRycUloVHVMT2hfWUVIOFJfWDB5c19BVS16RUhaQQ?oc=5",
+     "published": "2026-12-26T01:05+00:00",
+     "source": "Startup Fortune",
+     "title": "India AI regulation consultation paper agent payments liability - Startup Fortune"
+    },
+    {
      "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNQVJYVnJmcFkyVlpNVlJ2VjBxQncwdnhFeVpoZ2RIOGtQdVI5emI3VmdxQ2JYX28tWkRtWXlxdnl0R2ljNWFhOTV5SklpdkI3ZVZKaWYxMEJPemFBdFNqS05fQUxUT2VOLTZzVTdjSElVay12dTdFY1oyVEhjOG9Jd2EwTk9iYkI2aFg4TFNBZ0xCbl9KU2wySDJOTFR3RC13YldZa3FLLUZxS0FfMk93eE5vdjVXdW50b1VBMEo5XzRfVE5TZlhKc19jTkpPX0YxZ0FRdWt5c3Ezd2lZdkFPMUxvd1VSOS1YdVNWM1lob1h5eUZGbTFDc005dTRSQzNHcHBKNWpXYw?oc=5",
-     "published": "2026-12-25T18:33+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdWlxZVJXRlJrRUd0VlNTbVJFaWtqS0dYSURLNWR3aGptXzJaVzY2bEVZVjJzVk9PdTJlS3hYRFFoZVZSYmdkUUhYaWdTTEl5aW1YdnhnRENYWUFNUFBXT0U5UEJPU2xlUENpOFhVLXNBbU1NQkF2VHM2aFZNcU9UVHZueHdSU1k2UHRjV3ZVZEd5bjBOaUd4ZzNCTVpKbGJkdFcydEZUZVh6TDljVWM1aVpESlR2R2cxMjRXVW1OWmhnWHhaME1vN1ZZU21SaU5Y?oc=5",
+     "published": "2026-12-25T21:56+00:00",
      "source": "TIKR.com",
      "title": "Opinion: AI\u2019s Capex Boom Will Probably \u201cCrest\u201d by End of 2027, per Gary Gensler. That\u2019s a Warning for Nvidia Holders - TIKR.com"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTUJ6ZUN2V01oSXJyUlE0YmpSS1dqRm5Td1BIN0NVbGtkMy1TM1NpVFZXMXVYSjZtWWVRZXRoN1VxNFVTZWU3ZEtVbzZ6LXlDQ3NOUmdpUDNnUmtVT0pDb1pZQTI3Q1F4NTNIOWp5d3dJUVo2SG45RUtQZ25ULWZfbkFBRm5uV3ozbC1iOTFWNjVYVmxa?oc=5",
+     "published": "2026-12-25T21:07+00:00",
+     "source": "Eurasia Business News",
+     "title": "AI Market Correction in 2027: Could It Trigger a Crisis? - Eurasia Business News"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV0ZCelJpazA5QlNaS3VMZTd6bXZJNE5yTlk1M0tEQVNwOElxVFVzMU1oRjNoZEJPYmZYYlJrUHJTaDAyU2JDNGdCQkF4Vmk0TzBNMW9sVHhXVWZfM2ZFTE5ET3ZZdDhwSHFwMkxUZm5EWEp5bml3WVE5eEo3QjVIdkFQczhQVGVVT3VYRQ?oc=5",
+     "published": "2026-12-25T20:07+00:00",
+     "source": "Bryan College Station Eagle",
+     "title": "AI regulation - Bryan College Station Eagle"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPOWNmc01TbGhxaGJkS2RCVmpXRkJ5WEpCSmxpUjRqeld4ZDRURXQ4aFZMbjNHMldIcTNFSHZVODJfTUYtT3ZVbExtcXp2MkRfTWxpYlA0VXJ5ODRDTFh4cEt3MzM4MlAxZXQ1UUF2TWd2ZDQ1TVdHTXFjR1ZWOVBFRUlYMWM0QjlIeHk4eWg2d0w0NklabGloV2lQZXR0SjBqbVpCb3kxRlBwSGhWVXVFNnVwNmN5SFk4VjRPX3RUZ1NObDh0Mk1FMlNTQW5aSkVTdjVBOW90OVpLU1d6aFE?oc=5",
+     "published": "2026-12-25T19:53+00:00",
+     "source": "TIKR.com",
+     "title": "Opinion: A Capex Slowdown Is \u201cEnough to Send the Stocks Down Another 25%.\u201d Nvidia Holders Need Hyperscalers to Keep Spending - TIKR.com"
     },
     {
      "feed": "Google News: policy",
@@ -25,61 +67,19 @@
     },
     {
      "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWjVKNUwwSnc1WHpTRW84YTlQcGxyZ0tPekpuQnFCTy1xcjFpVVZUM3VkTGJWaGtiaElBSWlWVl9qTk9zU1JzOHNDLWhmc0xMQmZoTjE1dVdmQ2hLV2xGb3dzXzRrU09lSUxlRl9sS1M5WGQ5TFh2MVlRU1ZBbjd5aWwxVUFMb2xBeWF2bzgzemhZVkpMV1dGMmIyTTNpeFlsZ1dIR25aTHpSN2JZMTJIZ2VKVEdmVjdKMzAwUDJLM1RRZERxVmJNYlJSYjBrUFZpbW5aUUdWcjQ0NV9pazBqbm16V3lOS3d0NGZjekN3dw?oc=5",
-     "published": "2026-12-25T15:11+00:00",
-     "source": "TIKR.com",
-     "title": "Opinion: A Capex Slowdown Is \u201cEnough to Send the Stocks Down Another 25%.\u201d Nvidia Holders Need Hyperscalers to Keep Spending - TIKR.com"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSkpIU294MmszdWdmdjhxWVhldUZTbkVSOTYwUWY1TXF0WFl1WUxZV2hwOEVXa3lVb19NV2FmMDdlOEZLT3VTakdla0drb082SG1BQml3cXZvYnFacTBSSk1wTTlHd2NrZER4dEdWUmdNRHY0cS1lRnh0ZU9xT3ZFdnR3ZlpVRnZPcGdBSDFZTXZUMnJvZDA2SVpJc0tQNVl4TFd1bV9HYW1oSXlvS0IwQ0diWVhBN3ljOEF1b0JZUzNOR1JSS1R4Z0xYMDU?oc=5",
-     "published": "2026-12-25T14:03+00:00",
-     "source": "TIKR.com",
-     "title": "AI\u2019s Build-Out Reaches \u201cat Least 60% of the S&P 500,\u201d per Steve Eisman. Index Holders Own the AI Trade Regardless - TIKR.com"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRmdTRTdDM0pYVFA4V3RSUUZ4RWNjaWRxSEZ1aUdvOG5zak42RnNiVUhRb3MwWWlXYTl5cERMS282TlI0ZWE3YWFyTVM1ZmV3MGEzbXJVbUhtSUplaFZwVHlzc2wxUmc1c0w0MXA3T2xDOGpvNGZRY253NzBHWUR4bFZBSHJLbzR6X1F3c3g2SE8zWHVVS0dFQUV0WmNKNm1WamhzdDRFOGhkRDhCY0o5UzMydENzY0F3NXF2alRCYjVleWfSAcoBQVVfeXFMTTlPUUU5Yi16eXpRNmx0LVpDcXhsSTNkdjdtalIzM3JvZXF6OEFya3pwTUxKNjdKRURvY2M2REgyMjdadWg0dVoxWGxNbUlSbDVzc09DVXpVLXZlWkI2ajZfYWctX2VVN2Jibi11czRvQm5UM2pYY1ljZXloT3FydGxMR0NRSnVtbnZsVm9VTWZIS2NNMDBFTlUyRm1HbFFnRUxhd0FMSlFTQmprQ0EtNXMwVFR0bWd2dmxTbk0zWWpiQWsybklYNTdmdw?oc=5",
-     "published": "2026-12-25T13:39+00:00",
-     "source": "BusinessLine",
-     "title": "AI regulation paper: Industry, analysts have mixed reactions - BusinessLine"
-    },
-    {
-     "feed": "Google News: chips & capital",
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTm1hdFh5RVVHTDF1WWQ0WDl5OXFScjRNZTBkTWNFSlpCMm1SVWlQNDVWbTBWZ3M1T0pDSERFZXRUNHJ2WURRRU92VTZPXzZqYnlnNVlCZTBIYUtjbi0zY2pGMXI0blRkaVhLbWtKRnBmZnVieHhUMjJxb25nSHdLXw?oc=5",
      "published": "2026-12-25T12:32+00:00",
      "source": "International Business Times",
      "title": "Big Tech Nearly Doubled Its Capital Spending In 2026. Was The AI Gold Rush Worth It? - International Business Times"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWnZBSVJVYlZweTRBbGl0OWZlbE1GSXp2QkZkVmphSmswd2FRSmdiN0xYN09JNXl1WDRneURyVkdMa2NyaEtsMzh2aGNraENub3FQTFg0Z0FaR2luZE1xVGliWDJ4ZFhGa3RfYzQyTThaUldwY3RHWEtwdDRrcjFGbVFjc1gydjdQclZ5S3FtSXNNdmltdWg4UWF6aVBUdTVkNUZOc2pyQWzSAa4BQVVfeXFMTkc2ajM3TFI4OElkR3FsbHk4X2t3WTlIaWI4RElON1doaldIbi1zdkhZSHBHa21WUnd0NmJCaTJ3ay1Pc19TVXRMTTdyOFdiR0Q2aERRWE9EdVdrdVNZakc2Y3VkR0N4WENGcHZPaXdsTU1WelJZV0VhNUJwTkFoMzVfaTRyN1lfTy1uSGtialFtSTdDUWVWS3Nwb2Y4TVdVcjBZbml6cVZPaTRmd05B?oc=5",
-     "published": "2026-12-25T10:54+00:00",
-     "source": "Free Press Kashmir",
-     "title": "MeitY proposes AI safety institute, seeks feedback on regulation - Free Press Kashmir"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeEsxQ2VPbEZnLW5PcnJrQzFWR2R2eURmQWFGcHRLUlhFVEtNMjRGd0hYaVZyb3hlVjNJaXBwM2Y2NkJDRmg1OThPeHJXeUJvT01FV1RIVGVrTk1jM3hiVkxNaWd0MUtYaThWRmtmbHVFN25DMHNMdHlySXZJSlNCc0pVNXJGbGlOWlpwQ0Z3SWMybnE0RUNxMVQtNDlHcjl1UFQzUw?oc=5",
-     "published": "2026-12-25T08:24+00:00",
-     "source": "Magzter",
-     "title": "Govt seeks inputs on AI regulation approach \u0391\u0399 - Magzter"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUmpzODlzNHVLZjNSU255T3R3OUl4U3A3MG9fT1NnSm9FTTk3Qm9BU2t5bTZzY0FiQ05lSlJMWnFsalh2b0EzRjlrZ09hTGJLZGxsVXpMSW1pcXh6LTFKemM4WWVManN0U0dMR3pxalYyUDZTRUtNYzd2ZlNwNzVIQ1VkNW1aNVd0a1RrMU96X19ucDJvWEQyR9IBngFBVV95cUxNdi1VX0lZQm1NMHBKb2lSWXpWZ09RZjJ0UklVNnVJRExTZVFWUllzM1pXXzRsS1BUdWhMaXBSdnFwcFRaX01rZVgyZmN0bTFTelhucnVfQ1JfNlhRMVpVeTZRQ2ptNktOVUF6eHhJZkwtN3pQeTI4ODNpZ1ZDaXVHclBHRkpNXzFNVDFVS08ta1lDamxMU1lXVEZjWmh2Zw?oc=5",
-     "published": "2026-12-25T04:43+00:00",
-     "source": "NewsNation",
-     "title": "Pope Leo makes AI regulation a hallmark of his papacy - NewsNation"
     }
    ],
    "labs": [
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUU83SlBrZHEzR2pnS0pkXzJuZ0NMVXNEa3FFQlN6V3E2bFJvUl9PaVRoMHlpX1JDTDNkOEhaOVF5UHRGMEh5M2tTdk5WakVzNDFLTTQxNHBXZThsWlRpbG5aUE91aHVyQldYTDhOV0o3eWF0SFJST1ZOb2FhY1pvYjFyY3ZnVHR0WFNVdWNaNXAwNkF1bU8zMUpOSFhlVEU?oc=5",
-     "published": "2026-12-25T17:26+00:00",
-     "source": "The Guardian",
-     "title": "OpenAI\u2019s rogue model must do better, just like me | Brief letters - The Guardian"
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdXZLT2FWRXBGejdhQXJlS0hBTVd2MHlVOGI3WjN6bXNZM0JYZ3lkWVdhNTN4THVSZlgxcUJpVEhPSWI3VU9hMlZIbGNxQlRFeWpRbmNpQW9zUHROcTFFNVBOQ3lRc1RBU1d4cURGX3hmNjZpU1JSU1NjRHgyanZmLTVOamtCbHREdlk5SnhLb9IBlwFBVV95cUxNaV82YS1DWldsdERvZWwyWjhpT3VGQndiVzRmNWlIQ0p0RzZ5TjFMbWd5ZVgxMnQ5SU5oU1FnTl9jbkhsbHF4YUZTcDFPRXpCN1l4NFR1RUFZU3dGeWdzaUVOTDZKUUVIc010X0lfWk4ybnhKNnpiT0JjeTY2WmJKZmltZmhnTFVTeVNDTVpwdkVBODNFbHZn?oc=5",
+     "published": "2026-12-25T12:53+00:00",
+     "source": "iHeart",
+     "title": "OpenAI Resumes Use Of Experimental AI Model - iHeart"
     },
     {
      "feed": "Google News: labs",
@@ -170,5 +170,5 @@
    "industry"
   ]
  },
- "fetched_at": "2026-12-25T18:48:48.690724+00:00"
+ "fetched_at": "2026-12-26T06:10:36.958937+00:00"
 }
