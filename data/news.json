@@ -4,10 +4,52 @@
    "industry": [
     {
      "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeUp5clpGR0R4dnJfSldfX29NQ0dRVmc3ckY2RDZpRUVReUNRWkJESEJwcHZnWF9mZTVROS1Ta0MzdTBVaGpNZVNMSnFadW4yZTJfcngxVmhJSmNaczQ2Ym4wbk9FaTdORVVfSjU5dVc0Vk0waTJXYzUwQWZ2ZUdxYjBLYVpLeEVsTjNz0gGQAUFVX3lxTFBSYWczaFdpR20ycnBHZVdCQmN1bnMxMFBSaXAzNlBxZVpNYzl1TVJqTld5ZHNEcmtoTEFIOU1YSFVQcE1YMlV3YTNqc0lnS2szeWFRaDZwWGdYSzhmVnEyN18xMk9uay04WTNCbmJuRERrZ3gybFZNRlNfR0FYXzFpTEhHQlVTRHJDdUxSbGFvSw?oc=5",
-     "published": "2026-12-28T02:43+00:00",
-     "source": "The Hill",
-     "title": "Sanders calls for immediate AI regulation, stresses \u2018urgency of the moment\u2019 - The Hill"
+     "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOSjlFQXA0c0xMZk9zOUZ1Q0RMS2tCV2JpWEYtTUV4R1RZWVJVU01wOVNEVVRhQnlpNHY1ZmVxMklCaDk1dlhhT1Z5d2R3SjdOUjlJNlRFejBnVnJKaUFubDhKc0N6LXNFYllsMW9IU1ozdV9ROC1RS3I4UW1CYXdKNldrdzNITzVKNUF2cXVqVXBEUnl6amRLdHVBdWRDbTRKU1lnbUU0UVVQSmpjbkdvTEs1TUs5a0JlN1VaODJhWnREbVZXdk9zYkR1SnhIdkZBWURveUJFWUlqblBCSWhMMlUzY2FFamNjSkczV1NwRUg3S0hsaVlfS1pJN1h5c0hhT2lsZGc2ampwbldqcHdPRFduMHZSVWxkazBCNXJTWHA1UQ?oc=5",
+     "published": "2026-12-28T21:25+00:00",
+     "source": "Consumer Finance Monitor",
+     "title": "Congressional Research Service Examines Current Issues in Artificial Intelligence and AI Regulation, Including Implications for Financial Services - Consumer Finance Monitor"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQjNSVk1jVE5pLU1lbGZPQWh4clZUUGVpQkg0Umk3N1JLUXliaWxrQzRqNEdESnFEaVBxOGZIa09oNmtaR25aRElUdk5YLWNsNjgyaV9zTmhvOVNUNEwwZHBubjdmZmlfZHdRVktGeV82WlVnT3I4dE5JMlowSXB3UVc1WHRiNXJobF9xVEFZUmxhSm80TWJIb0h2M2RCbjZ2Wk1xalI5TEhzVWZQQkctZDBYaGZBaTEzUlV0eXVB?oc=5",
+     "published": "2026-12-28T19:56+00:00",
+     "source": "Seeking Alpha",
+     "title": "Nvidia: What 576 GPUs Could Reveal About The Future Of The AI Capex Cycle (Rating Upgrade) - Seeking Alpha"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTzhtSkVWZkF4THAwMm1ROVlCUzFvZ1ZqTnBUWkVhd0lSb2ZEcm1aVE9yX2NJOFl1bkRweTBoMGNqZWdXOUFwU0dIQlhJWndveEJldlJxQVduYkdWN1AxTnR1c1A4b3J4aURUUE9TTFhDU2lFclVwQ3dsQTBaT21jQ0hZa01kN2hDWVgwRm11eG5nSjdxSWow?oc=5",
+     "published": "2026-12-28T18:00+00:00",
+     "source": "Security Boulevard",
+     "title": "EU AI Act Compliance Roadmap: What to Document | Kovrr - Security Boulevard"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWTBQWUpDaXQ3OXZJMDBlcVl4VXdHRjF2ekF1QWlJcEszVnZzYW45Ni1WTGJFRFBDUDRvc1NrYUt4bENPQUtTMzlVbk1NS3lQSERLMEhydFhlMXdaczBNbUhSZF85eVNuNm1qVkE2MHAydmlFVmhCcDU2LW9Ebkc3dTVmLWhkSkxyTWdXUUwybkNpWUxsOU5PM1lJTVMtem9JWWxYX2w4czZtRDNXOHBBZHFMNk4wd2w3cUpMZm8xN0tNUQ?oc=5",
+     "published": "2026-12-28T16:12+00:00",
+     "source": "Morocco World News",
+     "title": "After Telecoms: Finding the Right AI Regulation Model for Morocco and Africa - Morocco World News"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSTBVTm9QcThEdXM5QUdMZHZmd1hlU1JRdWZEZnVhMUt1NnVRT185SUN4V1FPelVCYjRvZU5sVDk1M25KS0FCajI3ajltZlNSNkVWMWNIT2tJNXBWS3FkT0lsWEMtVmVFZHJLeWFXeUd6am9VRlA2ajZZQzgtRmZXYThnbkpnQzlMOTVrdF84dExsNUpBUDlzdGQ1dlJVSDFQMlBtbFU1X09mbzZKZ0tod0IzUG9jUVE?oc=5",
+     "published": "2026-12-28T15:36+00:00",
+     "source": "Competitive Enterprise Institute",
+     "title": "AI policy\u2019s crashout: Cartelization, predation, indemnification, hyperregulation, and lobotomization - Competitive Enterprise Institute"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVHNxV19PSU1JNEk5WGk2dU9QbHRVTHVqVTAwcjRsM0laVlMzOHZGalBnYVRYWE9iU1hsaEIwMThMcDIyY2FQS2pPUUh6UE5OeVY0NEduR3JSSE5YdnM1OG9Ka0lXNGxWay1tdXRhZlZyUmJad1pfSjdhcV9ab0RoaUxMWnBDRnhMMGlYa1BHdlI0TVhRTmhqWV9XLV9TM1FNYXhZeTNqbnA0UVhnZjNrcDJqUQ?oc=5",
+     "published": "2026-12-28T14:25+00:00",
+     "source": "CNBC",
+     "title": "AI regulation and Cuba strikes need scrutiny: 'Elon Musk' author Isaacson - CNBC"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdDI1OGtUSzlvbC12cE5fVEtmLXpHaU02cHN2WEhfeXZuMjQ5eTBCQUktLVdLSXQ2NDJyX0k0RTlSNHJycWlOOFNjMC1DV0tvbUszVkxBTnhQaWwxTU5RN3lCb1NQdS1iWDJ3MEZEbGxhRTJpSHZfaEtRcDVIWTluWmoydlFCdWFvT2NObFBIc1dXQQ?oc=5",
+     "published": "2026-12-28T11:00+00:00",
+     "source": "Morningstar",
+     "title": "US Stocks Rode an Earnings Boom in 2026. What\u2019s Next? - Morningstar"
     },
     {
      "feed": "Google News: chips & capital",
@@ -17,90 +59,55 @@
      "title": "Wall Street Says AI Rally's Second Act Belongs to Hyperscalers: $1.4 Trillion in 2027 Capex, but a $930 Billion Cash Flow Hole - BigGo Finance"
     },
     {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaUtKaEp1UW52Y0JwWWF2UWZCVmx0dnJndHZkQnduazBobnFsdnU4UEJOSW9uczhUTl9OOWswTEx3OE1ibzRsRzNQZzNVNHBGb1h1djd1THFTNXVGcmV2cWxXdnFCNm5lcy1sVTJtUmRqSU9RaE5vdUktVm9sRWZTQmN0blJBM2VhbWpyUllKZUI1cy1aclM3S3dFTDdlbjV2MlpNRURyaWxsMXQ3dTlxdTJ2Zw?oc=5",
-     "published": "2026-12-27T18:17+00:00",
-     "source": "NewsRadio WFLA",
-     "title": "Bernie Sanders Calls For AI Regulation And Cooperation With China - NewsRadio WFLA"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUS1BdVdvNU8za0RCLWJ1UGM2UFRITmFlTEd6QkZWNWVjV3ZiT0NxX09CVGEyMVZEWmxPODBkVDBXR0lycElwMDROdTZmTWwyUXY3ZVJhcEJoa1Q1bjlHVEt1ZDBLSWRPN1pDWk85bWpmb0JHRkFCa2NnczBuWWItWnk4SkJ5cUItcXh6THdFaEZTQlN0VGk2WE9EN3dXam9TRnlPa0NsV0FfQknSAbABQVVfeXFMTWJ2ZGNhVWhuakNLbmVQWklCZXVYVklvQjViRjZYMzdvU0Zud2pPRmE1LXZvR2QtQmdoM3lHY1VWc2Z4Qk9EcjZScDRUck04dTgwNzJPNkVMZ19wVDBscHpkam1uTWduQkNNNU4tQ3EtZzlOOW1NZFFWdVJLcFhLS3lIX25RbmttQVh1TWxWeHlkaldnZ0pOVUkyWTF6dnh1dmxGVjhxYkJENGQyTGl0UG8?oc=5",
-     "published": "2026-12-27T17:56+00:00",
-     "source": "A News",
-     "title": "'Godfather of AI' warns of 'bleak future,' urges stricter AI regulation - A News"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xc2xybzdqY3hzMjFfckdzT0tmMXM3OUN6c2s4Ykg5UjB5VVBpdzdmZURSekI1bDZ1THl3bF95NG1WTGpjMG41V1pKZGVNV0NaR19uSU8tRTBiUE9sekV30gFcQVVfeXFMTVZlazUtSHh2aXhWdy1DUXVlM3VjMUJCQ1NPUmRQYnlHZmRJOC1URHVpeDFOa2dXUUdmUVduSmpqb3loN0hOMUl6dGFFbktZTkpTN28ydlZ2SXE2Z18?oc=5",
-     "published": "2026-12-27T17:00+00:00",
-     "source": "Modern Ghana",
-     "title": "Sen. Bernie Sanders calls for immediate AI regulation in Congress - Modern Ghana"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd0lQREVZLS1nNlBXNnhYY0o3bW5nT2RnaW1mM1BITnNTWFQ4R2ZndlRhQTlIU0tQbEg3WEVNTHpha2p5eTQ0c09KTnFValZ3TXhvejgzS3NUVFRSblVwSng3T1kwSnN3cFNxNklDRXhpalBHNXR1SmliV3dDM0x3RlNsTTJwN3hWMWdmYjFvWXplMUhjOFpSMkpQS0w4YWNKVVE?oc=5",
-     "published": "2026-12-27T15:56+00:00",
-     "source": "INDIA New England News",
-     "title": "Ro Khanna Calls for AI Regulation and Taxation to Protect American Jobs - INDIA New England News"
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GN2UxZ0NsWXJYZE9naV9xTnNKVFBUaUhtS0haOGo2Yjh5bGNzTEhyQ0tJWThWYUxDT05RQnB5eGFSdm1TVDNXblZlNEJRQWtnS3p1YXRheERlb0hfdnM4dUJjaDM2NFpiV2xQVTI1bmhfbFVpa1E?oc=5",
+     "published": "2026-12-27T16:05+00:00",
+     "source": "BigGo Finance",
+     "title": "Musk's Two-Rocket Reply Spotlights SpaceX's AI Compute Push as $1 Trillion Capex Looms - BigGo Finance"
     },
     {
      "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPR3NON1ppenZ5MWxqenNKcDl3SHVWUXVsTUU3R2x1ZDljSExXY1BUS3B3VEdJeXFVN0lpcHRtRFgxVnl3dGdJX2JET19Xa0tiQ1BfXzdIc2hyblMzTmxubW1hY2VJUDNPY1dVLTNoaVB5blIzdUFJTTI1dGlkdjA4b1dYcTJUQkNoSlBvRnp3M3I3VnBBSUhEODUxTU5zY0VLc2JnY2wxY1E4eHA4dk1saFNiRDlOVmhrYUl1YXJ2OElrZGIybDlaNkFLeE9IR0pBeXNWdC1SV2laRzl0MWpZ?oc=5",
-     "published": "2026-12-26T14:59+00:00",
-     "source": "TIKR.com",
-     "title": "Hyperscaler Profits Are \u201cFlowing Into the Microns and the Sandisks,\u201d per Josh Brown. Their Capex Plans Are the Real Guidance - TIKR.com"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMlhjLTNsSzNFRWJoRUJrZ2RBbWEwMjRmNlk5UHZ0S2d4ejl5eWdYU1JVdHhGWFZ4WDNPVUtsQVI1YmZhVWpxN2E2cTN5dFhQclFkTEJIS3AxQzJjZVBvZ19uS3I0ZGQ3TmZvVGN2amFBcTdnTks1cXo1VFl2czJvWW1oR0xGRzQ5bUxJSFptTEV1c1FWZTVVNnJlMEpYc1hNV1Uw?oc=5",
-     "published": "2026-12-26T10:32+00:00",
-     "source": "Nasdaq",
-     "title": "Nvidia Stock: Wall Street Analysts Are Cutting Price Targets. Time to Sell? - Nasdaq"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQjdFalpxSTBUS1duRXVNanhlaGJMZWxvY2tmakJNSjZ5TGNCbGNFUXlhQ1kzUmh1ZWh3QmF5ZTg0cC1relQ0R0hjY2NRa0tWQ3Q5UFdodFZ1MUVLd1hyNS1nSE4yelNGaVlBUG1CWkVMN3k5RXMtRnllZ3N3WEF0NXpQQWpuMV9kNU12Q2hvd3Jibk9nSXc1Rks4elowclRKemVR?oc=5",
-     "published": "2026-12-26T06:54+00:00",
-     "source": "Invezz",
-     "title": "Review 2026: what comes next for AI stocks after the capex reckoning - Invezz"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdWlxZVJXRlJrRUd0VlNTbVJFaWtqS0dYSURLNWR3aGptXzJaVzY2bEVZVjJzVk9PdTJlS3hYRFFoZVZSYmdkUUhYaWdTTEl5aW1YdnhnRENYWUFNUFBXT0U5UEJPU2xlUENpOFhVLXNBbU1NQkF2VHM2aFZNcU9UVHZueHdSU1k2UHRjV3ZVZEd5bjBOaUd4ZzNCTVpKbGJkdFcydEZUZVh6TDljVWM1aVpESlR2R2cxMjRXVW1OWmhnWHhaME1vN1ZZU21SaU5Y?oc=5",
-     "published": "2026-12-25T21:58+00:00",
-     "source": "TIKR.com",
-     "title": "Opinion: AI\u2019s Capex Boom Will Probably \u201cCrest\u201d by End of 2027, per Gary Gensler. That\u2019s a Warning for Nvidia Holders - TIKR.com"
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd3VXR2lEUFNhNzB1NVViNXRfQlRIaVE5WjhIWFFLd3l3eURCemQ2dVN3dEI0bFVJQlBaOGxMbFNvMURINHEzWTY5NzNYbU9vMUFVaUZwTndNUHlhcHlLNTZnZXZvdDJ5R2NrbGJfZm5fVHJmM2thM3hVNGJpamV0MnRwMHhSVjVRYl90WU5oaGJvSXdvUnloZWtSbzc?oc=5",
+     "published": "2026-12-27T04:27+00:00",
+     "source": "https://ascendants.in/",
+     "title": "SpaceX\u2019s $1 Trillion AI Ambition: Can Elon Musk Build 20 GW of Computing Capacity in 2027? - https://ascendants.in/"
     }
    ],
    "labs": [
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTFlueHhIOHhxZEdjZ1VJYThIVXNNM01YUVc0aFFFQmN3endfbDlOR2dVYVNsTzZuWmVBd2lzNFNKZEpEUFF1Tl9oYlJ4Z3RRRWN4WlFYSEs5N0M3T09GQXU3bnNSOFMxamR6V0dlZGZ5LWxMeGFQRTlRc0JuSE9SNzd0YVZhME40dXVJU0dZSnR1SmFPa0E0Tg?oc=5",
-     "published": "2026-12-28T02:31+00:00",
-     "source": "shattered.io",
-     "title": "Gemini Cryptography Safeguards Hit 2 Models, 0 Dates Set - shattered.io"
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU20yTl9yUm5ERy00SU5ULXB0QktVaDliaTZjRU1ORmhGeV9qTXM4TWFBV21HeF95R0RhQ0FMa3JFV181NmRhVU9DNWJUZkxTd1JPN3lIc01vbFlLSmFrMHpWNWVVSTFWLWpsYVhMRjlIcTNxWnRjaEJXYTJGOUctRzQ2TG5mcm1RRlRTcGJ5Y0M5Rmw4WFVxSGVUdnFYb2JnSzBSU1JudThGOHZWbmN4a1QxUnZVclRp?oc=5",
+     "published": "2026-12-28T22:34+00:00",
+     "source": "Bloomberg.com",
+     "title": "Anthropic Faces Greater Scrutiny in Year Ahead on Sales, Safety - Bloomberg.com"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS2s2dVNiU2J5RC1nRmNQcGVzNTBOMWxnTU84eXdRMl9BWGN4dG9aVkItQ0c1WVJ4WVZGTjhXeDdRZGVaSVZEaWZSd1ZWM042dnhMU2dxMGJ3S3FDdFloNkUtUmdMeFV3Ynh5MDIyT3BnNDhnSW5BNUdPQ29tTHhTQ2JIblNQR1hLRkcyandjUkp6ZnFxaXNtVnp3R2I4bE1na0RVOS02eUJjeXpIVGpLdTJVSjA?oc=5",
-     "published": "2026-12-27T19:32+00:00",
-     "source": "TechCrunch",
-     "title": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography - TechCrunch"
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUkN5eVRRUHRKUDhCTlU3dGhId3h5Z2NMQXlrQUlMLW95R09uY05hdlp0R0xGMWRwWERxcnB0V0hEc2RBd05fdUJlRzJFdTFjaXl2dWs4V3VSczRMMXhSbHlmU291NUpDLVEtNFY3SmhnbFNGMGJWRzhkSHNDRUNPZEdwcFdsTWFqR3RqakRYdFFfSnIwYmRtc1lxc3d4SV9xSzhhV0pWbGc3WlVBSFVvX2NyaGZqY2M?oc=5",
+     "published": "2026-12-28T21:08+00:00",
+     "source": "Inc.com",
+     "title": "Every Time Anthropic Introduces a More Capable Model, Claude Gets Less Useful - Inc.com"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ0djOWtOZVo0Rm9PV01YTW5yX0w5N2hYY2djUkpNelB6WV9hSzRmdUZYaUhLUjdjUFBTZ2MzaWs0QTAwUmRHbHZzT1VqTDRhTGRNOVpmdU1WdVh4WmtJMVBhVnp0NXE0VHdiaWJUM2hkQUFhQ2Jqa2xBbXJoNVc2QzNXQlNMdEpQbnNLU0pYc3Z5elpBaE1DbXFsaU1OMm9w?oc=5",
-     "published": "2026-12-27T17:52+00:00",
-     "source": "Josh Bersin",
-     "title": "Anthropic\u2019s Productivity Model Tested: Why The 43,000 Agents Need Managers - Josh Bersin"
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONVdENlRPcXg2MC15aTN3STZRUlJrT0swRHdSLTFlbk03NlladTR1X2pJSEc3ZUNCZk4yd3hPaWpCanFxV2RxUU9uSnhsek0zZHZNd1VmNERLSlJxZ3lUSVJBa0pvR0pOTkl1dzVsWER2TXpyRWV5cnVzRG1BLXllc3R1NW40SExoLTRyR1BYZ19uNFBwTHdjSEJSbmt3aEFiSng2LUU5Z2FOUlM0azlaYXlWSGZ6S1JDV1NfRFRYeHQ5YXMxUWc?oc=5",
+     "published": "2026-12-28T17:21+00:00",
+     "source": "WTVB",
+     "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show - WTVB"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUmxteVBVWTY0bkRoU0VVc2JzT3R4cWQ0cDFVWjRjUjJDTkFiN3I3OWN1NkJENGh2Q0gzMjFXMURXX1YxTmhweDR5Skw5QlVZVHNNNjUzX3NselpudjA0V2JRUllWRGlsbEJBNFBzWV9rUVJxRkRhUXZ2U0pfVW44RWc1eG8?oc=5",
-     "published": "2026-12-27T15:03+00:00",
-     "source": "shattered.io",
-     "title": "Gemini 4 Ships 4 Models in 36 Days, Delay Unproven - shattered.io"
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONjFZRzJiSGFOaTJERjRER2p0STV1Qm1Mbm5TTnlIa0g4eHp2aUxTekhiZmFteWl6aDhHM2UzWnlzM0p5M3NwMjVpV3p3b0hXdE1nOVJ2UUtFemU4UTRSU2FIY2pFWmtJWjFBRHcyRHlPOVhlZlRQUzFiTnJSUHNkNE1CWHRISDJZMlI0SVR6dmxhS21JQ0pvX1g5ZFZBN3Z6UElTUkhfLVJaQ2M?oc=5",
+     "published": "2026-12-28T17:08+00:00",
+     "source": "Amazon Web Services",
+     "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview) - Amazon Web Services"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaGJWYWlaUDNvcDNOYmpvZFpGMktPeUlwR3dDdmVOSUd2UkhIT0VJaVV3dmZqWWRGQU52SmFWMzNCaFBPbURlZmpTV2x6eEM1cHNzaXJpSENmVl84cnJ5N3NvbUNUX0tETjJCamh6aTRRUHZ0QmxmTjhPYjNQanMwM1BHRlVvd2NZRU9NVEJUUFhZLXBoWXpkSjM5SE5yMkI2Rm1F?oc=5",
+     "published": "2026-12-28T15:58+00:00",
+     "source": "Technology Org",
+     "title": "AI Security Refusals: Why Developers Are Angry - Technology Org"
     },
     {
      "feed": "Google DeepMind",
@@ -108,13 +115,6 @@
      "published": "2026-12-27T14:50+00:00",
      "source": "Google DeepMind",
      "title": "Dedicated cryptanalysis safeguards for Gemini"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONDgxQW9XbUk4ZUNuR1BQY1NuRzR2cDl3b1lGMmdVUFR3RFNqOXdGdjFrcEJZSFBHdU5HQU04Zm5IS1c0RjNNOEdpVFY2S2FNVHp5RFlLLUc4OU8zY1NRM0VDVHlSOTVha2dRYW9VQUN1VlZfTHRqaWM3QjRweVFsazVRNXM5d2FHRjhjMW9BNmlZQ0hDNkhSNUFzQk1nZ2tNdjMtVFBJRTFLbWNWWDZJdUp1T0ZfUUQ3emRoaWhBS1NkQ2lpNVHSAcYBQVVfeXFMTTVCYXJBV3loTWpRQmY0VXhHMmVmUXhMVGNkVGdQMElNZU15Z3JEcURWRHZCTVhRdTQwajRDR2Q5WS1qVXVaUHk2ZjZqTjRhTUk5TkpQaUFGTUVmUDlBaEx3UFZPejUtOUtURVlaVm92MzJxeGtmRElQR0NVc3g3ZTlrUmFRNWx2cld5RE92M244akdtckxNYzNXMnd2a19uMWpqZkRvaHNJc3dtTlFMaWNOQ1I3akYxMjVkMmNWSTRwVnZ1aFFR?oc=5",
-     "published": "2026-12-27T08:59+00:00",
-     "source": "South China Morning Post",
-     "title": "Ant Group AI team joins global backlash to block Anthropic from using its models - South China Morning Post"
     },
     {
      "feed": "OpenAI",
@@ -170,5 +170,5 @@
    "industry"
   ]
  },
- "fetched_at": "2026-12-28T06:54:36.984841+00:00"
+ "fetched_at": "2026-12-28T22:42:46.595556+00:00"
 }

@@ -853,14 +853,14 @@
     "date": "2025-02-17",
     "model": "Grok 3",
     "org": "xAI",
-    "value": 3.5e+26
+    "value": 2.3e+26
    },
    {
     "country": "United States of America",
     "date": "2025-02-27",
     "model": "GPT-4.5",
     "org": "OpenAI",
-    "value": 3.8e+26
+    "value": 2.5e+26
    },
    {
     "country": "United States of America",
@@ -881,7 +881,7 @@
     "date": "2025-07-09",
     "model": "Grok 4",
     "org": "xAI",
-    "value": 5.0000000000001e+26
+    "value": 3.00001e+26
    },
    {
     "country": "United States of America",
@@ -896,5 +896,5 @@
   "source_url": "https://epoch.ai/data/frontier-ai-models",
   "unit": "FLOP"
  },
- "fetched_at": "2026-12-27T13:35:46.557544+00:00"
+ "fetched_at": "2026-12-28T22:40:30.831929+00:00"
 }
