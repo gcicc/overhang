@@ -3050,6 +3050,12 @@
       "model": "gpt-ada_max",
       "org": "OpenAI",
       "value": 0.9640151515151515
+     },
+     {
+      "date": "2026-12-22",
+      "model": "kimi-k3.2-flash_max",
+      "org": "Moonshot",
+      "value": 0.9210858585858586
      }
     ]
    },
@@ -3564,5 +3570,5 @@
   },
   "source_url": "https://epoch.ai/benchmarks"
  },
- "fetched_at": "2026-12-28T22:40:31.712416+00:00"
+ "fetched_at": "2026-12-30T06:47:23.829764+00:00"
 }
