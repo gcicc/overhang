@@ -1,67 +1,67 @@
 {
  "arc": {
-  "last_attempt": "2026-12-30T19:41:55.760566+00:00",
+  "last_attempt": "2026-12-31T06:45:54.332404+00:00",
   "last_error": null,
   "last_success": "2026-12-30T06:47:23.689902+00:00"
  },
  "epoch_bench": {
-  "last_attempt": "2026-12-30T19:41:55.762541+00:00",
+  "last_attempt": "2026-12-31T06:45:54.333925+00:00",
   "last_error": null,
   "last_error_at": "2026-10-29T16:22:28.121123+00:00",
   "last_success": "2026-12-30T06:47:23.832634+00:00"
  },
  "epoch_compute": {
-  "last_attempt": "2026-12-30T19:41:55.757956+00:00",
+  "last_attempt": "2026-12-31T06:45:54.329964+00:00",
   "last_error": null,
   "last_success": "2026-12-30T06:47:23.149378+00:00"
  },
  "epoch_datacenters": {
-  "last_attempt": "2026-12-30T19:41:55.766593+00:00",
+  "last_attempt": "2026-12-31T06:45:54.337457+00:00",
   "last_error": null,
   "last_success": "2026-12-28T06:54:35.006482+00:00"
  },
  "epoch_hardware": {
-  "last_attempt": "2026-12-30T19:41:55.763107+00:00",
+  "last_attempt": "2026-12-31T06:45:54.334530+00:00",
   "last_error": null,
   "last_success": "2026-12-28T06:54:34.729841+00:00"
  },
  "epoch_notable": {
-  "last_attempt": "2026-12-30T19:41:55.764796+00:00",
+  "last_attempt": "2026-12-31T06:45:54.336015+00:00",
   "last_error": null,
   "last_success": "2026-12-28T06:54:34.932772+00:00"
  },
  "filings": {
-  "last_attempt": "2026-12-30T19:41:55.767311+00:00",
+  "last_attempt": "2026-12-31T06:45:54.338174+00:00",
   "last_error": null,
   "last_success": "2026-12-30T06:47:24.722804+00:00"
  },
  "frontiermath": {
-  "last_attempt": "2026-12-30T19:41:55.758587+00:00",
+  "last_attempt": "2026-12-31T06:45:54.330641+00:00",
   "last_error": null,
   "last_success": "2026-12-30T06:47:23.263714+00:00"
  },
  "manifold": {
-  "last_attempt": "2026-12-30T19:41:57.800792+00:00",
+  "last_attempt": "2026-12-31T06:45:54.649407+00:00",
   "last_error": null,
-  "last_success": "2026-12-30T19:41:57.800800+00:00"
+  "last_success": "2026-12-31T06:45:54.649411+00:00"
  },
  "metr": {
-  "last_attempt": "2026-12-30T19:41:55.757230+00:00",
+  "last_attempt": "2026-12-31T06:45:54.329285+00:00",
   "last_error": null,
   "last_success": "2026-12-30T06:47:23.054612+00:00"
  },
  "news": {
-  "last_attempt": "2026-12-30T19:41:59.743307+00:00",
+  "last_attempt": "2026-12-31T06:45:56.234949+00:00",
   "last_error": null,
-  "last_success": "2026-12-30T19:41:59.743317+00:00"
+  "last_success": "2026-12-31T06:45:56.234953+00:00"
  },
  "quotecheck": {
-  "last_attempt": "2026-12-30T19:41:59.743999+00:00",
+  "last_attempt": "2026-12-31T06:45:56.235512+00:00",
   "last_error": null,
   "last_success": "2026-12-28T06:56:01.736992+00:00"
  },
  "quotes": {
-  "last_attempt": "2026-12-30T19:41:56.469448+00:00",
+  "last_attempt": "2026-12-31T06:45:54.339752+00:00",
   "last_error": null,
   "last_error_at": "2026-12-28T22:42:15.472394+00:00",
   "last_success": "2026-12-30T19:41:56.469459+00:00"

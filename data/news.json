@@ -3,6 +3,34 @@
   "columns": {
    "industry": [
     {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GdUROekNydGFmUjV3SmJReUppU0R4dE96eDRiR3pTcEF0SWdJczI0UVZIbWZ5VHhCTm5sUDdQZ05EQUhGUTdmVDE1X2xRWW52Nk8xbHB2WVd1SE4tdWpFM1hjbW1xWWpzaUFiQ3ROVUZ1S2EtLUtDMDJhbjkzREU?oc=5",
+     "published": "2026-12-31T03:21+00:00",
+     "source": "TrendForce",
+     "title": "NVIDIA\u2019s Financing Loop Is under Pressure from Both Ends - TrendForce"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdDdFYkhZNWtMQ1FaeXlHRk1mQkh5OW1fNUVwSE5vckFQV2x5WEN5YkZaVEVCai1DOWN3bHVreWdJSHZaeFdKSURIOUl5WWpQTHNIT1NIZWNSQUlfMjRIbE93ZldkQlhUTjQ4ckxnSERyWkN6OS1OcXJ5R1V5bjNwWWhWU0hTZnVINjBzTEtCOEN0dw?oc=5",
+     "published": "2026-12-30T23:15+00:00",
+     "source": "Mashable",
+     "title": "Elon Musk, Sam Altman, and Mark Zuckerberg are headed to Congress over AI regulation - Mashable"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZWlERGxHTVd0dE9aM2o0bzBTTm1NS0VmWVBza1dXZmQwTkVkYVVTeVc1OVIwQlVNcWxxaThJbFo0WjlmeXJrenVSeGhsWktvM0lsTFBDZXpwOGpDTXhNemJhWkwyZldqSUVfMjI4Zmp3SzlHSTA0bXE5UTltMHgzLXZmVEpPRU1NZTRwdkVENDI2ZTJhVUVJWlY0VkZndUZNYjRSZkdR?oc=5",
+     "published": "2026-12-30T22:25+00:00",
+     "source": "The Business Journals",
+     "title": "Shapiro joins four other Democratic governors calling for states to enact AI regulations - Pittsburgh Business Times - The Business Journals"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOGVaVnJ3T1FTUTM0cHpyS3JEZ1FmNGdyUEUwVXJJcmpNNmlDODNIOHNzVDN4ZG52eHBBX0lLSC1DRUkzQXduRlZEQzdUb3QzeUpLeTJhYWhtMUUxdXhUOFFTU0dVZTJNc1c5czNpem8yNm9UMWhnalI2NkR0SEgwcW9YWFE3UkpoNGZpb3h4bVo2N25WckVhdll3?oc=5",
+     "published": "2026-12-30T22:00+00:00",
+     "source": "NBC News",
+     "title": "What we\u2019re watching for in 2027: From the Politics Desk - NBC News"
+    },
+    {
      "feed": "Google News: policy",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xZWU3bmYwb2U3ajZndkRCcE54MzlLZ0FJM01yd2VDcUtkQUtqNGFiZDN6ZkhUbURWTmVCd3FLdVMzQ3RIM2JTbjI2bHVtM3pxd3Jxb2hCVE1lVGM?oc=5",
      "published": "2026-12-30T19:32+00:00",
@@ -11,17 +39,10 @@
     },
     {
      "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNZXIzTWNLY2ZELUhnYUh2dE9hQVItUWxJMmx3T3JoVjhxT1Nra3hoajh4RHVXVUxIRE1iVDJaYXZBdTMycUlwc0d5V1lQSDFJTEV2bS1PT0w1SkRMbUNhZTlRUVFZbU5sRWIyMVppMFJ2LUxrdWMzQTl6RnltU2U3Vm1uc1dCS1daWWJpNW9OM2d1cUw2Z0hhUHp4Mk5vMXhyWVVLZlJKOFpibTBTMUg5VFoxWFBNU0Jvb09KeWFBNkVZMFp3TEZsbnlfRDhMY1loQ21MTzBYc3BLUDJiemZlRGdFd1puRHlhc2pabkNPZUc2ODFIUm1UR1NzMVgxQXpTNHhQMQ?oc=5",
-     "published": "2026-12-30T18:11+00:00",
-     "source": "The Daily Citizen",
-     "title": "Riverview AI policy approved, requires records of searches by students to be retained - The Daily Citizen"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ2dPOTNSRXRYLTduSWNTYXJjTFV3dG9PalcybURYYnYtb1VfTm92bGp3ZEEtdUNIbjRSQVNVTWw2RGd6U2lJRmpoNjFJQ3NxV1M2aEd6bkJUek5UZnh5RVA3aDVQWXlTeG5UcVpaVWE3ZU12YVhDWjVLMUN3YzNFY2RYckNKOWhNX3JTaGdpTVQyZENGTTZmOUNMdnFDbkViUXN4SFp4MW1EY1U1eEVhZEFCQjk?oc=5",
-     "published": "2026-12-30T15:19+00:00",
-     "source": "INDIA New England News",
-     "title": "Sundar Pichai, Elon Musk and Sam Altman to Face Congressional Hearing on AI Regulation - INDIA New England News"
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObW9DY2laNXlNOHlySFIxZU1CRjh1dEF4ZFhQQ3cyWl81TU1PTXV4XzctcjBiZ3VERHdHRXptZ21UUTFfRS1wbVM5SzU0N1JUQXczOGIzX2s5N2pLcU9pdmUtZ3dZcVJBVXRMTWZoMVVXZTA3bGtINUp4UFNxbWVqTU9aZ1lxVG01aW9FaUdqN2pnQzIxeWc?oc=5",
+     "published": "2026-12-30T19:00+00:00",
+     "source": "Yahoo",
+     "title": "\u2018Huge Mistake\u2019: Sen. Elissa Slotkin Slams Trump for Missing AI Regulation Opportunity at G20 - Yahoo"
     },
     {
      "feed": "Google News: chips & capital",
@@ -38,20 +59,6 @@
      "title": "Amazon: Low Execution Risk In 2027 (NASDAQ:AMZN) - Seeking Alpha"
     },
     {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbm45SEVNZTlwb1lWdlZOWXI5M3ZHZngwV3VnX1BkTEdiQjVTTGtwTWtMZWZIQmNrelg2Q0FRRktBM3lGWkFtTldhRXFCeDFtVVdtbFJuTFNITHZXdzNWa0dZWWIwY3RUSXRmODZMVkpmeTRzUWVDTlMxZFJ6NGNKUER4dDVSSEFhYWdQcmx3ZlVsbGU4U2c?oc=5",
-     "published": "2026-12-30T13:53+00:00",
-     "source": "NH Business Review",
-     "title": "NH task force suggests targeted AI regulation, not sweeping roadblocks - NH Business Review"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVHAwZmZaU2VIQjlIbUJ5NXVKeTJSY0RGZkhUOUdPa2RGd1p6OFA4bWY4ZnZId2lULVczN1RMdWpiUUlVOTNlVDdPU2ZUT3Q2eEpfV0p6dDctdnZ3SWp4T0NuaDh6cWd1blljQXBhM21hZjlzV3BoNm9vYUh3Y3puMkZZbzljbk5jUzFqVU5UMnNtSVM1NjhZYlJPTFQ?oc=5",
-     "published": "2026-12-30T13:28+00:00",
-     "source": "Yahoo Finance",
-     "title": "Musk, Altman and Amodei to Face Congress Over AI Regulation - Yahoo Finance"
-    },
-    {
      "feed": "Google News: chips & capital",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OMVVXUU5VUmFnaTV2YkZsdUJZc0R0VjdtdUFVaWZha0wxTzhKbmFFRVRFY0Z2QURXeFhKd1Fld2c2QTI4MDNCeUd3M0RqeXlYTXg1NWx3dzJsUkR4X1AyZkpjdmVGUXVQcjNwd3c2VFZWVVd0YXc?oc=5",
      "published": "2026-12-30T07:35+00:00",
@@ -60,54 +67,47 @@
     },
     {
      "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5WjN4MnhpUFJ1dGx3X1NpVEF3and4WmdwODN0XzF6elNjZjY5Z0E0dXBSNEFfWUZnSURaZk5UVTEtMEtSVUtob2ZIT2NwM0gtRkVIRy0ydjNjRlQ0S1BoTmpVUkk5TkpzOVdjNEdVSm5sRmwyUWc?oc=5",
-     "published": "2026-12-30T03:35+00:00",
-     "source": "BigGo Finance",
-     "title": "AI Token Prices Plunge 47% While Hyperscaler Capex Heads Toward $1.2 Trillion in 2027 - BigGo Finance"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTWFfRzFJcGEwNVNFZlhEZ29ESGdEc2FWRGp5a3UzZVJBYmhEejlBUVE5X3pVR3UzbUtyUGwyWlc3UFgwMFdHNzMxVV9hMHZHTHhucXU4SVZIYldLcE1Va2h6WmlxZ0JRQ0ZOSFNyMWc4MnVNM19jMjRnZ2ZKLVVqM2twcDVOSGc4cm5idnRRTkt0bF9OWk1KaDJ1VVNCQWc?oc=5",
-     "published": "2026-12-30T02:56+00:00",
-     "source": "Cryptopolitan",
-     "title": "AI token use jumps 89% with spending flat as 2027 capex seen at $1.2T - Cryptopolitan"
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSlgzRlRjVkRuSU9fTHkwa0xZVkNGTjdNdmJDZ25PNVJ1bDdvaW5qbC1oV3RFd3RXXzdHVW9zZ2JJRzhfNUtzWnVWR05PQlAxemQwRTJxdDFOeDRDX3NPV1h5WGlEX2RnUTRpa3VQazd6U3FJbEJoeGpyMzdiWHpoMHJHLUU?oc=5",
+     "published": "2026-12-30T05:01+00:00",
+     "source": "Financial Times",
+     "title": "Five tech giants on track to spend $1.2tn next year as AI dominates Wall Street - Financial Times"
     }
    ],
    "labs": [
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5",
-     "published": "2026-12-30T19:01+00:00",
-     "source": "Bloomberg",
-     "title": "SpaceX and Tesla Lose Anthropic Access After Covertly Lifting Models, Report Says - Bloomberg"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY0ZmMHVYSzcxRU5Xc0NxSmw0RkF5elBDXzQ0NUNEWTF0UlBPX0FibzFiZXZ2SlhyVmtucy1KMmd6ZXFnTnZpbnRJRXMyMHRUMFYwQkxyNjNxZnAtLTBRWmM4dFQ1THlUZFlSeUpRME55YmtKT3ZsVUNyZjBSeXFWbVdxZmQ1b3dvZEhqanFRMWJnQnJ0Wmc?oc=5",
-     "published": "2026-12-30T18:56+00:00",
-     "source": "Engadget",
-     "title": "SpaceX Reportedly Used Anthropic's AI Models To Train Grok - Engadget"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZE9yaUZnMFpzeTFZbzFMdm0wRlNNODNmVEswQlJXSUlWYUt3OWRXek5RSC1aRElNSkVubVRxZTFWT0ZYWDR4Si1nMGl3aF9adE5TS09rZWNWd01sMnR2RXByeGpjYmFaMkVyV0xxZHBRN1FGVnhTbDJqMDVMdDhHOEpscDFpZWowMnBicy1XSFh0Z1FNYTh6SzZKWVZQd3F1dUFtOHVuMGhkVzA3QUlQNVZVdnVfb1dzY1FfUVBMbDdqZFNHUVJvRDJxa1dwQQ?oc=5",
-     "published": "2026-12-30T18:48+00:00",
-     "source": "WTVB",
-     "title": "Exclusive-Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says - WTVB"
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSWNCd2VzODBic2RHUFhVX2hibjZxWU1HZWRBdUo4UjgxWWVHeVRUTGZTR3VHNjFyQ0dJemRjYTd1cTh6WnpoQzlFcGJHYVhLZHJVbE16VFVpRlFHSHBQdEY1cTJyM1EzUk96VHo2TDVTc3NiOGFhQ3VPb0lyYUhzVWNpSjFkMlRIXzF4SFlYUmwwdmNJOFcwckN1TVQtcEt3eVFua0dVbw?oc=5",
+     "published": "2026-12-31T04:18+00:00",
+     "source": "Interesting Engineering",
+     "title": "Anthropic foils hacking attempts as Google investigates Gemini model code theft - Interesting Engineering"
     },
     {
      "feed": "Google News: labs",
      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
-     "published": "2026-12-30T18:43+00:00",
+     "published": "2026-12-31T03:49+00:00",
      "source": "Reuters",
-     "title": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says - Reuters"
+     "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says - Reuters"
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5",
-     "published": "2026-12-30T18:35+00:00",
-     "source": "The New York Times",
-     "title": "How Elon Musk Copied Anthropic\u2019s A.I. and Got Caught - The New York Times"
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZUdNY1JraE4ta1Z5SkdWemdvWVk2T2xsMTRIY3ExWm9pTF9rV3cyX0c4YVJrQnhwNGdSWTFMVUM3cEhxYlpyRFo4dFVpeG5SZFgweXNJM2NOemJNdWlkT2RobHh4eEFCTHNhYVBsMkRZSzNoVEVIMjAtd2N5bGVkOVpfb2JMZ3kyNFE?oc=5",
+     "published": "2026-12-31T02:55+00:00",
+     "source": "Unite.AI",
+     "title": "Anthropic\u2019s Expanded Security Push May Slow Model Development - Unite.AI"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeG9OQlBzMFpHNi1WYlRNM3p3RzFZb2tUZHV2M2VCZ1pHYmdtQWZ4Vm1HTGUxWXZmYWFUd3d4Qnh2VlF5dTBwazJDMmZDREFoWUhJX3NVQ19VeGRiMHNOdVVtRXZ4LXRELTl4M0VlMWNiV3hQQW5qUW1nSG9qYXRHakN0UEZMUkswMmUwZm0yZVRMcGV2b2hmSGVGdThQc1NhLTh3?oc=5",
+     "published": "2026-12-31T02:40+00:00",
+     "source": "Global Banking & Finance Review",
+     "title": "Anthropic Foils Hacking Attempts Amid Google AI Model Breach - Global Banking & Finance Review"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQazQzcTZ4N2ktTUxURGFzZEhNakdIRVZFM2VPbE16X3UzRWV1T2FuQkhFRmtxUGNmYjZGUWs1dFYxOTFNR2QxbHVZODQ5NGVwd2w0OVh2TzRwc1VlM0o2WDNYMThBSzhNaVBHcWVRWU5DZnE0V1Y5OUhaYkF3MXR6SGRqdzJTc2k0QkktUUs2U0tpMFowME1RT2loc1Y?oc=5",
+     "published": "2026-12-31T01:29+00:00",
+     "source": "Gizmodo",
+     "title": "Two of Google\u2019s Most Powerful AI Models Were Stolen Over Christmas - Gizmodo"
     },
     {
      "feed": "Google DeepMind",
@@ -128,5 +128,5 @@
    "industry"
   ]
  },
- "fetched_at": "2026-12-30T19:41:59.742689+00:00"
+ "fetched_at": "2026-12-31T06:45:56.234566+00:00"
 }
