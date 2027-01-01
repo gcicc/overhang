@@ -4,6 +4,27 @@
    "industry": [
     {
      "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUU5aOS1FbnVrWm1TS1hyX2tvNVpmYTVMaGgzREJKXzhoN1BZd3pWQmlBTWtCTE1TTmFPUkhMMjBZSkhDYVJEeG9qdFJSRTRmUFpjMU1XZ280clJTbjg1dTVnaXM1TENTTzNYZVF2ak9xUm1hX0dnQ2ltRlFlSUJvVVVmNlIyU1JwMzUxNERtRHUxQllWY1JVS3U0OWYxeERXcGczV2NhcjY?oc=5",
+     "published": "2027-01-01T06:29+00:00",
+     "source": "DD India",
+     "title": "Risk-Based AI Regulation: Why Different AI Systems May Need Different Rules - DD India"
+    },
+    {
+     "feed": "Google News: chips & capital",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYkw2UnhzalRJWUcwNTF1MWM0TzJtWk1mT21jMXZLZGpxLTlhRjN1V1JpSV9iSWl5dzh0QXNvYXVVSlE4UVREejBpb3V1c1VobU1vZldzZFpBRWt1VnR3ZW5RQjdVMlZQMzhXMENSZFVXZm5kOHROSXRyT3RIeVJQSWxUMTNTcXdMbFE2SkM2SVoxajBPa1BlZUU0YkxiOS1mSHgtT0F0ZDZxaWZJZktTeXRBME9QTTlJRE9wVUluQ0RDSHFVRDh2V9IByAFBVV95cUxPMGp6X0RZdzhSTERveUtFTXVXQVo4dGh3UWE3S3pPRHp5WjhlYThEanJWMFBIcVZnRDE1Y29ZSWV3VlZnTGF5YUFmcVdfYkZTdDd6bFRKTlNTOHBhZGZrMk9YUUxsSnp4S0UtXzJJRFFiSjV1TWREUFBlX09IN3Jwem9YXzVQa3JvMHJaMi1NbUxGbmdpclRqSGVjNVlPSjJZNlItM0JTdzRkcndUV3RuTW5vbENDd09tbXVXX1dNZ0ota3AxOFVWQg?oc=5",
+     "published": "2027-01-01T01:00+00:00",
+     "source": "South China Morning Post",
+     "title": "Will Chinese tech giants keep going with their massive AI spending in 2027? - South China Morning Post"
+    },
+    {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQd3g1VnFZemlITXJ4ZXRWWE5ldGoxNmZaMW9aM3dkdGk0MDhqUFFqN2pwaF9wZVdVMWhXMU1fby1kOUJPTkx0TGhES1FNOVZtQ3J1Z1lDdC1ncDBGaXMyX1lhN1dSODlwUGQ5S1lRVTRUUTd0T2o5YmRsQWVldi15VHU5eDlUbWFBSjJhaU5jMk5neGkyREk4OA?oc=5",
+     "published": "2027-01-01T01:00+00:00",
+     "source": "Buffalo News",
+     "title": "Auburn floats AI policy amid concerns over Axon contract, police cameras - Buffalo News"
+    },
+    {
+     "feed": "Google News: policy",
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd2ZmTlQ4TFNKSlMzRUF2cUlXXzNlT1Qzd2NRb1hGNlQ1NXhLSlZsalZPSFhCTVR3M25UdDhSdDM1UC13SGt3QjJaY1FuRng2M1NINGllM3poTE1ZczY5Y1FfSzR0VmVmWWFyd3RObzJ2b1JqT3c0YUZ2ODVnS3RDYWlLaG1lMnB1elN1blZVQ1plQkhJWnA3MXUxLTVXNERvVmRiamlDTzdpZw?oc=5",
      "published": "2026-12-31T19:43+00:00",
      "source": "explainx.ai",
@@ -17,32 +38,18 @@
      "title": "Can insurance liability be the path to AI regulation? - Yahoo Finance"
     },
     {
+     "feed": "Google News: policy",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdDdFYkhZNWtMQ1FaeXlHRk1mQkh5OW1fNUVwSE5vckFQV2x5WEN5YkZaVEVCai1DOWN3bHVreWdJSHZaeFdKSURIOUl5WWpQTHNIT1NIZWNSQUlfMjRIbE93ZldkQlhUTjQ4ckxnSERyWkN6OS1OcXJ5R1V5bjNwWWhWU0hTZnVINjBzTEtCOEN0dw?oc=5",
+     "published": "2026-12-31T17:22+00:00",
+     "source": "Mashable",
+     "title": "Elon Musk, Sam Altman, and Mark Zuckerberg are headed to Congress over AI regulation - Mashable"
+    },
+    {
      "feed": "Google News: chips & capital",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXbk5tQklIYkl3T0F1dkRPNlNtTUJ3OVR3RDVqc1FYMWozdng4U3Bsb2lmRWhDMFpBT1ZJbEUwdEdxVVFKcmNNRWJjd1lyX1FGUTY2Y1hEWGM1LWctaF9N?oc=5",
      "published": "2026-12-31T17:00+00:00",
      "source": "finance.biggo.com",
      "title": "AI Won\u2019t Break the Labor Market in 2027 | Franklin Templeton\uff5cMTS - finance.biggo.com"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUzdTLTBWOGdZQkR1MllIcVRpTXA2RXFRaFhOdm1fcGxUdzdLdkx3eU9qaHBLSU15MVVXTjBXUE1RTURkOGFwMUNFWGpDQXRUdkNWXzdUUkR4THFvNUVJTG92SDdkY1Z2d0V0b2VGbFFTekVDcTVDNDZucFhoWXB3UzJyUlVYNlI2dkltOHluLXppYUstWGl4ZElmTXpQNHZ6Z0drTXdvaW0wQkxVV0JWVWtpTVJmdjR6TkotWQ?oc=5",
-     "published": "2026-12-31T16:30+00:00",
-     "source": "CNBC",
-     "title": "Pangaea Policy\u2019s Terry Haines says Washington lacks consensus on AI regulation - CNBC"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWnZ1Tm1TdWtudjBwNDVqaUNwVDNkck1ZbE1qMUlFZUJDS0RySVh6VFNsZHBERl9qSEZGZTNfTHNKZlpkZmh2eU9FUnZmcFJHWHQ3aGVweVBjbVJ5SlBYMGhoaDQzY0hvYmg3aU5qWktvZ3A2cXBSOUh0aURUS09FVURVNmM5SjBiQUtJUjV6eVV2b0Rxdkc0WEZPNGs?oc=5",
-     "published": "2026-12-31T15:53+00:00",
-     "source": "Quiver Quantitative",
-     "title": "Senator John R. Curtis introduces S. 6062: Doctors Not AI Act - Quiver Quantitative"
-    },
-    {
-     "feed": "Google News: policy",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY1Z0U2hkN1NOelR0b2VESmlGdzV0clNna2tnMVhFckZUeDR2VURIV2RaUGZFTks2OG0xc05rS1VPa0psWVRkVEhSNE1BeURySGFVUjd3aE9MN190WG54QnBIaE5tZFFkRWlBZndwR2dJZEdxMEI3NUp6bWo1SXgzSHA3bVo4ZkR4LVFhaHBxSk5oNG00V3ZNRlRmTnEzS2xP?oc=5",
-     "published": "2026-12-31T14:16+00:00",
-     "source": "The Business Journals",
-     "title": "Shapiro joins four other Democratic governors calling for states to enact AI regulations - The Business Journals"
     },
     {
      "feed": "Google News: chips & capital",
@@ -64,22 +71,29 @@
      "published": "2026-12-31T12:05+00:00",
      "source": "BigGo Finance",
      "title": "Foreign Investors' 2027 Outlook: AI Capex Growth to Peak as Market Pricing Shifts Toward Earnings Delivery - BigGo Finance"
-    },
-    {
-     "feed": "Google News: chips & capital",
-     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOEhpLW1iSkMtcWIzaTNfSFdrclQ4Umh5aUgzak9Sa1A4VldMZ3lJYUIwZkRfMC1ZbmFzRnlNblhWdGJ2aXYzckVtcTkxYzhhUW9ZckMtcndBTm51VEYwMk9UMlNSenJVbjZMaFdlYmZFMWU3aUxzQjdqMnd6d0pYQlFldmNwTExIVWFoalNocWNZOXNENVZvblV4c09mcXdDZUpaOERxOVJXeFQwbFRJRTcxMUY0OGZldHJzZVE2VkJ0SHBnMkVvbE9udUJhTEQxVmFFUjl2UWo4UU5QNHR3U2IxLXlmZ21zbFV5ZTZhRzVqcTZjUS03bDJR?oc=5",
-     "published": "2026-12-31T12:02+00:00",
-     "source": "AD HOC NEWS",
-     "title": "SpaceX's AI Buildout Outpaces Its Launch Business as Stifel Lifts Target on Starship Milestone - AD HOC NEWS"
     }
    ],
    "labs": [
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeGJ0RlR6LUtDNEVybjRQM3dzWUU2MFB2RTZjMlFqcE15bG5SZFpwN2tQUTVIM0xlZFR0eTh2ZzdzRVFWNmpLNzRJMERCdnBpbm9melM2UllQQmp6Yk9RNWJaNElNWEswNFN0MmNzS24za1BqakFwWXJ3TUxDcGJOdGRKTzVOdUVFV212bFUzRGpkVU0?oc=5",
-     "published": "2026-12-31T13:40+00:00",
-     "source": "shattered.io",
-     "title": "Offline Gemini Chat: 4 Confirmed Facts, 4 Open Questions - shattered.io"
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOFo2V2Y1OGRmMGlNcXVBalMzOGxxNUJGWnJzcmdSbmZPY0xUX3Exekh3U2JKd2E3Mk9BaElSWFAyWjZWVHJZN2llR0l1Ql9LeFVYb1Y3NTNJVVZtWnNMX0paR1l4dDRQRkFKSk9HbU12eVRMdDlfR0NZUHRsNEIzRW5TMG1TQUgxNy1yT19NeXhCWjJNNlp6cnVVRXAxdUNBRU42M2RvS3JmMzNOMjlkRmRlMUJBQXg3RS15U2JoQQ?oc=5",
+     "published": "2026-12-31T22:35+00:00",
+     "source": "SiliconANGLE",
+     "title": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests - SiliconANGLE"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6dkpWNGtiYjBBaXd4WTJnbjVQU1BfNGw3bUoxbEJZS3FVcVpGUDctRW9kTEJKVnE4Q2NwWldTaU8yRTlwOHVSbDdkUnBWUFNhRkRPNnUxYw?oc=5",
+     "published": "2026-12-31T20:08+00:00",
+     "source": "Mashable",
+     "title": "Google hacked: Code stolen from two Gemini models - Mashable"
+    },
+    {
+     "feed": "Google News: labs",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBKMDhIZ3g5SW9RdmFCSHBWTFFPZ1k5dTlSUHBGVFR2VWc4bXhHRUpISUg3TDZjc2VWeWllNVlPeVA5b3RaaDRKOWRIV29pdXlyVlJRcWNzaVNmQXhYckhEVWFVY0h5YlNKYkJrVDZzNFpRVTBxUGdXRXBFRQ?oc=5",
+     "published": "2026-12-31T08:51+00:00",
+     "source": "The Hacker News",
+     "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google\u2019s Gemini 4 Code Theft - The Hacker News"
     },
     {
      "feed": "Google News: labs",
@@ -90,24 +104,10 @@
     },
     {
      "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
-     "published": "2026-12-31T03:49+00:00",
-     "source": "Reuters",
-     "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says - Reuters"
-    },
-    {
-     "feed": "Google News: labs",
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUVE5ZVMwVzk1RVZRYVZsZnZTbVRlY1pNeGtWNHpIVWFhbXdTaUUxVG05UG5YRkFRR1NsU193T3ZxN1Jpb21qemh6Q08yTkJrcUdsMkh6NWJtdGh0RmJCdk96bmhfWDBYS0k5YW95Si1yM2cxSHJYdTB3Q1Y5dFd1ekRzMzhGUQ?oc=5",
      "published": "2026-12-31T03:27+00:00",
      "source": "Yahoo Finance UK",
      "title": "Hackers Are Coming for AI\u2019s Crown Jewels: Anthropic Reportedly Foils Attacks as Google Suffers Gemini Code Theft - Yahoo Finance UK"
-    },
-    {
-     "feed": "Google News: labs",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZUdNY1JraE4ta1Z5SkdWemdvWVk2T2xsMTRIY3ExWm9pTF9rV3cyX0c4YVJrQnhwNGdSWTFMVUM3cEhxYlpyRFo4dFVpeG5SZFgweXNJM2NOemJNdWlkT2RobHh4eEFCTHNhYVBsMkRZSzNoVEVIMjAtd2N5bGVkOVpfb2JMZ3kyNFE?oc=5",
-     "published": "2026-12-31T02:55+00:00",
-     "source": "Unite.AI",
-     "title": "Anthropic\u2019s Expanded Security Push May Slow Model Development - Unite.AI"
     },
     {
      "feed": "Hugging Face",
@@ -135,5 +135,5 @@
    "industry"
   ]
  },
- "fetched_at": "2026-12-31T19:58:08.203831+00:00"
+ "fetched_at": "2027-01-01T07:12:19.844750+00:00"
 }
